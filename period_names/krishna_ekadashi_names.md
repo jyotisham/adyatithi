@@ -1,3 +1,7 @@
++++
+title = "KRISHNA_EKADASHI_NAMES"
++++
+
 ## KRISHNA_EKADASHI_NAMES
 (as initialised from `init_names_auto.py`)
 

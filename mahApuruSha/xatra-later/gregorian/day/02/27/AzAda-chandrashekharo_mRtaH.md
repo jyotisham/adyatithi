@@ -1,0 +1,23 @@
++++
+title = "आज़ाद-चन्द्रशेखरो मृतः"
+id = "AzAda-chandrashekharo_mRtaH"
+jsonClass = "HinduCalendarEvent"
+
+[timing]
+month_type = "gregorian"
+anga_type = "day"
+month_number = 2
+anga_number = 27
+year_start = 1931
+year_start_era = "gregorian"
+jsonClass = "HinduCalendarEventTiming"
+
+[names]
+sa = [ "आज़ाद-चन्द्रशेखरो मृतः",]
++++
+
+## Timing
+Event occured on 1931-02-27 (gregorian).
+
+## Description (en)
+chandrashekhara AzAd, cornered by british police in prayAga (being ratted out by vIrabhadra tivArI), shot himself with his last bullet. He was commander in chief "Balraj" of Hindustan Socialist Republic Army, which included revolutionaries such as Ashfaqullah Khan and his mentor rAm prasAd bismil.

@@ -1,0 +1,23 @@
++++
+title = "चेतको दिवं गतः"
+id = "chetako_mRtaH"
+jsonClass = "HinduCalendarEvent"
+
+[timing]
+month_type = "julian"
+anga_type = "day"
+month_number = 6
+anga_number = 21
+year_start = 1576
+year_start_era = "gregorian"
+jsonClass = "HinduCalendarEventTiming"
+
+[names]
+sa = [ "चेतको दिवं गतः",]
++++
+
+## Timing
+Event occured on 1576-06-21 (julian).
+
+## Description (en)
+After the fierce battle at haldIghATI, mahArANA pratAp wounded, as was his heroic horse chetak. Chetak succumbed on this day.

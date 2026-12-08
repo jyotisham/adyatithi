@@ -1,0 +1,50 @@
+name: Index site
+
+on:
+  push:
+    branches: [ 'gh-pages' ]
+  workflow_dispatch:
+
+# Same group as build.yml: the pagefind index push must also wait its turn on
+# gh-pages instead of racing concurrent site deploys.
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
+jobs:
+  transform:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  
+      actions: write
+    steps:
+      - name: Inject slug/short variables
+        uses: rlespinasse/github-slug-action@v4
+      - name: Checkout gh-pages branch
+        id: checkout
+        uses: actions/checkout@v7
+        with:
+          ref: 'gh-pages'
+          submodules: false
+          fetch-depth: 1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+
+      - name: Install and Run Pagefind
+        # This creates a 'pagefind' directory with the search index.
+        run: |
+          npm install -g pagefind
+          npx pagefind --site . --output-path pagefind
+
+      - name: Deploy Index to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./pagefind
+          destination_dir: pagefind
+          publish_branch: gh-pages
+          keep_files: true
+          commit_message: 'Update Pagefind index [ci skip]'

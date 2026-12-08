@@ -10,17 +10,17 @@ julian_handling = "converted to Gregorian"
 jsonClass = "FestivalOptions"
 [[festival_options.repos]]
 name = "gRhya/general"
-base_url = "https://github.com/jyotisham/adyatithi/blob/master/gRhya/general"
+base_url = "https://github.com/jyotisham/adyatithi/blob/content/gRhya/general"
 jsonClass = "RulesRepo"
 
 [[festival_options.repos]]
 name = "gRhya/Apastamba"
-base_url = "https://github.com/jyotisham/adyatithi/blob/master/gRhya/Apastamba"
+base_url = "https://github.com/jyotisham/adyatithi/blob/content/gRhya/Apastamba"
 jsonClass = "RulesRepo"
 
 [[festival_options.repos]]
 name = "luno-tropical/smArta"
-base_url = "https://github.com/jyotisham/adyatithi/blob/master/luno-tropical/smArta"
+base_url = "https://github.com/jyotisham/adyatithi/blob/content/luno-tropical/smArta"
 jsonClass = "RulesRepo"
 
 [graha_lopa_measures]

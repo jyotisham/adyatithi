@@ -5,9 +5,9 @@ name: Generate panchAngas
 
 on:
   push:
-    branches: [ '*' ]
+    branches: [ content ]
   pull_request:
-    branches: [ '*' ]
+    branches: [ content ]
   workflow_dispatch:
     inputs:
       year:

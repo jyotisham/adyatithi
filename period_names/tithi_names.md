@@ -1,3 +1,7 @@
++++
+title = "TITHI_NAMES"
++++
+
 ## TITHI_NAMES
 (as initialised from `init_names_auto.py`)
 

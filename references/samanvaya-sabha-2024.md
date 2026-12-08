@@ -1,3 +1,7 @@
++++
+title = "शास्त्रार्थ समन्वय सभा, मुम्बई, 29 दिसम्बर 2024 — प्रमुख व्रत-उत्सव नियम (विचारार्थ)"
++++
+
 # शास्त्रार्थ समन्वय सभा, मुम्बई, 29 दिसम्बर 2024 — प्रमुख व्रत-उत्सव नियम (विचारार्थ)
 
 Transcription of the circulated sheet "Shastrartha Samanvay Sabha 29 12 2024" (6 pages, Hindi): rules for major

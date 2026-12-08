@@ -1,3 +1,7 @@
++++
+title = "RASHI_NAMES"
++++
+
 ## RASHI_NAMES
 (as initialised from `init_names_auto.py`)
 

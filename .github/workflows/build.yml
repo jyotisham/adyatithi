@@ -1,0 +1,101 @@
+name: Build Hugo site
+
+on:
+  push:
+    branches: [ master, content, static_files ]
+  workflow_dispatch:
+    inputs:
+      logLevel:
+        default: 'warning'
+
+# Serialize all runs that push to gh-pages. Concurrent force-pushes race and
+# fail with "cannot lock ref 'refs/heads/gh-pages'". A shared concurrency
+# group makes them queue instead of racing (same group is used in
+# index_pages.yml where present). cancel-in-progress: false means queued runs
+# wait, not cancel.
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
+jobs:
+  transform:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  
+      actions: write
+    steps:
+    - name: Inject slug/short variables
+      uses: rlespinasse/github-slug-action@v4.4.1
+    - name: Basic info
+      run: |
+        echo "Partial variables"
+        echo "   repository owner    : ${{ env.GITHUB_REPOSITORY_OWNER_PART }}"
+        echo "   repository name     : ${{ env.GITHUB_REPOSITORY_NAME_PART }}"
+        echo "Slug variables"
+        echo "   repository          : ${{ env.GITHUB_REPOSITORY_SLUG }}"
+        echo "   repository owner    : ${{ env.GITHUB_REPOSITORY_OWNER_PART_SLUG }}"
+        echo "   repository name     : ${{ env.GITHUB_REPOSITORY_NAME_PART_SLUG }}"
+        echo "   ref                 : ${{ env.GITHUB_REF_SLUG }}"
+        echo "   head ref            : ${{ env.GITHUB_HEAD_REF_SLUG }}"
+        echo "   base ref            : ${{ env.GITHUB_BASE_REF_SLUG }}"
+        echo "   event ref           : ${{ env.GITHUB_EVENT_REF_SLUG }}"
+        echo "Slug URL variables"
+        echo "   repository          : ${{ env.GITHUB_REPOSITORY_SLUG_URL }}"
+        echo "   repository owner    : ${{ env.GITHUB_REPOSITORY_OWNER_PART_SLUG_URL }}"
+        echo "   repository name     : ${{ env.GITHUB_REPOSITORY_NAME_PART_SLUG_URL }}"
+        echo "   ref                 : ${{ env.GITHUB_REF_SLUG_URL }}"
+        echo "   head ref            : ${{ env.GITHUB_HEAD_REF_SLUG_URL }}"
+        echo "   base ref            : ${{ env.GITHUB_BASE_REF_SLUG_URL }}"
+        echo "   event ref           : ${{ env.GITHUB_EVENT_REF_SLUG_URL }}"
+        echo "Short SHA variables"
+        echo "   sha                 : ${{ env.GITHUB_SHA_SHORT }}"
+        echo "   pull request sha    : ${{ env.GITHUB_EVENT_PULL_REQUEST_HEAD_SHA_SHORT }}"
+    - name: Checkout
+      uses: actions/checkout@v7
+      with:
+        ref: master
+        submodules: false
+        # Setting true above seems to lead to submodule updation problems.
+        fetch-depth: 1
+    - name: Update submodules
+      run: |
+        set -o xtrace
+        git submodule update  --init --recursive
+        git submodule update --remote --merge --recursive
+    - name: Set content to pull request
+      if: ${{ github.event_name == 'pull_request'}}
+      uses: actions/checkout@v7
+      with:
+        path: content
+    - name: Setup Hugo
+      uses: peaceiris/actions-hugo@v3
+      with:
+        hugo-version: "0.170.1"
+        # extended: true
+      # Step 3 - Clean and don't fail
+    - name: Clean build_github directory
+      run: rm -rf build_github
+    - name: Build hugo site pages
+      run: |
+        hugo
+    - name: Deploy
+      id: deploy
+      if: ${{ github.event_name != 'pull_request'}}
+      uses: peaceiris/actions-gh-pages@v4
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./build_github
+        publish_branch: gh-pages
+        force_orphan: true # git history growth - even on non-src branches - makes cloning slow.
+    - name: Trigger indexing
+      if: ${{ steps.deploy.conclusion == 'success'}}
+      uses: actions/github-script@v9
+      with:
+        github-token: ${{ secrets.GITHUB_TOKEN }}
+        script: |
+          await github.rest.actions.createWorkflowDispatch({
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            workflow_id: 'index_pages.yml',
+            ref: 'content',
+          })
