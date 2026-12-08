@@ -1,5 +1,5 @@
 +++
-title = "kar2pagAmbAL–kapAlIzvarar tirukkalyANam"
+title = "कऱ्पगाम्बाळ्–कपालीश्वरर् तिरुक्कल्याणम्"
 default_to_none = true
 id = "kar2pagAmbAL–kapAlIzvarar_tirukkalyANam"
 tags = [ "TamilnaduTempleFestivals", "CommonFestivals", "TempleFestivals",]

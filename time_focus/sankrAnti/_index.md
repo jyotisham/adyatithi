@@ -1,3 +1,3 @@
 +++
-title = "+sankrAnti"
+title = "+सङ्क्रान्ति"
 +++

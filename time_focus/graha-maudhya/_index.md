@@ -1,3 +1,3 @@
 +++
-title = "+graha-maudhya"
+title = "+ग्रह-मौढ्य"
 +++

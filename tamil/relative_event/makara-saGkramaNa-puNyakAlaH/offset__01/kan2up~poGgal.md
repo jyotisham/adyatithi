@@ -1,5 +1,5 @@
 +++
-title = "kan2up~poGgal"
+title = "कऩुप्-पॊङ्गल्"
 default_to_none = true
 id = "kan2up~poGgal"
 tags = [ "CommonFestivals",]

@@ -1,3 +1,3 @@
 +++
-title = "+puShkara"
+title = "+पुष्कर"
 +++

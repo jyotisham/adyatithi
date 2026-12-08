@@ -1,3 +1,3 @@
 +++
-title = "+vEGkaTAcalE vasantOtsava-samApanam"
+title = "+वेङ्कटाचले वसन्तोत्सव-समापनम्"
 +++

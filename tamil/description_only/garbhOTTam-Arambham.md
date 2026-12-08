@@ -1,5 +1,5 @@
 +++
-title = "garbhOTTam Arambham"
+title = "गर्भोट्टम् आरम्भम्"
 default_to_none = true
 id = "garbhOTTam-Arambham"
 tags = [ "LessCommonFestivals",]

@@ -1,3 +1,3 @@
 +++
-title = "+zakradhvajotthApanam"
+title = "+शक्रध्वजोत्थापनम्"
 +++

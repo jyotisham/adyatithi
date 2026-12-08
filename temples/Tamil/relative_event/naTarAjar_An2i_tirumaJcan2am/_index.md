@@ -1,3 +1,3 @@
 +++
-title = "+naTarAjar An2i tirumaJcan2am"
+title = "+नटराजर् आऩि तिरुमञ्चऩम्"
 +++

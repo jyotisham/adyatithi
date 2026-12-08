@@ -1,5 +1,5 @@
 +++
-title = "toNDaraDippoDiyAzhvAr tirunakSattiram"
+title = "तॊण्डरडिप्पॊडियाऴ्वार् तिरुनक्षत्तिरम्"
 default_to_none = true
 id = "toNDaraDippoDiyAzhvAr_tirunakSattiram"
 tags = [ "MahapurushaEvents", "AzhwarJayanti", "LessCommonFestivals",]

@@ -1,3 +1,3 @@
 +++
-title = "+mIn2AkSI tirukkalyANam"
+title = "+मीऩाक्षी तिरुक्कल्याणम्"
 +++

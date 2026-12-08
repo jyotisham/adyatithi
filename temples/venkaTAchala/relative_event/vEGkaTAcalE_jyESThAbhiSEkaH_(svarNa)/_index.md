@@ -1,3 +1,3 @@
 +++
-title = "+vEGkaTAcalE jyESThAbhiSEkaH (svarNa)"
+title = "+वेङ्कटाचले ज्येष्ठ-अभिद्येयकाभिषेकः (स्वर्ण-कवचम्)"
 +++

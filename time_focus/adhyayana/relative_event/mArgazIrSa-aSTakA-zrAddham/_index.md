@@ -1,3 +1,3 @@
 +++
-title = "+mArgazIrSa-aSTakA-zrAddham"
+title = "+मार्गशीर्ष-अष्टका-श्राद्धम्"
 +++

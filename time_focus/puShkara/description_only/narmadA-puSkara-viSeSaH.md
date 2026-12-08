@@ -1,5 +1,5 @@
 +++
-title = "narmadA-puSkara-viSeSaH"
+title = "नर्मदा-पुष्कर-विशेषः"
 default_to_none = true
 id = "narmadA-puSkara-viSeSaH"
 tags = [ "RareDays", "Pushkara",]

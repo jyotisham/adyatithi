@@ -1,3 +1,3 @@
 +++
-title = "+vyAsa-bhAgavatam"
+title = "+व्यास-भागवतम्"
 +++

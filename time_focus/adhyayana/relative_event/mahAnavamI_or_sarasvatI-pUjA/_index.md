@@ -1,3 +1,3 @@
 +++
-title = "+mahAnavamI or sarasvatI-pUjA"
+title = "+महानवमी/सरस्वती-पूजा"
 +++

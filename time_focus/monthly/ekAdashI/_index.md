@@ -1,3 +1,3 @@
 +++
-title = "+ekAdashI"
+title = "+एकादशी"
 +++

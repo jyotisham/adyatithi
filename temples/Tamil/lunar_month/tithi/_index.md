@@ -1,3 +1,3 @@
 +++
-title = "+tithi"
+title = "+तिथि"
 +++

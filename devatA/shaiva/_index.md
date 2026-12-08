@@ -1,3 +1,3 @@
 +++
-title = "+shaiva"
+title = "+शैव"
 +++

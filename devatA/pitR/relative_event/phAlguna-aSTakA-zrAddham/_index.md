@@ -1,3 +1,3 @@
 +++
-title = "+phAlguna-aSTakA-zrAddham"
+title = "+फाल्गुन-अष्टका-श्राद्धम्"
 +++

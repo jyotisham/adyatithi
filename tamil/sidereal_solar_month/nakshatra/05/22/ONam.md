@@ -1,5 +1,5 @@
 +++
-title = "ONam"
+title = "ओणम्"
 default_to_none = true
 id = "ONam"
 tags = [ "CommonFestivals",]

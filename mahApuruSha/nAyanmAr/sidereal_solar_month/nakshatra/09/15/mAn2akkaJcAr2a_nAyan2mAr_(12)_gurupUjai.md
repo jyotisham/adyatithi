@@ -1,5 +1,5 @@
 +++
-title = "mAn2akkaJcAr2a nAyan2mAr (12) gurupUjai"
+title = "माऩक्कञ्चाऱ नायऩ्मार् (१२) गुरुपूजै"
 default_to_none = true
 id = "mAn2akkaJcAr2a_nAyan2mAr_(12)_gurupUjai"
 tags = [ "NayanmarGurupujai", "LessCommonFestivals",]

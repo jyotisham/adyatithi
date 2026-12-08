@@ -1,3 +1,3 @@
 +++
-title = "+graha-yuddha"
+title = "+ग्रह-युद्ध"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+sthAlIpAkaH 16"
+title = "+पूर्ण-स्थालीपाकः"
 +++

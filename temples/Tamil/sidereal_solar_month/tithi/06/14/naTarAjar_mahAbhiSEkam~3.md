@@ -1,5 +1,5 @@
 +++
-title = "naTarAjar mahAbhiSEkam"
+title = "नटराजर् महाभिषेकम्"
 default_to_none = true
 id = "naTarAjar_mahAbhiSEkam~3"
 tags = [ "TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals",]

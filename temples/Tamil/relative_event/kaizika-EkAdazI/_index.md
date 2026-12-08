@@ -1,3 +1,3 @@
 +++
-title = "+kaizika-EkAdazI"
+title = "+कैशिक-एकादशी"
 +++

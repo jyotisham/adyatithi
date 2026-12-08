@@ -1,3 +1,3 @@
 +++
-title = "+kRtayugAdiH"
+title = "+कृतयुगादिः"
 +++

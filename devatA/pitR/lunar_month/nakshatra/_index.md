@@ -1,3 +1,3 @@
 +++
-title = "+nakshatra"
+title = "+नक्षत्र"
 +++

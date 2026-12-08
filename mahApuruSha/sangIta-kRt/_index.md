@@ -1,3 +1,3 @@
 +++
-title = "+sangIta-kRt"
+title = "+सङ्गीत-कृत्"
 +++

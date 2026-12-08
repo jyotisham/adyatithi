@@ -1,5 +1,5 @@
 +++
-title = "sindhu__brahmaputra-puSkara-viSeSaH"
+title = "सिन्धु/ब्रह्मपुत्र-पुष्कर-विशेषः"
 default_to_none = true
 id = "sindhu__brahmaputra-puSkara-viSeSaH"
 tags = [ "RareDays", "Pushkara",]

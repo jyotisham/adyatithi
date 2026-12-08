@@ -1,5 +1,5 @@
 +++
-title = "kar2avaigaL pin2cen2r2u"
+title = "कऱवैगळ् पिऩ्चॆऩ्ऱु"
 default_to_none = true
 id = "kar2avaigaL_pin2cen2r2u"
 tags = [ "TamilNaduFestivals", "CommonFestivals",]

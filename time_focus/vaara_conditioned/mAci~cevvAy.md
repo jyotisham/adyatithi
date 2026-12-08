@@ -1,5 +1,5 @@
 +++
-title = "mAci~cevvAy"
+title = "माचि-चॆव्वाय्"
 default_to_none = true
 id = "mAci~cevvAy"
 tags = [ "MonthWeekdayFestivals", "LessCommonFestivals",]

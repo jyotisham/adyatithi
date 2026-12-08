@@ -1,3 +1,3 @@
 +++
-title = "+devIparva"
+title = "+देवीपर्व"
 +++

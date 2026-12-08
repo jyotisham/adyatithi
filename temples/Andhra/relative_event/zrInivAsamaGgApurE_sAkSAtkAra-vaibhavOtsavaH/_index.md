@@ -1,3 +1,3 @@
 +++
-title = "+zrInivAsamaGgApurE sAkSAtkAra-vaibhavOtsavaH"
+title = "+श्रीनिवासमङ्गापुरे साक्षात्कार-वैभवोत्सवः"
 +++

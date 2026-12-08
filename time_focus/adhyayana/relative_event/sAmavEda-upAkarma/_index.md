@@ -1,3 +1,3 @@
 +++
-title = "+sAmavEda-upAkarma"
+title = "+सामवेद-उपाकर्म"
 +++

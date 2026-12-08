@@ -1,3 +1,3 @@
 +++
-title = "+tiruvizalUr gaGgAkarSaNa-mahOtsava-samApanam"
+title = "+तिरुविशलूर् गङ्गाकर्षण-महोत्सव-समापनम्"
 +++

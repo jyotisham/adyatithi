@@ -1,3 +1,3 @@
 +++
-title = "+zarannavarAtra-ArambhaH"
+title = "+शरन्नवरात्र-आरम्भः"
 +++

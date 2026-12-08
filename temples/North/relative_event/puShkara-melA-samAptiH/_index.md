@@ -1,3 +1,3 @@
 +++
-title = "+puShkara-melA-samAptiH"
+title = "+पुष्कर-मेला-समाप्तिः"
 +++

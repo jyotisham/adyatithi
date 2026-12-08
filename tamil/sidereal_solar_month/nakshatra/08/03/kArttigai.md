@@ -1,5 +1,5 @@
 +++
-title = "kArttigai"
+title = "कार्त्तिगै"
 default_to_none = true
 id = "kArttigai"
 tags = [ "CommonFestivals",]

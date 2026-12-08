@@ -1,5 +1,5 @@
 +++
-title = "tiruccendUr murugan2 AvaNit tiruvizhA toDakkam/koDiyEr2r2am"
+title = "तिरुच्चॆन्दूर् मुरुगऩ् आवणित् तिरुविऴा तॊडक्कम्/कॊडियेऱ्ऱम्"
 default_to_none = true
 id = "tiruccendUr_murugan2_AvaNit_tiruvizhA_toDakkam_or_koDiyEr2r2am"
 tags = [ "TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals",]

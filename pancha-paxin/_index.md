@@ -1,3 +1,3 @@
 +++
-title = "+pancha-paxin"
+title = "+पञ्च-पक्षिन्"
 +++

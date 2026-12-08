@@ -1,3 +1,3 @@
 +++
-title = "+dashamahAvidyA"
+title = "+दशमहाविद्या"
 +++

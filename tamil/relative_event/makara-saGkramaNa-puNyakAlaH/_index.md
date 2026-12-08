@@ -1,3 +1,3 @@
 +++
-title = "+makara-saGkramaNa-puNyakAlaH"
+title = "+मकर-सङ्क्रमण-पुण्यकालः"
 +++

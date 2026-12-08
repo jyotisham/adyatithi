@@ -1,5 +1,5 @@
 +++
-title = "viSukkan2i"
+title = "विषुक्कऩि"
 default_to_none = true
 id = "viSukkan2i"
 tags = [ "CommonFestivals", "SunSankranti",]

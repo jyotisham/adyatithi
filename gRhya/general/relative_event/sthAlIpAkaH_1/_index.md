@@ -1,3 +1,3 @@
 +++
-title = "+sthAlIpAkaH 1"
+title = "+दर्श-स्थालीपाकः"
 +++

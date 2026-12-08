@@ -1,3 +1,3 @@
 +++
-title = "+shakti"
+title = "+शक्ति"
 +++

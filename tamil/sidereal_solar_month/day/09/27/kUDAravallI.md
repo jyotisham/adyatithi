@@ -1,5 +1,5 @@
 +++
-title = "kUDAravallI"
+title = "कूडारवल्ली"
 default_to_none = true
 id = "kUDAravallI"
 tags = [ "TamilNaduFestivals", "CommonFestivals",]

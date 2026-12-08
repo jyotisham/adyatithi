@@ -1,3 +1,3 @@
 +++
-title = "+yoga"
+title = "+योग"
 +++

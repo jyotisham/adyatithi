@@ -1,5 +1,5 @@
 +++
-title = "kapAlI cavuDal vimAn2am"
+title = "कपाली चवुडल् विमाऩम्"
 default_to_none = true
 id = "kapAlI_cavuDal_vimAn2am"
 tags = [ "TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals",]

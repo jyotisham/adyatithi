@@ -1,3 +1,3 @@
 +++
-title = "+EkaviMzati-divasa-gaNapati-vrata-ArambhaH"
+title = "+एकविंशति-दिवस-गणपति-व्रत-आरम्भः"
 +++

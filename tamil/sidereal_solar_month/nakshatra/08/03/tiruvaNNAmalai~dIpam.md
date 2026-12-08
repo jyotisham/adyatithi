@@ -1,5 +1,5 @@
 +++
-title = "tiruvaNNAmalai~dIpam"
+title = "तिरुवण्णामलै-दीपम्"
 default_to_none = true
 id = "tiruvaNNAmalai~dIpam"
 tags = [ "CommonFestivals",]

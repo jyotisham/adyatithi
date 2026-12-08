@@ -1,3 +1,3 @@
 +++
-title = "+amAvAsyA"
+title = "+अमावास्या"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+yajurvEda-upAkarma"
+title = "+यजुर्वेद-उपाकर्म"
 +++

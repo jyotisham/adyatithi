@@ -1,3 +1,3 @@
 +++
-title = "+taittirIya-utsargaH paurNamAsyAm"
+title = "+तैत्तिरीय-उत्सर्गः पौर्णमास्याम्"
 +++

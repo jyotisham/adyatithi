@@ -1,3 +1,3 @@
 +++
-title = "+gRhyokta-sthAlIpAkaH 16"
+title = "+स्थालीपाकः (गृह्योक्तमानम्) १६"
 +++

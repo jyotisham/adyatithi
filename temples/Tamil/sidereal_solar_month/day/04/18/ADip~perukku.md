@@ -1,5 +1,5 @@
 +++
-title = "ADip~perukku"
+title = "आडिप्-पॆरुक्कु"
 default_to_none = true
 id = "ADip~perukku"
 tags = [ "TamilnaduTempleFestivals", "CommonFestivals", "TempleFestivals",]

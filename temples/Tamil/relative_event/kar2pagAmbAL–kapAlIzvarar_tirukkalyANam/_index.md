@@ -1,3 +1,3 @@
 +++
-title = "+kar2pagAmbAL–kapAlIzvarar tirukkalyANam"
+title = "+कऱ्पगाम्बाळ्–कपालीश्वरर् तिरुक्कल्याणम्"
 +++

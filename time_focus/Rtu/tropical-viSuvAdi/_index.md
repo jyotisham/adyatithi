@@ -1,3 +1,3 @@
 +++
-title = "+tropical-viSuvAdi"
+title = "+tropical-विषुवादि"
 +++

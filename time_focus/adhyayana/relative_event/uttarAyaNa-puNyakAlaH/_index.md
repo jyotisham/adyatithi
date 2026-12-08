@@ -1,3 +1,3 @@
 +++
-title = "+uttarAyaNa-puNyakAlaH"
+title = "+उत्तरायण-पुण्यकालः"
 +++

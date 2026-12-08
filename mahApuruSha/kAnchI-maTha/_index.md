@@ -1,5 +1,5 @@
 +++
-title = "+kAnchI-maTha"
+title = "+काञ्ची-मठ"
 +++
 
 # kanchi-matha-festivals

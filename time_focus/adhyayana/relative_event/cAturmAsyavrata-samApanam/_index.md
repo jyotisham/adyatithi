@@ -1,3 +1,3 @@
 +++
-title = "+cAturmAsyavrata-samApanam"
+title = "+चातुर्मास्यव्रत-समापनम्"
 +++

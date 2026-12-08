@@ -1,3 +1,3 @@
 +++
-title = "+dakSiNAyana-puNyakAlaH"
+title = "+दक्षिणायन-पुण्यकालः"
 +++

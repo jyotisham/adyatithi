@@ -1,3 +1,3 @@
 +++
-title = "+nakta-vrata-yoga"
+title = "+नक्त-व्रत-योग"
 +++

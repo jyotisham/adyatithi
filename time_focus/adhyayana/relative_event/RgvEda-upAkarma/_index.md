@@ -1,3 +1,3 @@
 +++
-title = "+RgvEda-upAkarma"
+title = "+ऋग्वेद-उपाकर्म"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+cAturmAsya-dvitIyA~1"
+title = "+चातुर्मास्य-द्वितीया~१"
 +++

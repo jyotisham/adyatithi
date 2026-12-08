@@ -1,3 +1,3 @@
 +++
-title = "+dazaharA or gaGgAvataraNam or dazapApaharA~dazamI"
+title = "+दशहरा/गङ्गावतरणम्/दशपापहरा-दशमी"
 +++

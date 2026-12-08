@@ -1,5 +1,5 @@
 +++
-title = "bharaNI~dIpam"
+title = "भरणी-दीपम्"
 default_to_none = true
 id = "bharaNI~dIpam"
 tags = [ "CommonFestivals",]

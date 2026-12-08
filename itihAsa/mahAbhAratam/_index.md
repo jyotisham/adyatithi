@@ -1,3 +1,3 @@
 +++
-title = "+mahAbhAratam"
+title = "+महाभारतम्"
 +++

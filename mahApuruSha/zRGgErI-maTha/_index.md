@@ -1,3 +1,3 @@
 +++
-title = "+zRGgErI-maTha"
+title = "+शृङ्गेरी-मठ"
 +++

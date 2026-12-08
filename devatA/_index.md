@@ -1,3 +1,3 @@
 +++
-title = "+devatA"
+title = "+देवता"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+purANa"
+title = "+पुराण"
 +++

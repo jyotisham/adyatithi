@@ -1,3 +1,3 @@
 +++
-title = "+vaiShNava"
+title = "+वैष्णव"
 +++

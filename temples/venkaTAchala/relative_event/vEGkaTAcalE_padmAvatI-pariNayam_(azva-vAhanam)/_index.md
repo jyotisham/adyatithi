@@ -1,3 +1,3 @@
 +++
-title = "+vEGkaTAcalE padmAvatI-pariNayam (azva-vAhanam)"
+title = "+वेङ्कटाचले पद्मावती-परिणयम् (अश्व-वाहनम्)"
 +++

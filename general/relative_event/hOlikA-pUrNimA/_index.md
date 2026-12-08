@@ -1,3 +1,3 @@
 +++
-title = "+hOlikA-pUrNimA"
+title = "+होलिका-पूर्णिमा"
 +++

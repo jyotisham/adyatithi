@@ -1,3 +1,3 @@
 +++
-title = "+trEtAyugAdiH"
+title = "+त्रेतायुगादिः"
 +++

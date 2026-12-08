@@ -1,5 +1,5 @@
 +++
-title = "SaTtilA-EkAdazI"
+title = "षट्तिला-एकादशी"
 default_to_none = true
 id = "SaTtilA-EkAdazI"
 tags = [ "MonthlyVratam", "EkadashiVratam", "LessCommonFestivals",]

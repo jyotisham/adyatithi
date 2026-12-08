@@ -1,3 +1,3 @@
 +++
-title = "+kRttikA-maNDala-pArAyaNa-ArambhaH"
+title = "+कृत्तिका-मण्डल-पारायण-आरम्भः"
 +++

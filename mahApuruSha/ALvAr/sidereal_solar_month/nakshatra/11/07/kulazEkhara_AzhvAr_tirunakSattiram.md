@@ -1,5 +1,5 @@
 +++
-title = "kulazEkhara AzhvAr tirunakSattiram"
+title = "कुलशेखर आऴ्वार् तिरुनक्षत्तिरम्"
 default_to_none = true
 id = "kulazEkhara_AzhvAr_tirunakSattiram"
 tags = [ "MahapurushaEvents", "AzhwarJayanti", "LessCommonFestivals",]

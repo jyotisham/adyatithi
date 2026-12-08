@@ -1,5 +1,5 @@
 +++
-title = "varagUr ur2iyaDi utsavam"
+title = "वरगूर् उऱियडि उत्सवम्"
 default_to_none = true
 id = "varagUr_ur2iyaDi_utsavam"
 tags = [ "TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals",]

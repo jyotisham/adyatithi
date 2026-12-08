@@ -1,3 +1,3 @@
 +++
-title = "+zAkavrata-ArambhaH"
+title = "+शाकव्रत-आरम्भः"
 +++

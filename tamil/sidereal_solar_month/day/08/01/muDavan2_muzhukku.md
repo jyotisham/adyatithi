@@ -1,5 +1,5 @@
 +++
-title = "muDavan2 muzhukku"
+title = "मुडवऩ् मुऴुक्कु"
 default_to_none = true
 id = "muDavan2_muzhukku"
 tags = [ "CommonFestivals",]

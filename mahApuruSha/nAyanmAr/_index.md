@@ -1,3 +1,3 @@
 +++
-title = "+nAyanmAr"
+title = "+नायऩ्मार्"
 +++

@@ -1,5 +1,5 @@
 +++
-title = "piTTukku maN cumanda lIlai"
+title = "पिट्टुक्कु मण् चुमन्द लीलै"
 default_to_none = true
 id = "piTTukku_maN_cumanda_lIlai"
 tags = [ "PuranaEvents", "LessCommonFestivals",]

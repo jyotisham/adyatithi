@@ -1,3 +1,3 @@
 +++
-title = "+vRSabha-ravi-saGkramaNa-viSNupadI-puNyakAlaH"
+title = "+वृषभ-रवि-सङ्क्रमण-विष्णुपदी-पुण्यकालः"
 +++

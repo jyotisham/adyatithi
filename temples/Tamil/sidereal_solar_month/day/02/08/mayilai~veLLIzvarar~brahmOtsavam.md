@@ -1,5 +1,5 @@
 +++
-title = "mayilai~veLLIzvarar~brahmOtsavam"
+title = "मयिलै-वॆळ्ळीश्वरर्-ब्रह्मोत्सवम्"
 default_to_none = true
 id = "mayilai~veLLIzvarar~brahmOtsavam"
 tags = [ "TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals",]

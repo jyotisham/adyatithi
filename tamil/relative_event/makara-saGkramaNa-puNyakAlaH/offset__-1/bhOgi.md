@@ -1,5 +1,5 @@
 +++
-title = "bhOgi"
+title = "भोगि"
 default_to_none = true
 id = "bhOgi"
 tags = [ "CommonFestivals",]

@@ -1,3 +1,3 @@
 +++
-title = "+adhyayana"
+title = "+अध्ययन"
 +++

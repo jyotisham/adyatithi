@@ -1,3 +1,3 @@
 +++
-title = "+tropical-ayanAdi"
+title = "+tropical-अयनादि"
 +++

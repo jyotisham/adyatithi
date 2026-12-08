@@ -1,3 +1,3 @@
 +++
-title = "+tiruccendUr AvaNit tiruvizhA nir2aivu"
+title = "+तिरुच्चॆन्दूर् आवणित् तिरुविऴा निऱैवु"
 +++

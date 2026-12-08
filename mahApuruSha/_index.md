@@ -1,3 +1,3 @@
 +++
-title = "+mahApuruSha"
+title = "+महापुरुष"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+lakShmI"
+title = "+लक्ष्मी"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+nirnaya"
+title = "+निर्णय"
 +++

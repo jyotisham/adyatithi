@@ -1,3 +1,3 @@
 +++
-title = "+manvAdiH~(cAkSuSaH~[6])"
+title = "+मन्वादिः-(चाक्षुषः-[६])"
 +++

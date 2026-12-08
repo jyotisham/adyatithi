@@ -1,3 +1,3 @@
 +++
-title = "+graha"
+title = "+ग्रह"
 +++

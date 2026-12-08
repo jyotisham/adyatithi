@@ -1,3 +1,3 @@
 +++
-title = "+amrita-siddhi"
+title = "+अमृत-सिद्धि"
 +++

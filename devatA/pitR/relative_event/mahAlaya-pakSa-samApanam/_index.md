@@ -1,3 +1,3 @@
 +++
-title = "+mahAlaya-pakSa-samApanam"
+title = "+महालय-पक्ष-समापनम्"
 +++

@@ -1,3 +1,3 @@
 +++
-title = "+mAdhva-misc"
+title = "+माध्व-misc"
 +++

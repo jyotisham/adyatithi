@@ -1,3 +1,3 @@
 +++
-title = "+vAlmIki-rAmAyaNam"
+title = "+वाल्मीकि-रामायणम्"
 +++

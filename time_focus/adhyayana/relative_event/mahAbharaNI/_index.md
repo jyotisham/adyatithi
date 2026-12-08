@@ -1,3 +1,3 @@
 +++
-title = "+mahAbharaNI"
+title = "+महाभरणी"
 +++
