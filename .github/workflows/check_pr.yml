@@ -48,6 +48,8 @@ jobs:
             fi
           done <<< "$CHANGED"
           echo "Copied $COUNT file(s) to content/"
+      - name: Check festival structure and Devanagari title conventions
+        run: python3 _pr_content/.github/scripts/check_structure.py _pr_content
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:

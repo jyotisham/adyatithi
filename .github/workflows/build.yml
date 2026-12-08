@@ -67,6 +67,8 @@ jobs:
       uses: actions/checkout@v7
       with:
         path: content
+    - name: Check festival structure and Devanagari title conventions
+      run: python3 content/.github/scripts/check_structure.py content
     - name: Setup Hugo
       uses: peaceiris/actions-hugo@v3
       with:
