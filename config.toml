@@ -1,0 +1,32 @@
+baseURL = "https://jyotisham.github.io/adyatithi/"
+languageCode = "en-us"
+title = "अद्यतिथिः Adyatithi"
+theme = "sanskrit-documentation-theme-hugo"
+publishDir = "build_github"
+disablePathToLower = true
+
+[params]
+githubEditMePathBase = "https://github.com/jyotisham/adyatithi/edit/content/"
+contactLink = "https://github.com/jyotisham/adyatithi/issues/new"
+build_img = "https://github.com/jyotisham/adyatithi/actions/workflows/build.yml/badge.svg"
+build_url = "https://github.com/jyotisham/adyatithi/actions/workflows/build.yml"
+env = "production"
+
+[outputs]
+home = ["HTML", "RSS", "JSON", "CSV"]
+section = ["HTML"]
+taxonomy = ["HTML"]
+term = ["HTML"]
+
+[services.rss]
+  limit = 100
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+
+[markup.goldmark.parser.attribute]
+block = true
+title = true

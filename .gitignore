@@ -1,0 +1,3 @@
+build_github/
+.hugo_build.lock
+resources/_gen/
