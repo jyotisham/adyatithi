@@ -26,6 +26,14 @@ One can run the migrator script (jyotisha/panchaanga/temporal/festival/rules/mig
 - Where possible, please try to ensure that filename matches id field. (This will be periodically enforced anyway with scripts.)
 - Human-readable fields (`## Timing`, `## Description (<lang>)`, `## Shlokas`, `## References`) live in the Markdown body (supporting comments marked as `+++(some comment)+++`), while structured metadata (`title`, `id`, `tags`, `timing`, `names`) lives in TOML frontmatter. It is up to consumers to convert this appropriately for presentation to users.
 
+### Hugo page and section titles
+- Festival `.md` frontmatter `title` must be in **Devanāgarī** (taken from `names.sa[0]`, or transliterated to Devanāgarī from `names.ta[0]` or `id` when `names.sa` is absent — never left in extended HK).
+- Directory `_index.md` frontmatter `title` uses the `+` prefix:
+  - Indic folder names and `relative_event` folder names use **Devanāgarī** (e.g. `+पुष्कर`, `+देवता`, `+तिथि`, `+नक्षत्र`).
+  - Regional folders use **Sanskrit names in Devanāgarī** (e.g. `+आन्ध्रदेशः`, `+केरलम्`, `+महाराष्ट्रम्`, `+उत्तरभारतम्`, `+उत्कलः (ओड्रदेशः)`, `+द्रविडदेशः (तमिऴ्)`).
+  - Hybrid English/Indic folder names write the **Indic part in Devanāgarī** and keep the English part in English (e.g. `+आपस्तम्ब (seasonal)`, `+माध्व-misc`, `+tropical-अयनादि`, `+तिथि-वार-combinations`, `+योग intersections`).
+  - Purely English or numeric structural folders keep English/numbers (e.g. `+lunar month`, `+description only`, `+01`, `+offset  00`).
+
 ### Extra timing information
 - Basic information about festival timing is covered in the "Path within repository" section.
 - Festivals are associated with kaala-s (time intervals), which may be one of `प्राक्तनारुणोदयः`, `सूर्योदयः`, `सूर्यास्तमयः`, `चन्द्रोदयः`, `पूर्वाह्णः`, `अपराह्णः` etc.. The default kaala is assumed to be `सूर्योदयः`. An `anga` (such as `tithi`) intersecting with an appropriate kaala determines a "festival".
@@ -35,5 +43,5 @@ One can run the migrator script (jyotisha/panchaanga/temporal/festival/rules/mig
 - `प्राक्तनारुणोदयः` refers to the dawn _preceding_ a given day.
 
 ## Language and script
-- Names can be provided in a variety of languages. Please use the best/ common script for the language (usually the native script). 
-  - Exception to the above: Tamil names are stored in HK (because the latter differentiates between vargIya consonants!)
+- Names in `names` can be provided in a variety of languages. Please use the best/ common script for the language (usually the native script). 
+  - Exception to the above: Tamil entries in `names.ta` are stored in extended HK (`HK_DRAVIDIAN`, because the latter differentiates between vargIya consonants!), while their Hugo frontmatter `title` is still rendered in Devanāgarī.

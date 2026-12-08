@@ -1,3 +1,3 @@
 +++
-title = "+vaara conditioned"
+title = "+वार conditioned"
 +++

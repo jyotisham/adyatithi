@@ -1,3 +1,3 @@
 +++
-title = "+Maharashtra"
+title = "+महाराष्ट्रम्"
 +++

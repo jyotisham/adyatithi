@@ -1,3 +1,3 @@
 +++
-title = "+yoga intersections"
+title = "+योग intersections"
 +++

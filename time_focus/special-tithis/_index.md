@@ -1,3 +1,3 @@
 +++
-title = "+special-tithis"
+title = "+special-तिथयः"
 +++

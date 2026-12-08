@@ -1,3 +1,3 @@
 +++
-title = "+tithi-vara-combinations"
+title = "+तिथि-वार-combinations"
 +++
