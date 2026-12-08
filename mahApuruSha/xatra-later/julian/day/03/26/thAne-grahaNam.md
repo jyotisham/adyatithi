@@ -30,3 +30,13 @@ On Saturday at 11 p.m. the Mahrattas captured a water-tower in Thana creek and e
 
 ### Aftermath
 Salsette fort held on till 16 May 1739 +++(??)+++.
+
+## References
+### Primary
+- Maratha campaign correspondence (1737) in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai); Portuguese North Konkan records
+
+### Secondary
+- G. S. Sardesai, *New History of the Marathas*, Vol. 2 (Phoenix Publications, 1957), pp. 88–92
+- Uday S. Kulkarni, *The Era of Baji Rao* (Mula-Mutha Publishers, 2020)
+- [Chimaji Appa (Wikipedia)](https://en.wikipedia.org/wiki/Chimaji_Appa)
+- [Battle of Vasai (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Vasai)

@@ -27,3 +27,11 @@ On December 10th he proceed to attack the Loni that stood the north-east of Delh
 
 ### Context
 Timur was on his way to wrest Delhi and India from the Tughlaqs, who had weakened.
+
+## References
+### Primary
+- *Malfuzat-i-Timuri*; Sharaf al-Din Ali Yazdi, *Zafarnama* (account of Timur's assault on Loni, December 1398)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Delhi Sultanate* (*The History and Culture of the Indian People*, Vol. 6, Bharatiya Vidya Bhavan, 1960), p. 118
+- [Sack of Delhi (1398) (Wikipedia)](https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398))

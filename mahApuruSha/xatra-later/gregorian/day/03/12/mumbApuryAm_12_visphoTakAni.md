@@ -27,3 +27,12 @@ In 2006, 100 of 129 accused were found to be guilty and were convicted (includin
 On 10 July 2006, the Chief Minister of Maharashtra, Sharad Pawar, admitted that he had "deliberately misled" people following the 1993 Mumbai bombings by adding the name of a "13th" Muslim-dominated locality for "communal peace". He also admitted to lying about evidence recovered and misleading people into believing that it pointed to the Tamil Tigers as possible suspects.
 
 Infuriated at the bombings, Ibrahim's right-hand man, Chotta Rajan, split from the organisation and took most of the leadership-level Hindu aides with him, including Sadhu, Jaspal Singh and Mohan Kotiyan. The ensuing war continued even 25 years later, involving 100s of deaths. 10+ accused (including Salim Kurla, Majeed Khan, Shakil Ahmed, Mohammed Jindran, Hanif Kadawala, Akbar Abu Sama Khan and Mohammed Latif) were assassinated by Rajan's hitmen. Chhota Rajan is believed to have assisted Indian intelligence agencies as well (while being targetted by pAkistan's ISI).
+
+## References
+### Primary
+- Designated TADA Court (Justice P. D. Kode) verdict (2006–2007) and Supreme Court of India judgment on the 1993 Bombay serial blasts
+- [*The Hindu* — Timeline: 1993 Mumbai blasts and after](https://www.thehindu.com/news/national/timeline-1993-mumbai-blasts-and-after/article61476052.ece)
+
+### Secondary
+- [*BBC News* — How the 1993 blasts changed Mumbai forever (30 July 2015)](https://www.bbc.com/news/world-asia-india-33713846)
+- [1993 Bombay bombings (Wikipedia)](https://en.wikipedia.org/wiki/1993_Bombay_bombings)

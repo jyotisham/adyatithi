@@ -27,3 +27,12 @@ He had gone there in support of Dogra Hindus who were being brutally suppressed 
 He was leader of Hindu mahAsabhA and founder of Bhartiya Jana Sangh.
 
 Aftermath: The requirement for having ID cards for Indian citizens entering kAshmIr was removed. On 5 August 2019, long after congress days were over, Article 370 granting special status to kAshmIr was abrogated.
+
+## References
+### Primary
+- Jammu & Kashmir government medical and detention records (June 1953) and Bharatiya Jana Sangh / Parliamentary records on Syama Prasad Mukherjee's arrest and death in Srinagar
+
+### Secondary
+- Craig Baxter, *The Jana Sangh: A Biography of an Indian Political Party* (University of Pennsylvania Press, 1969), [Archive.org](https://archive.org/details/janasanghabiographyofanindianpoliticalpartycraigbaxteroup_628_u)
+- Walter K. Andersen and Shridhar D. Damle, *The Brotherhood in Saffron: The Rashtriya Swayamsevak Sangh and Hindu Revivalism* (Vistaar / Westview, 1987), [Archive.org](https://archive.org/details/TheBrotherhoodInSaffronWalterK.AndersenShridharD.Damle)
+- [Shyama Prasad Mukherjee (Wikipedia)](https://en.wikipedia.org/wiki/Shyama_Prasad_Mukherjee)

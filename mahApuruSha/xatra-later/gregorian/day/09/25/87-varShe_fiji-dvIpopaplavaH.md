@@ -32,3 +32,11 @@ On this day, Indigenous Christian Fijians led by Sitiveni Rabuka effected a mili
 - The coups triggered much emigration by Indo-Fijians (particularly skilled workers), making them a minority by 1994. 
 - Fiji's economy contracted by as much as 7.8% between 1987 and 1988, due to a major downturn in tourism and sugar production.
 - Further coups happened in 2000-s.
+
+## References
+### Primary
+- Fiji 1987 military coup decrees (May and 25 September 1987); Congressional Research Service Report RS20690, [*Fiji Islands Political Crisis*](https://crsreports.congress.gov/product/pdf/RS/RS20690)
+
+### Secondary
+- Roderick Alley, "Fiji's Coups of 1987 and 2000: A Comparison", *Victoria University of Wellington Law Review / Hors Série*, Vol. 1 (2001), pp. 217–234
+- [1987 Fijian coups d'état (Wikipedia)](https://en.wikipedia.org/wiki/1987_Fijian_coups_d%27%C3%A9tat)

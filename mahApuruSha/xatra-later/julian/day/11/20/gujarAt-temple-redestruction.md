@@ -23,3 +23,11 @@ Event occured on 1665-11-20 (julian).
 On this day, Awrangzeb ordered redestruction of temples being reconstructed in Gujarat.
 
 > As it has come to His Majesty’s knowledge that some inhabitants of the mahals appertaining to the province of Gujarat have again built the temples which had been demolished by imperial order before his accession...therefore, His Majesty orders that the formerly demolished and recently restored temples should be pulled down.
+
+## References
+### Primary
+- Ali Muhammad Khan, *Mirat-i-Ahmadi* (text of Aurangzeb's *farman* dated 20 November 1665 ordering demolition of rebuilt temples in Gujarat)
+
+### Secondary
+- Jadunath Sarkar, *History of Aurangzib*, Vol. 3
+- Sita Ram Goel, *Hindu Temples: What Happened to Them*, Vol. 2

@@ -24,3 +24,12 @@ Event occured on 1659-11-28 (julian).
 
 ## Description (en)
 Panhala fell on the 2nd night of the siege! Just 18 days after the slaying of Afzal Khan!
+
+## References
+### Primary
+- *Jedhe Shakavali* (Mārgaśīrṣa Kṛṣṇa Navamī / 28 November 1659 O.S.); Paramānanda, *Śivabhārata*
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times* (1920)
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)
+- [Panhala Fort (Wikipedia)](https://en.wikipedia.org/wiki/Panhala_Fort)

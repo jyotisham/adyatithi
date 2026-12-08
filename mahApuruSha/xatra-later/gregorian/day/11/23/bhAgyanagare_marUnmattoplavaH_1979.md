@@ -28,3 +28,10 @@ In 1979, dramatic events shook the Muslim world: revolution in Iran at the hands
 ### Aftermath
 The riots stopped only after Saudi Arabia regained control of Grand Mosque in Mecca.  
 After the riots, the Congress Government led by then CM Chenna Reddy did not take ANY action against MIM rioters.
+
+## References
+### Primary
+- Andhra Pradesh Police and press reports on the November 1979 Hyderabad communal disturbances around Charminar
+
+### Secondary
+- [*The Hindu* — As protests roil Charminar, Hyderabad's heritage slowly vanishes](https://www.thehindu.com/news/national/andhra-pradesh/As-protests-roil-Charminar-Hyderabad%E2%80%99s-heritage-slowly-vanishes/article12059217.ece)

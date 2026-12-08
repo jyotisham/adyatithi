@@ -29,3 +29,10 @@ In April 1971, a member of the Razakar forces, Kenan Uddin Sarkar of Ramchandrap
 According to the most conservative reports, the casualty figure is 85. Eight local Muslims, who had witnessed the massacre were also killed later. According to other version, around 125 Hindus died in the massacre. 
 
 After the victory in the Liberation War, the local people executed Kenan Uddin Sarkar by the method of Jabiha.
+
+## References
+### Primary
+- Bangladesh Liberation War genocide documentation and local Dinajpur survivor testimonies (17 April 1971)
+
+### Secondary
+- [Akhira massacre (Wikipedia)](https://en.wikipedia.org/wiki/Akhira_massacre)

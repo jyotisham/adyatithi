@@ -32,3 +32,13 @@ According to popular legend, Raghunathrao had sent a message to Sumer Singh Gard
 The Chief Justice, Ram Shastri Prabhune was asked to conduct an investigation into the incident, and Raghunathrao, Anandibai and Sumer Singh Gardi were all prosecuted in absentia. Although Raghunathrao was acquitted, Anandibai was declared an offender and Sumer Singh Gardi the culprit. Sumer Singh Gardi died mysteriously in Patna, Bihar in 1775, and Anandibai performed Hindu rituals to absolve her sins. Kharag Singh and Tulaji Pawar were handed over by Hyder Ali back to the government and they were tortured to death.
 
 As the result of the murder, senior ministers and generals of the Maratha confederacy formed a regency council, known as the "Baarbhai Council", to conduct of the affairs of the state in the name of his soon to be born son, mAdhavarAv 2.
+
+## References
+### Primary
+- Contemporary Marathi state papers and judicial inquiry of Ram Shastri Prabhune (*Selections from the Peshwa Daftar*, ed. G. S. Sardesai)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977), pp. 204–205
+- G. S. Sardesai, *New History of the Marathas*, Vol. 3: *Sunset over Maharashtra (1772–1848)* (Phoenix Publications, 1948)
+- Kaushik Roy, *India's Historic Battles* (Permanent Black, 2004), pp. 89–91
+- [Assassination of Narayan Rao (Wikipedia)](https://en.wikipedia.org/wiki/Assassination_of_Narayan_Rao)

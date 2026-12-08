@@ -21,3 +21,10 @@ Event occured on 1673-10-13 (julian).
 
 ## Description (en)
 shivAjI set out on vijaya-dashamI on his coastal campaign, arrived in satArA, thence plundered bankApur.
+
+## References
+### Primary
+- *Jedhe Shakavali* (Āśvina Śukla Daśamī / Vijayādaśamī, Śaka 1595 / October 1673); English East India Company Karwar Factory correspondence
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*, Ch. 8 ([Wikisource](https://en.wikisource.org/wiki/Shivaji_and_His_Times/Chapter_8))

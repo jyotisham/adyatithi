@@ -30,3 +30,13 @@ Context: Asheri Fort, another strategically important fort, is in Palghar distri
 
 Aftermath -  
 Congratulations poured on Chimaji Appa. Khandoji Mankar and other Maratha commanders and unit of artillery fired shots to celebrate the victory. After the fall of Tarapur on 3 Feb 1739 Chimaji Appa immediately sent force of 4000 infantry & 5000 cavalry to capture Asheri under Haripant.
+
+## References
+### Primary
+- Maratha campaign dispatches in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai) and Portuguese North Konkan (*Provincia do Norte*) chronicles of the 1739 Bassein campaign
+
+### Secondary
+- G. S. Sardesai, *New History of the Marathas*, Vol. 2
+- District Palghar, Government of Maharashtra, [Tarapur Fort](https://palghar.gov.in/en/tourist-place/tarapur-fort/)
+- [Tarapur fort (Wikipedia)](https://en.wikipedia.org/wiki/Tarapur_fort)
+- [Chimaji Appa (Wikipedia)](https://en.wikipedia.org/wiki/Chimaji_Appa)

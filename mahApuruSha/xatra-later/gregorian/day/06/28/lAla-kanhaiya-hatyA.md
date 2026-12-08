@@ -43,3 +43,10 @@ A handful of people were there at the place, all fled - only a Rajput assistant,
 Members of Hindu organizations instantly protested, and refused to allow the police to remove the body until the culprits were captured at 8 PM.
 
 Local authorities of Udaipur imposed a 24-hour curfew and blocked internet access across the state of Rajasthan. Thousands of people rallied and protested in udayapura. Within a day of the murder, hindus had gathered over a crore rupees for the Hindu tailor's family and that of the injured Ishvar Singh.
+
+## References
+### Primary
+- National Investigation Agency (NIA) charge sheet and Special Court proceedings (Jaipur, February 2024); contemporary press reports: [*The Hindu* (28 June 2022)](https://www.thehindu.com/news/national/other-states/tailor-murdered-in-rajasthans-udaipur-assailants-film-crime/article65576740.ece) and [*CNN* (29 June 2022)](https://www.cnn.com/2022/06/29/india/india-udaipur-hindu-muslim-killing-intl-hnk/index.html)
+
+### Secondary
+- [Murder of Kanhaiya Lal (Wikipedia)](https://en.wikipedia.org/wiki/Murder_of_Kanhaiya_Lal)

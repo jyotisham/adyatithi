@@ -27,3 +27,13 @@ Dattaji fought very bravely. At last, he was severely wounded and collapsed on t
 The tale of how Dattaji, Jayaji Scindia, Malharrao Holkar came close to renovating Kashi temple but then failed is interesting. The trio sent a msg to Kashi Pandits in 1750 that they were coming to renovate the temple. However, the Pandits refused due to Muslim fear.
 
 Sources: Uday Kulkarni.
+
+## References
+### Primary
+- Contemporary Marathi dispatches from the northern campaign (1759–1760) in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai) and V. K. Rajwade, *Marāṭhyāñcyā Itihāsācī Sādhane*
+
+### Secondary
+- Uday S. Kulkarni, *Solstice at Panipat: 14 January 1761* (Mula-Mutha Publishers, 2011)
+- Jadunath Sarkar, *Fall of the Mughal Empire*, Vol. 2
+- Jaswant Lal Mehta, *Advanced Study in the History of Modern India 1707–1813* (Sterling/New Dawn, 2005), pp. 258, 262
+- [Dattaji Rao Scindia (Wikipedia)](https://en.wikipedia.org/wiki/Dattaji_Rao_Scindia)

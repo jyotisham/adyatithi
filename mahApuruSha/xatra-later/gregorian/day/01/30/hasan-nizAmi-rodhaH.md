@@ -39,3 +39,13 @@ Codename of Rajguru in this operation was "M" - "M" for Maratha. Veer Savarkar h
 ### Aftermath
 Hassan, although alive, got the message. Conversions stopped in CP.  
 Though consoled by his colleagues Shiv Verma and Chandrashekhara AzAd, it is reported that he always felt guilty at killing the wrong person.
+
+## References
+### Primary
+- Khwaja Hasan Nizami, *Fātamī Dāwat-i-Islām* (1920), [Archive.org](https://archive.org/details/in.ernet.dli.2015.498105)
+- Collected Works of Mahatma Gandhi (objections to Hasan Nizami's conversion pamphlets)
+
+### Secondary
+- Sita Ram Goel, *Muslim Separatism: Causes and Consequences* (Voice of India, 1983)
+- [Shivaram Rajguru (Wikipedia)](https://en.wikipedia.org/wiki/Shivaram_Rajguru)
+- [Khwaja Hasan Nizami (Wikipedia)](https://en.wikipedia.org/wiki/Khwaja_Hasan_Nizami)

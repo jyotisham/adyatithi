@@ -28,3 +28,12 @@ Khando Vishnu Sathe on a cycle on his way back to Pune city shouted at a home "�
 
 ### Context:
 That year, in spite of the plague, British were adamant to conduct Matric exams of the students (10/11th equivalent.) Angered by the rude and adamant behavior of the officers, the Chapekar brothers burned the exam canopy down to ashes. The British officers used to examine the ppl, especially women, publicly by removing their cloths and molesting them. Many women were raped and molested by these officers who were appointed "Just to examine".
+
+## References
+### Primary
+- Damodar Hari Chapekar's autobiography (*Vṛttānta*, written in Yerawada Jail, 1898); Bombay Presidency Police / Poona Plague Committee records (22 June 1897)
+
+### Secondary
+- David Arnold, *Science, Technology and Medicine in Colonial India* (Cambridge University Press, 2002)
+- Mridula Ramanna, *Health Care in Bombay Presidency, 1896–1930* (Primus Books, 2012), pp. 19–21
+- [Chapekar brothers (Wikipedia)](https://en.wikipedia.org/wiki/Chapekar_brothers)

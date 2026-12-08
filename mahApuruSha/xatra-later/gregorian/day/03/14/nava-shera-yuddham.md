@@ -27,3 +27,12 @@ Angered by his defeats, Azem Khan recaptured Peshawar in 1822, he made a call fo
 
 ### Aftermath
 The tribesman of Khattaks and Yousafzais suffered enormous casualties due to the Sikh artillery. Swiftly securing Nowshera, Ranjit Singh's forces captured Peshawar and reached Jamrud itself.
+
+## References
+### Primary
+- Sohan Lal Suri, *Umdat-ut-Tawarikh* (Daftar II, court chronicle of Maharaja Ranjit Singh)
+
+### Secondary
+- Hari Ram Gupta, *History of the Sikhs*, Vol. 5: *The Sikh Lion of Lahore (Maharaja Ranjit Singh, 1799–1839)*
+- G. S. Chhabra, *The Advanced Study in History of the Punjab*, Vol. 2 (1962)
+- [Battle of Nowshera (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Nowshera)

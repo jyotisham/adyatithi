@@ -26,3 +26,11 @@ shivAjI was under strict house arrest since 25th May after his petition to retur
 
 jayasiMha too helped: "After the incident of 12th May, the Emperor had written to Jai Singh informing him of what had occurred and had asked for his advice in the matter. To this, according to the Alamgirnama, Jai Singh had replied that as he had concluded a treaty and covenant with Shivaji, he would be obliged if Shivaji's offences would be pardoned and that such a policy would also be advantageous in view of the campaign against Bijapur. He also instructed Ram Singh to ensure that Shivaji remained safe and the sanctity of his and Ram Singh's promises to Shivaji remained inviolate. At first Jai Singh had even beseeched the Emperor to let Shivaji return home.
 "
+
+## References
+### Primary
+- Rajasthani *akhbarat* and Amber court letters from Agra (June 1666, Bikaner State Archives)
+
+### Secondary
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)
+- Jadunath Sarkar, *Shivaji and His Times*

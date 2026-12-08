@@ -41,3 +41,11 @@ Omble joined the police as a constable in 1991 after retiring from the Indian Ar
 - Sub-Inspector Sudam Pandarkar - He was in ladies compartment for duty when he heard gunshots. He fired 3 shots from his .303 rifle & in return fire from terrorists he was wounded in the chest.
 - Commando Sunil Yadav - NSG brave-heart was trying to rescue people stuck at Taj Hotel when a bullet passed through his both legs. Somehow he got up & rescued guest who were stuck at 4th floor.
 - Dr Ashish Tiwari - He was physician at Bombay hospital. He drove to hospital as soon as he got report of attacks. He & his team set up various operation units at war footing. They saved many lives with their quick response.
+
+## References
+### Primary
+- Government of India Ashoka Chakra citation for ASI Tukaram Omble (Mumbai Police, January 2009); Mumbai Special Court and Supreme Court judgments in *Mohammed Ajmal Mohammad Amir Kasab v. State of Maharashtra* (2010–2012)
+
+### Secondary
+- [*India Today* — 26/11 hero Tukaram Omble](https://www.indiatoday.in/education-today/gk-current-affairs/story/2611-hero-tukaram-omble-who-exposed-pakistan-2640304-2024-11-26)
+- [Tukaram Omble (Wikipedia)](https://en.wikipedia.org/wiki/Tukaram_Omble)

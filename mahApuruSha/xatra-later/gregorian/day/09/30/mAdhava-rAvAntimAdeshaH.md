@@ -33,3 +33,11 @@ On this day, shortly before his untimely death, one of the finest peshva-s, mAdh
 - 9. The charities of the Shravan month should be continued as long as the administration brings in at least 5 lacs of revenue yearly.
 
 The responsible officers swore in the presence of Ganapati that they would execute all these wishes.
+
+## References
+### Primary
+- Peshwa Madhavrao I's last testament (*Antim Patra*, 30 September 1772), preserved in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai)
+
+### Secondary
+- G. S. Sardesai, *New History of the Marathas*, Vol. 2
+- Anil Chandra Banerjee, *Peshwa Madhav Rao I* (1943/1968), [Archive.org PDF](https://ia801503.us.archive.org/32/items/in.ernet.dli.2015.62711/2015.62711.Peshwa-Madhav-Rao.pdf)

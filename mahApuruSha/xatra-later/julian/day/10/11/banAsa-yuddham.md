@@ -29,3 +29,12 @@ In 1442, mahmUd invaded mewar to extract vengence, desecrated bana-mAtA temple, 
 
 ### Aftermath
 Mahmud did not dare attack Mewar for the next 8 years.
+
+## References
+### Primary
+- Shihab Hakim, *Maasir-i-Mahmudshahi*; Mewar inscriptions (*Kirtistambha Prashasti*, Chittorgarh)
+
+### Secondary
+- R. V. Somani, *Maharana Kumbha and His Times* (Jaipur Publishing House, 1995), pp. 81–85
+- U. N. Day, *Mewar Under Maharana Kumbha, 1433 A.D.–1468 A.D.* (Rajesh Publications, 1978), p. 51
+- [Battle of Mandalgarh and Banas (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Mandalgarh_and_Banas)

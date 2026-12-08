@@ -33,3 +33,11 @@ Two other senior officers and a number of soldiers were seriously wounded in hea
 One half was engaged by army artillery at Shakteshgarh railway station; those who managed to escape were rounded up by 21st Mechanised Infantry Regiment. The other half engaged with the artillery and troops of 20th Infantry Brigade, during which 35 soldiers (both sides) were killed. Sikh soldiers remaining behind at the camp raised a white flag of surrender when the reinforcements arrived.
 
 Overall (including other incidents), about 5k Sikhs had mutinied. Many mutineers were court-martialed and dismissed. The Sikh Regiment's 9th battalion was disbanded. Some were retained, but soldiers from those battalions were made to wear a black band around their turbans to signify they had once betrayed the country.
+
+## References
+### Primary
+- Indian Army court-martial records and contemporary press reporting on the June 1984 Ramgarh Sikh Regimental Centre mutiny
+
+### Secondary
+- [*India Today* — Aftermath of Operation Blue Star / Ramgarh mutiny (25 December 2000)](https://www.indiatoday.in/magazine/indiascope/story/20001225-issue-date-june-30-198-751490-2000-12-24)
+- [*The Indian Express* — Sikh soldiers mutiny after Operation Blue Star](https://indianexpress.com/article/cities/chandigarh/sikh-soldiers-operation-bluestar-batallion-9395711/)

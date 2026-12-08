@@ -31,3 +31,11 @@ After the death of Maharaja Jaswant Singh of Jodhpur in the Kabul Subah, he trie
 Raj Singh opposed Aurangzeb multiple times, once to save the Kishangarh princess Charumati from the Mughals and once by denouncing the Jizya tax levied by Aurangzeb. Chatrapati Shivaji Maharaj had once taunted Aurangzeb by telling him to ask the Rana of Mewar who is the head of the Hindus for Jizya if he had the guts instead of terrorising unarmed citizens.
 
 The rANa died on 22 October 1680 (aged 51). It is said that the Rana was eventually poisoned by his own men who were bribed by the Mughal emperor Aurangzeb.
+
+## References
+### Primary
+- Mughal court *Siyah Akhbarat-i-Darbar-i-Mualla* (Julus 23, 29 Dhu al-Qa'dah / 23 December 1679 O.S.)
+
+### Secondary
+- Jadunath Sarkar, *History of Aurangzib*, Vol. 3
+- Sita Ram Goel, *Hindu Temples: What Happened to Them*, Vol. 2

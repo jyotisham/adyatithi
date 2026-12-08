@@ -21,3 +21,11 @@ Event occured on 1673-03-06 (julian).
 
 ## Description (en)
 Kondaji Farzand captured Panhala in a daring night escalade & the garrison was massacred.
+
+## References
+### Primary
+- *Jedhe Shakavali* (6 March 1673 O.S.); Paramānanda / *Sabhasad Bakhar*
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)

@@ -27,3 +27,13 @@ A letter was sent to the governor of Baroda that he should join the force that w
 
 ### Aftermath
 Many of Mughal troops the were drowned in the Narbada in their flight, while those who escaped managed with difficulty to make their way to Broach. Safdar Khan Babi was wounded and taken prisoner while Nazar Ali Khan burned his tents and was forced to flee for his life.
+
+## References
+### Primary
+- Ali Muhammad Khan, *Mirat-i-Ahmadi*; *Tarikh-i-Bahadur Shahi*
+
+### Secondary
+- G. T. Kulkarni, *The Mughal-Maratha Relations: Twenty-Five Fateful Years, 1682–1707*
+- M. S. Commissariat, *A History of Gujarat*, Vol. 2
+- Jaisingrao Pawar, *Chhatrapati Rajaram and the Maratha State*, [Archive.org](https://archive.org/details/chhatrapati-rajaram-and-the-maratha-state)
+- [Battle of Ratanpur (1706) (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Ratanpur_(1706))

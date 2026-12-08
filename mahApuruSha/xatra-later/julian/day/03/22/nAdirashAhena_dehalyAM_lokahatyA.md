@@ -38,3 +38,13 @@ The city was sacked for several days. An enormous fine of 20 million rupees was 
 
 
 Nader Shah was assassinated in 1747.
+
+## References
+### Primary
+- Mirza Mahdi Khan Astarabadi, *Jahan-kushay-i-Nadiri*; contemporary Delhi *Tazkira* accounts
+
+### Secondary
+- Jadunath Sarkar, *Nadir Shah in India* (Patna University, 1925), [Archive.org](https://archive.org/details/in.gov.ignca.53152)
+- Michael Axworthy, *The Sword of Persia: Nader Shah, from Tribal Warrior to Conquering Tyrant* (I.B. Tauris, 2006), p. 177
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (Bharatiya Vidya Bhavan, 1977)
+- [Nader Shah's invasion of India (Wikipedia)](https://en.wikipedia.org/wiki/Nader_Shah%27s_invasion_of_India)

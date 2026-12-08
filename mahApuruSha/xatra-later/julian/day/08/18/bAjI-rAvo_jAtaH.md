@@ -21,3 +21,12 @@ Event occured on 1700-08-18 (julian).
 
 ## Description (en)
 bAjI rAv born
+
+## References
+### Primary
+- Peshwa family chronicles (*Selections from the Peshwa Daftar*, ed. G. S. Sardesai)
+
+### Secondary
+- G. S. Sardesai, *New History of the Marathas*, Vol. 2 (1946), [Archive.org](http://archive.org/details/in.gov.ignca.1545)
+- V. G. Dighe, *Peshwa Bajirao I and Maratha Expansion* (1944)
+- [Bajirao I (Wikipedia)](https://en.wikipedia.org/wiki/Bajirao_I)

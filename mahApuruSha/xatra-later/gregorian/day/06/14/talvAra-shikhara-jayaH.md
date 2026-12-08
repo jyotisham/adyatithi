@@ -35,3 +35,10 @@ Although the team was supposed to be led by a Junior Officer, Major Manoj volunt
 - All the markets, cinema halls and other public places were closed. The women in the houses did not cook food that day. He was respected and loved as the ‘Son Of Meerut.’ 
 - His parents received his last letter which he had written on 10th of June while sitting on his bunker.
 - Later in the year 2003, a statue was built in Meerut in his honour and was unveiled by Sh Rajnath Singh.
+
+## References
+### Primary
+- Government of India, Ministry of Defence / Indian Army Vir Chakra citation for Major Manoj Talwar (9th Battalion, Mahar Regiment, Operation Vijay, Kargil, June 1999)
+
+### Secondary
+- [Honourpoint — Major Manoj Talwar, VrC](https://honourpoint.in/profile/major-manoj-talwar-2/)

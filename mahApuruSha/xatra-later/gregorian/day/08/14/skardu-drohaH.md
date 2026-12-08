@@ -37,3 +37,14 @@ Skardu was besieged by well-armed raiders and Muslim troops, while Thapa defende
 
 ### Aftermath
 All the surviving non-Muslims were murdered, but their women abducted, raped, and sold into brothels. Major Thapa and his orderly were the only ones kept alive. He was returned to Bharat some days after the war and was awarded Mahavir Chakra.
+
+## References
+### Primary
+- Jammu & Kashmir State Forces / Indian Army operational accounts of the Siege of Skardu (February–August 1948)
+
+### Secondary
+- B. C. Chakravorty, *Stories of Heroism: PVC & MVC Winners* (Allied Publishers, 1995), pp. 351–353
+- Amar Cheema, *The Crimson Chinar: The Kashmir Conflict* (Lancer Publishers, 2015), pp. 51, 82–89
+- Ahmad Hasan Dani, *History of Northern Areas of Pakistan* (Islamabad, 1991), pp. 380–390
+- [Siege of Skardu (Wikipedia)](https://en.wikipedia.org/wiki/Siege_of_Skardu)
+- [Sher Jung Thapa (Wikipedia)](https://en.wikipedia.org/wiki/Sher_Jung_Thapa)

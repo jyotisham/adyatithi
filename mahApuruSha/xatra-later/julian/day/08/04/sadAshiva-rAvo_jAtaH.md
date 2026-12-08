@@ -21,3 +21,12 @@ Event occured on 1730-08-04 (julian).
 
 ## Description (en)
 sadAshivrAv bhAu, who died fighting at 30 in pAnipaT, was born.
+
+## References
+### Primary
+- Peshwa family records (*Peshwa Daftar*)
+
+### Secondary
+- T. S. Shejwalkar, *Panipat: 1761* (Deccan College, Pune, 1946)
+- Uday S. Kulkarni, *Solstice at Panipat* (2011)
+- [Sadashivrao Bhau (Wikipedia)](https://en.wikipedia.org/wiki/Sadashivrao_Bhau)

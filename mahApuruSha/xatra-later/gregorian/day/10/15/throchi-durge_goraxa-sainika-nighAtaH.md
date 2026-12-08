@@ -33,3 +33,11 @@ Major Nasarullah Khan then led the Muslim troops inside the Tharochhi Fort where
 
 ### Context
 Such betrayal by almost all the Muslim soldiers in the Maharaja’s army led to the crisis which followed.
+
+## References
+### Primary
+- Jammu & Kashmir State Forces / Mirpur Brigade regimental accounts of the October 1947 Tharochi Fort mutiny and siege
+
+### Secondary
+- Tej Kumar Tikoo, *1947–48 Indo-Pak War: Fall of Gilgit and Siege and Fall of Skardu* (Vivekananda International Foundation, 2013)
+- [Throchi Fort (Wikipedia)](https://en.wikipedia.org/wiki/Throchi_Fort)

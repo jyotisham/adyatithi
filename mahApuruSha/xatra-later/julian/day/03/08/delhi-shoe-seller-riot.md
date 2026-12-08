@@ -35,3 +35,11 @@ On this day, Shubhkaran, a Hindu jeweller close to powerful Mughal courtiers tri
 
 ### Context
 Muhammad Shah was a feckless "emperor". He'd lost vast territory to the marATha-s and had bowed to Nadir shah. He was manipulated by various courtiers. He could not even manage Delhi properly.
+
+## References
+### Primary
+- Muhammad Bakhsh Ashob, *Tarikh-i-Shahadat-i-Farrukhsiyar-wa-Julus-i-Muhammad Shah*; *Tarikh-i-Muzaffari* (recording the March 1729 Shahjahanabad shoe-sellers' riot)
+
+### Secondary
+- Abhishek Kaicker, *The King and the People: Sovereignty and Popular Politics in Mughal Delhi* (Oxford University Press, 2020), Ch. 6
+- [*The Hindu* — The bandhs, then and now](https://www.thehindu.com/features/friday-review/history-and-culture/The-bandhs-ndash-then-and-now/article16192111.ece)

@@ -24,3 +24,12 @@ Event occured on 1834-04-24 (gregorian).
 
 ## Description (en)
 chikka-vIra-rAjendra (allegedly tyrranical) was deposed and exiled by the British; his kingdom was annexed into British India. He lived 14 years in exile; one of his daughters married jung bahAdur rANa, while another, gauramma (then aged 11 years), adopted to be taken care by Queen Victoria was converted to Christianity and married to some old colnel.
+
+## References
+### Primary
+- G. Richter, *Manual of Coorg: A Gazetteer* (Mangalore, 1870), p. 337, [Archive.org](https://archive.org/details/manualcoorgagaz00richgoog/page/n369)
+
+### Secondary
+- Benjamin Lewis Rice, *Mysore and Coorg: A Gazetteer* (1878), p. 100
+- [Coorg War (Wikipedia)](https://en.wikipedia.org/wiki/Coorg_War)
+- [Chikka Virarajendra (Wikipedia)](https://en.wikipedia.org/wiki/Chikka_Virarajendra)

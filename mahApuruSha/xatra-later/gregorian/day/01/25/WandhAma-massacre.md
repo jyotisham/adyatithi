@@ -28,3 +28,10 @@ The gunmen came to their house dressed like Indian Army soldiers, had tea with t
 Politicians expressed "kaDhI nindA". PM Gujral flew to Kashmir for national winter games at Gulmarg. He inaugurated sports carnival on 28 Jan when smoke & ashes of funeral pyres were still in air.
 
 Gada was subsequently killed in an operation by Indian security forces in 2000.
+
+## References
+### Primary
+- Contemporary news reports and government statements on the 25 January 1998 attack, e.g. [Rediff on the Net (27 January 1998)](https://m.rediff.com/news/1998/jan/27kash.htm)
+
+### Secondary
+- [1998 Wandhama massacre (Wikipedia)](https://en.wikipedia.org/wiki/1998_Wandhama_massacre)

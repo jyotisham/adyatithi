@@ -27,3 +27,12 @@ Partition horrors remembrence day, as well as Independence day of Islamic republ
 
 Some horros -
 - Bir Bahadur Singh narrates the story of his village when his father and others decided to behead all the women between 10 & 40 after Gulam Rasool demanded one of their girls in lieu of safe passage - [TW](https://twitter.com/alok_bhatt/status/1426513623631859712) !
+
+## References
+### Primary
+- Government of India Gazette notification declaring 14 August as *Partition Horrors Remembrance Day* (14 August 2021)
+- Oral history testimony of Bir Bahadur Singh recorded in Andrew Whitehead / Urvashi Butalia (*The Other Side of Silence*) — [Andrew Whitehead: Bir Bahadur Singh](https://www.andrewwhitehead.net/partition-voices-bir-bahadur-singh.html)
+
+### Secondary
+- Ian Talbot and Gurharpal Singh, *The Partition of India* (Cambridge University Press, 2009), p. 2, [Archive.org](https://archive.org/details/partitionofindia0000talb)
+- [Partition Horrors Remembrance Day (Wikipedia)](https://en.wikipedia.org/wiki/Partition_Horrors_Remembrance_Day)

@@ -29,3 +29,11 @@ On this day, after Direct action day killing of Hindus began, Gopal Chandra Mukh
 > By the 19th of August, suddenly, the Muslims started feeling unsafe. Only two days of retribution, of self-defence, and the Muslim League started running with tail between their legs.  
 > It was only on the 21st of August when the Muslims had started feeling unsafe because the Hindus dared to defend themselves, did Viceroy’s rule come into action in Bengal.  
 > From an OpIndia article
+
+## References
+### Primary
+- Recorded oral history interview of Gopal Chandra Mukhopadhyay (Gopal Patha) by Andrew Whitehead (BBC Partition archive), [Andrew Whitehead](https://www.andrewwhitehead.net/partition-voices-gopal-patha-mukherjee.html)
+
+### Secondary
+- [*ThePrint* — Gopal Patha built army to save Hindus during Great Calcutta Killings](https://theprint.in/india/gopal-patha-built-army-to-save-hindus-met-gandhi-too-grandson-on-great-calcutta-killings/1716256/)
+- [Direct Action Day (Wikipedia)](https://en.wikipedia.org/wiki/Direct_Action_Day)

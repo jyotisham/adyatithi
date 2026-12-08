@@ -21,3 +21,11 @@ Event occured on 1673-04-01 (julian).
 
 ## Description (en)
 Parali too was taken from Adil shAhi-s.
+
+## References
+### Primary
+- *Jedhe Shakavali* (recording capture of Parali/Sajjangad fort in April 1673)
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*
+- [Sajjangad (Wikipedia)](https://en.wikipedia.org/wiki/Sajjangad)

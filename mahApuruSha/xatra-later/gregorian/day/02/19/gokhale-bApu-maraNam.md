@@ -29,3 +29,13 @@ Bapu had wielded the sword in the battle against Tipu (1790). His cousin Dhondop
 
 ### Aftermath
 The Chhatrapati fell into British hands here & the Peshwa was removed from the post of Prime Minister. Bajirao II finally surrendered on 3 June 1818 closing the 3rd Anglo Maratha war.
+
+## References
+### Primary
+- Mountstuart Elphinstone's diaries and British military despatches of General Lionel Smith on the Battle of Ashti (19 February 1818)
+
+### Secondary
+- James Grant Duff, *A History of the Mahrattas*, Vol. 2 (ed. S. M. Edwardes, Oxford University Press, 1921), p. 493
+- M. S. Naravane, *Battles of the Honourable East India Company* (APH Publishing, 2006), pp. 78–105
+- Government of Maharashtra, *Maharashtra State Gazetteers: Solapur District* (Ashti)
+- [Bapu Gokhale (Wikipedia)](https://en.wikipedia.org/wiki/Bapu_Gokhale)

@@ -43,3 +43,13 @@ Mahashay Rajpal’s killer was represented in court by Mohammad Ali Jinnah. At h
 After partition, Mahashay Rajpal’s family moved to Delhi from where “Rajpal and Sons” continues to operate today. Almost 70 years after his death, he was awarded the first “International Freedom to Publish Award” by then deputy PM LK Advani.
 
 (source - OpIndia)
+
+## References
+### Primary
+- Lahore High Court judgment in *Raj Paul v. Emperor* (1927) and Ilm-ud-Din murder trial records (1929)
+
+### Secondary
+- Neeti Nair, "Beyond the 'Communal' 1920s: The Problem of Intention, Legislative Pragmatism, and the Making of Section 295A of the Indian Penal Code", *The Indian Economic & Social History Review*, Vol. 50, No. 3 (2013), pp. 317–340
+- Amit Kumar Gupta, "Defying Death: Nationalist Revolutionism in India, 1897–1938", *Social Scientist*, Vol. 25, No. 9 (1997), pp. 3–27
+- [Rangila Rasul (Wikipedia)](https://en.wikipedia.org/wiki/Rangila_Rasul)
+- [Ilm-ud-Din (Wikipedia)](https://en.wikipedia.org/wiki/Ilm-ud-Din)

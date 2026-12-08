@@ -34,3 +34,12 @@ GB was annexed to Pakistan by Major William brown (an English officer) in order 
 
 ### Aftermath
 Major Brown was given an MBE by Brit government. Later he was attacked & left for dead in Kolkata by Sikhs trying to avenge the Bunji massacre, he survived.
+
+## References
+### Primary
+- Major William Brown, *Gilgit Rebellion: The Major Who Mutinied Over Partition of India* (Pen & Sword, 2014); Brigadier Ghansara Singh's contemporary accounts
+
+### Secondary
+- Yaqoob Khan Bangash, "Three Forgotten Accessions: Gilgit, Hunza and Nagar", *The Journal of Imperial and Commonwealth History*, Vol. 38, No. 1 (2010), pp. 117–143
+- Tej Kumar Tikoo, *1947–48 Indo-Pak War: Fall of Gilgit and Siege and Fall of Skardu* (Vivekananda International Foundation, 2013)
+- [1947 Gilgit rebellion (Wikipedia)](https://en.wikipedia.org/wiki/1947_Gilgit_rebellion)

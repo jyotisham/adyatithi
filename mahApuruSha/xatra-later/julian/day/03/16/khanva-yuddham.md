@@ -40,3 +40,13 @@ Babur denounced the Afghans who joined the alliance against him as kafirs and mu
 
 ### Sources
 - Thread by Prathamesh Godbole.
+
+## References
+### Primary
+- Zahir-ud-din Muhammad Babur, *Baburnama* (Beveridge tr., account of the Battle of Khanwa, 16–17 March 1527)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Mughul Empire* (*The History and Culture of the Indian People*, Vol. 7, Bharatiya Vidya Bhavan, 1974), p. 37, [Archive.org](https://archive.org/details/mughulempire00bhar/)
+- Jadunath Sarkar, *Military History of India* (Orient Longmans, 1960), pp. 56–59
+- Gopinath Sharma, *Mewar & the Mughal Emperors (1526–1707 A.D.)* (1954)
+- [Battle of Khanwa (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Khanwa)

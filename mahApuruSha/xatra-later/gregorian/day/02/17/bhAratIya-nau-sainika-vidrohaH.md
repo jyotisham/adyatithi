@@ -21,3 +21,12 @@ Event occured on 1946-02-17 (gregorian).
 
 ## Description (en)
 sailors of Royal Indian Navy revolted against British rule in Bombay Declared themselves as Indian National Navy
+
+## References
+### Primary
+- Royal Indian Navy Mutiny Inquiry Commission proceedings (1946) and contemporary Admiralty/Government of India dispatches (18–23 February 1946)
+
+### Secondary
+- C. M. Bell and B. A. Elleman, *Naval Mutinies of the Twentieth Century: An International Perspective* (Frank Cass, 2003), p. 6
+- Pramod Kapoor, *1946 Royal Indian Navy Mutiny: Last War of Independence* (Roli Books, 2022)
+- [Royal Indian Navy mutiny (Wikipedia)](https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny)

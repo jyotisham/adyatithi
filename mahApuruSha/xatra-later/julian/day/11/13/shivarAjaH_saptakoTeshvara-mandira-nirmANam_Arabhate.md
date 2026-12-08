@@ -8,7 +8,7 @@ month_type = "julian"
 anga_type = "day"
 month_number = 11
 anga_number = 13
-year_start = 1667
+year_start = 1668
 year_start_era = "gregorian"
 jsonClass = "HinduCalendarEventTiming"
 
@@ -17,7 +17,7 @@ sa = [ "शिवराजः सप्तकोटेश्वर-मन्द�
 +++
 
 ## Timing
-Event occured on 1667-11-13 (julian).
+Event occured on 1668-11-13 (julian).
 
 ## Description (en)
 On 13th November 1668 (in the same month as the raid on bArdesh, Goa), Shivaji commenced the construction of the temple of Shri Saptakoteshvara at Narwe.
@@ -29,3 +29,12 @@ When Goa came under the sway of Vijayanagar, Madhava, a minister of that Empire,
 Some remains of the ancient temple could still be noticed in the chapel. The image of the deity was smuggled out of Goa and a temple was built in another village within Adilshahi territory also named Narwe (Naroa) in the district of Dicholi, opposite the one in Divadi. This temple, it seems, was in a very dilapidated condition.
 
 Shivaji was now building a new one at that site which he perhaps intended would serve as a beacon of hope for his Hindu brethren in Goa. This was all that he could do for them at the moment.
+
+## References
+### Primary
+- Sanskrit–Marathi foundation stone inscription at Shri Saptakoteshwar Temple, Narve, Goa (dated Śaka 1590, Kīlaka Saṃvatsara, Kārttika Kṛṣṇa Pañcamī / 13 November 1668 O.S.)
+
+### Secondary
+- V. T. Gune, *Gazetteer of the Union Territory Goa, Daman and Diu*, Vol. 1 (1979), p. 794
+- Kamla Manekar, *Culture and Religious Traditions in Temples of Goa*, [Archive.org](https://archive.org/details/culturereligious00mank)
+- [Saptakoteshwar Temple (Wikipedia)](https://en.wikipedia.org/wiki/Saptakoteshwar_Temple)

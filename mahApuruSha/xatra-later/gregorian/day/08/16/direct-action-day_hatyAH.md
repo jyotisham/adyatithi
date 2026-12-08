@@ -34,3 +34,12 @@ Attacks on Hindus started right after the meeting, and by 5:30PM, men could be s
 Noted Hindu toughmen, Gopal Patha (a goat butcher) and Jugal Chandra Ghosh (who ran an akhAra) soon raised teams of vigilantes, plus reward money and carried out defence and retaliatory attacks (Beliaghata area and the Miabagan basti).
 
 Worst of the killings happened on 17th August.  Especially, Syed Abdullah Farooqui - workers union leader and Elian Mistry led a huge armed mob to Kesoram Cotton Mills and slaughtered workers. By late afternoon, soldiers were called in. On 21 August, Bengal was put under Viceroy's rule.
+
+## References
+### Primary
+- Bengal Disturbances Inquiry Commission (Spens Commission) records and contemporary photographic/eyewitness accounts in Margaret Bourke-White, *Halfway to Freedom* (Simon & Schuster, 1949)
+
+### Secondary
+- Ayesha Jalal, *The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan* (Cambridge University Press, 1994)
+- Peter Hardy, *The Muslims of British India* (Cambridge University Press, 1972)
+- [Direct Action Day (Wikipedia)](https://en.wikipedia.org/wiki/Direct_Action_Day)

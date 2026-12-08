@@ -27,3 +27,12 @@ On 22 October 1947, Maharaja Hari Singh gave his Chief of Army Staff, Brigadier 
 
 ### Aftermath
 The delay the Brigadier and his men caused the raiders, a delay of nearly 4 days, was enough for diplomatic decisions to be taken and for the Indian Army to arrive. For his rearguard last-stand actions, Brigadier Rajinder Singh is remembered as the "Saviour of Kashmir". Brigadier Rajinder's native hometown of Bagoona has been renamed as Rajinderpura.
+
+## References
+### Primary
+- Government of India Ministry of Defence Maha Vir Chakra citation for Brigadier Rajinder Singh Jamwal, [Gallantry Awards](https://www.gallantryawards.gov.in/Awardee/rajendra-singh-1)
+
+### Secondary
+- K. Brahma Singh, *History of Jammu and Kashmir Rifles, 1820–1956* (Lancer International, 1990), pp. 234–236
+- Shankar Prasad, *The Gallant Dogras* (Lancer Publishers, 2005), pp. 94–97
+- [Rajinder Singh (brigadier) (Wikipedia)](https://en.wikipedia.org/wiki/Rajinder_Singh_(brigadier))

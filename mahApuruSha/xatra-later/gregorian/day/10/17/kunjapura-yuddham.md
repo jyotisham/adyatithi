@@ -7,8 +7,8 @@ jsonClass = "HinduCalendarEvent"
 month_type = "gregorian"
 anga_type = "day"
 month_number = 10
-anga_number = 16
-year_start = 1799
+anga_number = 17
+year_start = 1760
 year_start_era = "gregorian"
 jsonClass = "HinduCalendarEventTiming"
 
@@ -17,7 +17,7 @@ sa = [ "कुञ्जपुर-युद्धम्",]
 +++
 
 ## Timing
-Event occured on 1799-10-16 (gregorian).
+Event occured on 1760-10-17 (gregorian).
 
 ## Description (en)
 18th-19th Oct 1760 (On ashtami and navami Ashvayuja) - Bhau took Kunjpura on upper yamunA bank in haryANa by storm (having 15k afghAns), Thousands of the enemy (including top generals like Najabat Khan) were killed. The Marathas celebrated Dushehra 'overcoming evil'. The killers of the injured Dattaji Scindia were beheaded on Bhau's orders.
@@ -39,3 +39,13 @@ Of the principal Afghan chiefs only Najabat Khan's youngest son Diler Khan escap
 Ahmad Shah was encamped on the left bank of the Yamuna River, which was swollen by rains, and was powerless to aid the garrison. The massacre of the Kunjpura garrison, within sight of the Durrani camp, exasperated Abdali to such an extent that he ordered crossing of the river at all costs. Between 23 and 25 October they were able to cross at Baghpat(a small town about 24 miles up the river), unopposed by the Marathas who were still preoccupied with the sacking of Kunjpura.
 
 When ASA crossed, they turned back to confront him before reaching K'shetra. The blockade was only after mid Dec 1760.
+
+## References
+### Primary
+- Kashiraj Shivdeo Pandit, *Ahwal-i-Jang-i-Panipat*; *Selections from the Peshwa Daftar*, Vols. 2 and 27 (Kunjpura fell on 17 October 1760)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977), pp. 193–194
+- Hari Ram Gupta, *Marathas and Panipat* (Panjab University)
+- Jaswant Lal Mehta, *Advanced Study in the History of Modern India 1707–1813* (2005), p. 277
+- [Battle of Kunjpura (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Kunjpura)

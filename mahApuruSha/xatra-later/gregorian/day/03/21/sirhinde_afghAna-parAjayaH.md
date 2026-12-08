@@ -33,3 +33,12 @@ Surprisingly despite having an army of 2,00,000 and supported by Adina Beg and t
 The Marathas gave the Adina the title of Nawab and made him the overlord of Lahore and Sirhind, virtually pacing entire Punjab under him for an annual payment of rupees seventy five lakhs. They abandoned the Sikhs to the now powerful Adina who began pursuing them with vengeance for past wrongs. The Sikhs in turn began guerrilla raids on the Marathas.
 
 (Sources: TOI Article by an Army commander)
+
+## References
+### Primary
+- Contemporary Marathi dispatches (1758) in *Selections from the Peshwa Daftar* (Vol. 2) and *Tarikh-i-Alamgir Sani*
+
+### Secondary
+- Hari Ram Gupta, *History of the Sikhs*, Vol. 2: *Evolution of Sikh Confederacies*
+- Kaushik Roy, *India's Historic Battles: From Alexander the Great to Kargil* (Permanent Black, 2004), pp. 80–81
+- [Afghan–Maratha War (Wikipedia)](https://en.wikipedia.org/wiki/Afghan%E2%80%93Maratha_War)

@@ -46,3 +46,12 @@ Saying
 > “By killing Siddi Sat, a demon of the type of Ravana, you have uprooted the very life of the Siddis and earned an undying fame."  
 
 Shahu showered upon Chimnaji honours, costly ornaments and dresses, including a sword set with diamonds. The event naturally unnerved the Siddis of Janjira and induced them to seek a humiliating peace with the Peshwa. Anjanvel and Govalkot alone remained as their mainland posts, and came to be captured much later by Tulaji Angria in January 1745, so that Brahmendra Swami could have a happy death in 1746 after seeing his wrongs fully avenged.
+
+## References
+### Primary
+- Maratha–Siddi campaign letters (April 1736) in *Selections from the Peshwa Daftar*, Vol. 3 (ed. G. S. Sardesai)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977)
+- Uday S. Kulkarni, *The Era of Baji Rao* (Mula-Mutha Publishers, 2020)
+- [Chimaji Appa (Wikipedia)](https://en.wikipedia.org/wiki/Chimaji_Appa)

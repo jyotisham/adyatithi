@@ -33,3 +33,11 @@ The main Indian anti-tank weapon at Longewala was a jeep-mounted recoilless rifl
 
 ### Aftermath 
 200 soldiers of Islamic state of Pakistan killed, 36 tanks destroyed. 2 Indian soldiers and 5 camels at their service died.
+
+## References
+### Primary
+- Indian Army (23 Punjab) and Indian Air Force operational records of the Battle of Longewala (4–7 December 1971); Air Chief Marshal P. C. Lal, *My Years with the IAF*
+
+### Secondary
+- [*The Hindu* — Bhairon Singh Rathore of Longewala (December 2022)](https://www.thehindu.com/news/national/other-states/1971-india-pakistan-war-bhairon-singh-rathore-longewala-dies-jodhpur-81/article66281600.ece)
+- [Battle of Longewala (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Longewala)

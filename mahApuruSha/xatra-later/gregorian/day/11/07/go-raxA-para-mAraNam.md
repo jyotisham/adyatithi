@@ -36,3 +36,11 @@ Overall, the agitation propelled the Hindu Right into the foreground of national
 
 ## Description (sa)
 दिनमिदं स्मरणीयं वर्तते यद् अस्मिन् दिने १९६६ तमे वर्षे भारते गोवधः न भवेत् इति कृत्वा बहवः साधवः संन्यासिनः च  भारतीयसंसद्भवनस्य परिसरे यदा प्रदर्शनं कुर्वन्ति स्म तदा तत्कालीनप्रधानमन्त्रिण इन्दिरागान्धिन आदेशात्  तेषां साधूनाम् उपरि गुलिकावर्षणम् अभवत्।
+
+## References
+### Primary
+- Contemporary press reporting on the 7 November 1966 anti-cow slaughter demonstration in New Delhi, e.g. *The Sydney Morning Herald* (8 November 1966) and Lok Sabha debates (November 1966)
+
+### Secondary
+- Christophe Jaffrelot, *The Hindu Nationalist Movement and Indian Politics: 1925 to the 1990s* (Penguin Books, 1999), pp. 205–209
+- [1966 anti-cow slaughter riot (Wikipedia)](https://en.wikipedia.org/wiki/1966_anti-cow_slaughter_riot)

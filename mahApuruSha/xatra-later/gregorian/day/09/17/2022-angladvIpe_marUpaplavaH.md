@@ -27,3 +27,10 @@ Some of these instigators propagated fake news to inflame tensions and attacks a
 1. Majid Freeman (claimed a muslim boy was harrassed - debunked the next day by Leicester police; claimed anti-pAki slogans in a rally - also debunked.)
 2. Riaz Khan
 3. 5 Pillars (Islamist mouthpiece)
+
+## References
+### Primary
+- Leicestershire Police statements (September 2022) and Henry Jackson Society / independent community fact-finding reports on the September 2022 Leicester unrest
+
+### Secondary
+- UK Parliament / media coverage of the September 2022 Leicester disorder and disinformation

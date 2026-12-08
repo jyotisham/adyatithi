@@ -31,3 +31,12 @@ Later events:
 12th September 1666: Shivaji arrives at Rajgad. There are rumours (likely circulated by shivAjI) that his son died on the way. (Rajasthani letter dated 19th November 1666, newsletter of the Mughal Court dated 4th November 1666). In fact, Shivaji had left his son behind at Mathura, supposedly with his ministers' brAhmaNa relatives. (Sabhasad and A.Q. Chronicles, Tarikh-i Dilkusha, etc.) 
 
 20th November 1666: Sambhaji arrives at Rajgad (Jedhe Chronology corrected.)
+
+## References
+### Primary
+- *Jedhe Shakavali* (Śrāvaṇa Kṛṣṇa Dvādaśī, Śaka 1588 / 17–18 August 1666 O.S.); Rajasthani *akhbarat* (Bikaner Archives); Krishnaji Anant Sabhasad, *Sabhasad Bakhar*; Niccolao Manucci, *Storia do Mogor*
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)
+- [Shivaji (Wikipedia)](https://en.wikipedia.org/wiki/Shivaji)

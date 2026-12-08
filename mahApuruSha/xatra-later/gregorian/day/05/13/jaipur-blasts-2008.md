@@ -27,3 +27,12 @@ This was followed by Delhi  bombings, 25 July bengaLUru bombings and 26 July Ahm
 
 ### Aftermath
 On Dec 20, 2019, 4 convicts were stentenced to death.
+
+## References
+### Primary
+- Rajasthan Police / Special Court judgment (December 2019) and contemporary press reports on the 13 May 2008 Jaipur serial blasts: [*BBC News* (14 May 2008)](https://news.bbc.co.uk/2/hi/south_asia/7399823.stm)
+
+### Secondary
+- Shishir Gupta, *The Indian Mujahideen: The Enemy Within* (Hachette India, 2011)
+- Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA), [Indian Mujahideen](https://idsa.in/topics/indian-mujahideen-im)
+- [Jaipur bombings (Wikipedia)](https://en.wikipedia.org/wiki/Jaipur_bombings)

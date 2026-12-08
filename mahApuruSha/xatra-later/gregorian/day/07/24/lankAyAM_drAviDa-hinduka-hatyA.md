@@ -38,3 +38,12 @@ Further such progroms occurred in the following years.
 
 **Context**  
 Sinhalese were jealous of colonial era Tamil success and dominance. So, they brought in the Sinhala Only Act 1956. By 1972, with the "policy of standardization", they restricted tamil entry to universities and jobs. There were Sinhala riots; leading to tamil rebel groups. Added to this was old religious hatred towards Hindus.
+
+## References
+### Primary
+- Sri Lankan Presidential Truth Commission on Ethnic Violence (1981–1984) report and Amnesty International 1983–1984 documentation on the July 1983 pogrom and Welikada prison killings
+
+### Secondary
+- Edward Aspinall, Robin Jeffrey, and Anthony Regan (eds.), *Diminishing Conflict in Asia and the Pacific* (Routledge, 2013)
+- [Black July (Wikipedia)](https://en.wikipedia.org/wiki/Black_July)
+- [Welikada prison massacre (Wikipedia)](https://en.wikipedia.org/wiki/Welikada_prison_massacre)

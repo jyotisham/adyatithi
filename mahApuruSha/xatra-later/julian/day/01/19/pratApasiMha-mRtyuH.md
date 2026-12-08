@@ -27,3 +27,13 @@ Maharana Pratap passes away due to injuries in a hunting accident at Chavand.
 
 ### Aftermath
 He was succeeded by "Chakraveer" Amar Singh, at Chavand, the capital his father had built. Amar Singh resisted till 1615, when he was coerced by his council to submit under honorable and favorable terms.
+
+## References
+### Primary
+- Mewar royal chronicles and Mughal court annals (*Akbarnama*, *Tabaqat-i-Akbari*)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Mughul Empire* (*The History and Culture of the Indian People*, Vol. 7, Bharatiya Vidya Bhavan, 1974)
+- Jadunath Sarkar, *Military History of India* (Orient Longmans, 1960), pp. 75–81
+- [Rana Pratap Singh (Encyclopaedia Britannica)](https://www.britannica.com/biography/Rana-Pratap-Singh)
+- [Maharana Pratap (Wikipedia)](https://en.wikipedia.org/wiki/Maharana_Pratap)

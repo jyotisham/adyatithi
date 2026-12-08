@@ -34,3 +34,14 @@ Michael O'Dwyer, Lieutenant-Governor of Punjab from 1913 to 1919, endorsed Dyer 
 Responses polarized both the British and Indian peoples. The army was retrained and developed less violent tactics for crowd control. Britain never formally apologised for the massacre but expressed "regret" in 2019.
 
 Dyer was allowed to resign and settle in Britain. Huge funds were raised, including contributions by civil servants and Army officers and presented to the butcher; while families of the victims received Rs 500 (then equal to £37.10s.0d; equivalent to £1,497 in 2019) each after long delay. Dyer suffered a series of strokes during the last years of his life and he became increasingly isolated due to the paralysis and speechlessness inflicted by his strokes.
+
+## References
+### Primary
+- Report of the Disorders Inquiry Committee (Hunter Commission, 1920), [UK Parliament Living Heritage — Minutes of Evidence](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/collections1/collections2/amritsar-hunter-commission/)
+- Indian National Congress Punjab Sub-Committee Inquiry Report (1920)
+
+### Secondary
+- Nigel Collett, *The Butcher of Amritsar: General Reginald Dyer* (A&C Black, 2006), pp. 261–263
+- Kim A. Wagner, "'Calculated to Strike Terror': The Amritsar Massacre and the Spectacle of Colonial Violence", *Past & Present*, Vol. 233, No. 1 (2016), pp. 185–225
+- [Jallianwala Bagh Massacre (Encyclopaedia Britannica)](https://www.britannica.com/event/Jallianwala-Bagh-Massacre)
+- [Jallianwala Bagh massacre (Wikipedia)](https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre)

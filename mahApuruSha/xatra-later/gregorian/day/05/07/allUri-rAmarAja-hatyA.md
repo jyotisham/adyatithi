@@ -27,3 +27,13 @@ On May 7, 1924, a cowherd sitting at a farm near Koiyur informed the police abou
 
 ### Aftermath
 The revolutionary struggle of Agency hero started on 22 August 1922 and ended in the first week of July 1924. The great warrior died at the age of 27. National newspapers hailed Alluri as Shivaji, Rana Pratap, and Lenin. Gandhiji, who led the non-violent movement, also glorified Alluri as a hero in Young India magazine in 1926. Azad Hind Fauz founder Subhash Chandra Bose also praised Alluri and said Indians cannot forget such great heroes.
+
+## References
+### Primary
+- Madras Presidency / Agency administration and police records on the Rampa (Manyam) Rebellion and the killing of Alluri Sitarama Raju at Koyyuru (7 May 1924)
+
+### Secondary
+- Atlury Murali, "Alluri Sitarama Raju and the Manyam Rebellion of 1922–1924", *Social Scientist*, Vol. 12, No. 4 (April 1984), pp. 3–33
+- A. R. Desai (ed.), *Peasant Struggles in India* (Oxford University Press, 1979), [Archive.org](https://archive.org/details/peasantstruggles0000unse/page/n5/mode/1up)
+- P. D. Rao, *Alluri Sitarama Raju* (Vijayawada, 1984), [Archive.org](https://archive.org/details/allurisitaramara025767mbp)
+- [Alluri Sitarama Raju (Wikipedia)](https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju)

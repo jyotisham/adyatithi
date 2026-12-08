@@ -26,3 +26,12 @@ chAhamAna-pRthvIrAja (Prithiviraj Chauhan) defeated the Ghurid king Mu'izz ad-Di
 Prithviraj later recaptured Tabarhindah fort, but did not pursue the enemy further.
 
 Context: Sometime before 1191, Mu'izz ad-Din's army captured the Tabarhindah fort (probably present-day Bathinda).
+
+## References
+### Primary
+- Minhaj-i-Siraj Juzjani, *Tabaqat-i-Nasiri*; Hasan Nizami, *Taj-ul-Maasir*; Jayanaka, *Prithviraja Vijaya*
+
+### Secondary
+- Dasharatha Sharma, *Early Chauhān Dynasties* (Motilal Banarsidass, 1959)
+- R. C. Majumdar (ed.), *The Struggle for Empire* (*The History and Culture of the Indian People*, Vol. 5, Bharatiya Vidya Bhavan)
+- [First Battle of Tarain (Wikipedia)](https://en.wikipedia.org/wiki/First_Battle_of_Tarain)

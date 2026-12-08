@@ -27,3 +27,12 @@ jihAdis from pAkistAn, with local support had invaded, overrun the small dogra a
 
 ### Aftermath
 Indian soldiers entered Kashmir and drove the pAki jihAdis from all but a small section of the state.
+
+## References
+### Primary
+- Instrument of Accession of Jammu and Kashmir signed by Maharaja Hari Singh (26 October 1947); U.S. State Department *FRUS 1947*, Vol. 3, Doc. 119 ([Office of the Historian](https://history.state.gov/historicaldocuments/frus1947v03/d119))
+
+### Secondary
+- Adarsh Sein Anand, *The Constitution of Jammu & Kashmir: Its Development & Comments* (5th ed., Universal Law Publishing, 2007), p. 67
+- Prem Shankar Jha, *Kashmir, 1947: Rival Versions of History* (Oxford University Press, 1996), [Archive.org](https://archive.org/details/kashmir1947rival00jhap)
+- [Instrument of Accession (Jammu and Kashmir) (Wikipedia)](https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir))

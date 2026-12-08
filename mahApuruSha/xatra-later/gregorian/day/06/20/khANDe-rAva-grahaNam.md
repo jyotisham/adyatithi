@@ -33,3 +33,13 @@ On 20th June 1761, the royalist divAn Khande Rao was surrendered to the new user
 
 ### Aftermath
 - On 3rd july 1761, Haidar formally occupied the Fort at Srirangapatna and declared himself as "Sarvadhikari and Regent" to the King. Karachuri Nanjarajaiah, who wanted to re-establish himself at Srirangapatna, was deceived for the second time by Haidar.
+
+## References
+### Primary
+- Mysore Palace and contemporary 18th-century Deccan accounts of Hyder Ali's usurpation (June 1761)
+
+### Secondary
+- C. Hayavadana Rao, *History of Mysore (1399–1799 A.D.): 1704–1766*, Vol. 2 (Bangalore, 1946), [Archive.org](https://archive.org/details/in.ernet.dli.2015.460113/)
+- Mohibbul Hasan, *History of Tipu Sultan* (Aakar Books, 2005)
+- [Krishnaraja Wadiyar II (Wikipedia)](https://en.wikipedia.org/wiki/Krishnaraja_Wadiyar_II)
+- [Hyder Ali (Wikipedia)](https://en.wikipedia.org/wiki/Hyder_Ali)

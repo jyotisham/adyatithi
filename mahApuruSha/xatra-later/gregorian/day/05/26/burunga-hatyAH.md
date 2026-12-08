@@ -31,3 +31,10 @@ The individuals who were unable to escape were forcibly assembled on the school 
 
 ### Sources
 - OpIndia article 2023
+
+## References
+### Primary
+- Bangladesh Liberation War genocide documentation and Osmani Nagar / Sylhet survivor testimonies (26 May 1971)
+
+### Secondary
+- [Burunga massacre (Wikipedia)](https://en.wikipedia.org/wiki/Burunga_massacre)

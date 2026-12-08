@@ -28,3 +28,12 @@ Madhavrao's Peshwaship lasted eleven years and four months, from 20 July 1761 to
 - 2. His relations with Nizam Ali ;
 - 3. His struggle first against his own uncle and then against the Bhosles of Nagpur ;
 - 4. The revival of Maratha power in the north.
+
+## References
+### Primary
+- Maratha state papers on Peshwa Madhavrao I's investiture (20 July 1761) in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977), pp. 201–204
+- Anil Chandra Banerjee, *Peshwa Madhav Rao I* (1943/1968), [Archive.org PDF](https://ia801503.us.archive.org/32/items/in.ernet.dli.2015.62711/2015.62711.Peshwa-Madhav-Rao.pdf)
+- [Madhavrao I (Wikipedia)](https://en.wikipedia.org/wiki/Madhavrao_I)

@@ -21,3 +21,7 @@ Event occured on 2006-09-05 (gregorian).
 
 ## Description (en)
 billU gujjar (Wasim Khan), Islamist jihAdI belonging to Hizbul Mujahideen ('Party of Holy Fighters'), big-time murderer of hindus, was killed.
+
+## References
+### Primary
+- Jammu & Kashmir Police / Indian Army encounter reports (5 September 2006), [*The Times of India* — Hizb commander killed in J&K](https://timesofindia.indiatimes.com/india/hizb-commander-killed-in-jk/articleshow/1960279.cms)

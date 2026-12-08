@@ -29,3 +29,11 @@ This came after May 13 Jaipur bombings (63 killed), 25 July bengaLUru bombings a
 
 ### Aftermath
 Maulana Abdul Halim, a SIMI mastermind, was arrested a few days later. Several others were later arrested. In 2022, 38 Muslim terrorists were awarded death penalty, while 11 were given life imprisonment.
+
+## References
+### Primary
+- Ahmedabad Special Court judgment (February 2022) and contemporary press reporting on the 26 July 2008 Ahmedabad serial blasts: [*Al Jazeera* (18 February 2022)](https://www.aljazeera.com/news/2022/2/18/ahmedabad-bombings-india-court-sentences-38-to-death) and [*The Guardian* (27 July 2008)](https://www.theguardian.com/world/2008/jul/27/india)
+
+### Secondary
+- Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA), [The July 2008 Terrorist Attacks in Bengaluru and Ahmedabad](https://idsa.in/publisher/comments/the-july-2008-terrorist-attacks-in-bengaluru-and-ahmedabad)
+- [2008 Ahmedabad bombings (Wikipedia)](https://en.wikipedia.org/wiki/2008_Ahmedabad_bombings)

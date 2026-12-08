@@ -35,3 +35,12 @@ khudIrAm and Prafulla Chaki had tried to assassinate the notorious British judge
 
 ### Influences and early activities
 Since school days, he became a revolutionary and enlisted with yugantar party. He loved horse riding and swimming. As an athlete, he was a renowned wrestler, lathikhalowar (stick-fighter).
+
+## References
+### Primary
+- Calcutta High Court judgment in *Khudiram Bose v. Emperor* (13 July 1908), [Indian Kanoon](https://indiankanoon.org/doc/1765978/)
+
+### Secondary
+- Arun Chandra Guha, *First Spark of Revolution: The Early Phase of India's Struggle for Independence, 1900–1920* (Orient Longman, 1971)
+- Md. Muktadir Arif Mozammel, "Chaki, Prafulla", [*Banglapedia*](https://en.banglapedia.org/index.php/Chaki,_Prafulla)
+- [Prafulla Chaki (Wikipedia)](https://en.wikipedia.org/wiki/Prafulla_Chaki)

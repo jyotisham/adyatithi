@@ -37,3 +37,12 @@ At the brink of bringing about the collapse of the Tangut and Chin empires, whil
 A funerary chant composed by Kiluken read: 
 
 > O Lion of the great god Tengri, Boddhisatva on Earth, numerous clans of your Mongol nation are wailing for you.
+
+## References
+### Primary
+- *The Secret History of the Mongols* (13th-century Mongolian chronicle); Ata-Malik Juvayni, *Tarikh-i Jahangushay*
+
+### Secondary
+- David Morgan, *The Mongols* (Blackwell, 1986)
+- [Genghis Khan (Encyclopaedia Britannica)](https://www.britannica.com/biography/Genghis-Khan)
+- [Genghis Khan (Wikipedia)](https://en.wikipedia.org/wiki/Genghis_Khan)

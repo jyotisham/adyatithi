@@ -31,3 +31,11 @@ Other sources claim: "Dulachand initially opposed Timur but when hard-pressed he
 
 ### Context
 Timur was on his way to wrest Delhi and India from the Tughlaqs, who had weakened.
+
+## References
+### Primary
+- *Malfuzat-i-Timuri*; Sharaf al-Din Ali Yazdi, *Zafarnama* (account of the siege of Bhatner against Rai Dulachand, November 1398)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Delhi Sultanate* (*The History and Culture of the Indian People*, Vol. 6, Bharatiya Vidya Bhavan, 1960), p. 117
+- [Bhatner fort (Wikipedia)](https://en.wikipedia.org/wiki/Bhatner_fort)

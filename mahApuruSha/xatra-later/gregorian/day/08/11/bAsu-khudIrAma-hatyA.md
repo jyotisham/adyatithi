@@ -41,3 +41,12 @@ When he was sentenced to death, his spontaneous reaction was to smile. The judge
 
 ### Influences and early activities
 In 1902 and 1903, Sri Aurobindo and Sister Nivedita visited Midnapore. They held a series of public lectures and private session with the existing revolutionary groups for freedom. Khudiram, a teenager, was an active participant in the discussions about the revolution. He joined Anushilan Samiti, and came into contact with the network of Barindra Kumar Ghosh of Calcutta. He became a volunteer at the age of 15, and was arrested for distributing pamphlets against the British rule in India.
+
+## References
+### Primary
+- Calcutta High Court judgment in *Khudiram Bose v. Emperor* (13 July 1908), [Indian Kanoon](https://indiankanoon.org/doc/1765978/)
+
+### Secondary
+- Hitendra Patel, *Khudiram Bose: Revolutionary Extraordinaire* (Publications Division, Government of India, 2008)
+- Arun Chandra Guha, *First Spark of Revolution* (Orient Longman, 1971)
+- [Khudiram Bose (Wikipedia)](https://en.wikipedia.org/wiki/Khudiram_Bose)

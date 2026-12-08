@@ -29,3 +29,12 @@ Order issued on 8th April 1669 (Date converted to CE for convenience, Hijri Date
 
 ### Original
 ब-अर्ज ए ख़ुदावंद ए दीन परवर रसीद कि दर सूबा ए थत्ता व मुल्तान ख़ुसूस बनारस ब्राहमनान ए बतालत निशान दर मदारिस ए मुक़र्रर ब-तदरीस ए किताब ए  बताला इष्तिघाल दारंद व रघिबान व तालिबान अज़ हुनुद व मुसलमान मसाफताये बैदा तय नमुदा. जिहत ए तहसील ए उलुम ए शूम नज्द ए आन जमआते गुमराह मी आयंद. अहकामे इस्लाम निज़ाम ब-नाज़िमाने कुल सुबाजात सादर शुद कि मदारिस. व मुआबिद ए बैदीनान दस्तख्वाश ए इन्हिदाम साज़न्द व  ब-ताकीद ए अकयाद तौर ए  दर्स व तदरीस व रस्म ए शुयु ए मज़हब ए कुफ़र आययनान बरअन्दाज़न्द.
+
+## References
+### Primary
+- Saqi Mustaid Khan, *Maasir-i-Alamgiri* (tr. Jadunath Sarkar, Asiatic Society of Bengal, 1947, entry for 17 Dhu al-Qa'dah 1079 AH / 8 April 1669 O.S., [BJP Library PDF](https://library.bjp.org/jspui/bitstream/123456789/694/1/Maasir-I-Alamgiri-1658-1707.pdf))
+
+### Secondary
+- Jadunath Sarkar, *History of Aurangzib*, Vol. 3
+- Sita Ram Goel, *Hindu Temples: What Happened to Them*, Vol. 2
+- [Maasir-i-Alamgiri (Wikipedia)](https://en.wikipedia.org/wiki/Maasir-i-Alamgiri)

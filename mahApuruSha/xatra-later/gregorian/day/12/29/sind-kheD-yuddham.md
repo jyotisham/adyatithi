@@ -24,3 +24,11 @@ On this day (Margashirsha Chaturthi), vishvAs rAv, the teenage son of peshvA nAn
 
 ### Events 
 Ibrahim Khan Gardi was still under Nizam's employ. There was a big artillery attack by the marAThas, followed by an infantry square advance by Nizam's side and cavalry attacks by Marathas. "They had taken about 300-500 men and 200 horses dead. Our losses were fewer. Their infantry retired from the field, we held our positions. An envoy from the Nizam arrived in our camp." says a marATha letter.
+
+## References
+### Primary
+- Maratha campaign correspondence on the Battle of Sindkhed (December 1757) in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977)
+- G. S. Sardesai, *New History of the Marathas*, Vol. 2

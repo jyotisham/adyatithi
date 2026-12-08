@@ -30,3 +30,10 @@ Dutch original:
 
 ### Context
 shivAjI had embarked on a remarkable "digvijaya" campaign towards the south. Representatives from many domestic and foregin powers visited, paid tribute and sought continuation of trading privileges.
+
+## References
+### Primary
+- Dutch East India Company (VOC) Coromandel / Batavia *Dagh-Register* records (August 1677) of envoys Herbert de Jager and Nicolaas Clement's negotiations with Shivaji at Valikandapuram (prohibiting the slave trade in Shivaji's newly conquered Karnatak territories)
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*, Ch. 11 (Karnatak expedition)

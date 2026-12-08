@@ -32,3 +32,12 @@ British police shot and killed peaceful protestors intending host the tricolour 
 
 ### Aftermath
 Several of the bodies were retrieved during the night. Victims were undercounted the next day. A memorial was built at the site in 2009, with names of martyrs engraved on a plaque.
+
+## References
+### Primary
+- Mysore State police firing inquiry and Indian National Congress Mysore Satyagraha records (25 April 1938)
+
+### Secondary
+- [*Hindustan Times* — Vidurashwatha massacre](https://www.hindustantimes.com/india-news/jallianwala-bagh-of-the-south-vidurashwatha-massacre-a-forgotten-chapter-in-the-history-of-country-s-freedom-movement-101618915177005.html)
+- [*The New Indian Express* (15 August 2022)](https://www.newindianexpress.com/specials/2022/Aug/15/when-blood-was-spilt-in-karnatakas-vidurashwatha-2487644.html)
+- [Vidurashwatha (Wikipedia)](https://en.wikipedia.org/wiki/Vidurashwatha)

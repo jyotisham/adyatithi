@@ -27,3 +27,12 @@ tyAgamalla had been arrested with some of his followers, including the mohyAl br
 
 ### Aftermath
 His head was carried by Bhai Jaita to Anandpur, where the nine-year-old Guru Gobind Singh cremated it (The gurdwara at this spot is also called Gurdwara Sis Ganj Sahib). The body, before it could be quartered, was stolen under the cover of darkness by Lakhi Shah Vanjara, another disciple, who carried it in a cart of hay and cremated it by burning his hut. Gurdwara Sis Ganj Sahib, was built at Chandni Chowk at the site of the execution.
+
+## References
+### Primary
+- Guru Gobind Singh, *Bichitra Natak*; *Bhatt Vahis* and *Gursobha* (Sainapati)
+
+### Secondary
+- Surjit Singh Gandhi, *History of Sikh Gurus Retold* (Atlantic Publishers, 2007), pp. 653–691
+- J. S. Grewal, *The Sikhs of the Punjab* (Cambridge University Press, 1998)
+- [Guru Tegh Bahadur (Wikipedia)](https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur)

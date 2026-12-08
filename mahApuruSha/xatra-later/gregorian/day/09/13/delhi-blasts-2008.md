@@ -27,3 +27,10 @@ This came after May 13 Jaipur bombings (63 killed), 25 July bengaLUru bombings a
 
 ### Aftermath
 Several people (many engineers, scrap dealer, hotlier) were arrested. Abdul Qureshi (Quraysh = Islamic prophet's tribe) aka Al Arabi, a SIMI activist with IT background was alleged to be closely involved. He was arrested after a gun fight in 2018.
+
+## References
+### Primary
+- Delhi Police Special Cell investigation and contemporary press reports on the 13 September 2008 Delhi serial blasts: [*The Times of India* (14 September 2008)](https://timesofindia.indiatimes.com/india/Serial-blasts-rock-Delhi-30-dead-90-injured/articleshow/3479914.cms) and [*The Guardian* (14 September 2008)](https://www.theguardian.com/world/2008/sep/14/terrorism.india)
+
+### Secondary
+- [13 September 2008 Delhi bombings (Wikipedia)](https://en.wikipedia.org/wiki/13_September_2008_Delhi_bombings)

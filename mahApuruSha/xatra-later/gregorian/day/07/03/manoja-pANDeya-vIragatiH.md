@@ -28,3 +28,12 @@ Entries in Pandey's personal diary:
 
 - 'If death strikes before I prove my blood, I promise (swear), I will kill death!'
 - 'Some goals are so worthy, it's glorious even to fail!'
+
+## References
+### Primary
+- Government of India, Ministry of Defence Param Vir Chakra citation for Captain Manoj Kumar Pandey (1/11 Gorkha Rifles, Operation Vijay, 3 July 1999)
+
+### Secondary
+- Ian Cardozo and Rishi Kumar, *Manoj Pandey: A Braveheart of Operation Vijay* (Roli Books, 2013)
+- Chris Bellamy, *The Gurkhas: Special Force* (Hodder & Stoughton, 2011)
+- [Manoj Kumar Pandey (Wikipedia)](https://en.wikipedia.org/wiki/Manoj_Kumar_Pandey)

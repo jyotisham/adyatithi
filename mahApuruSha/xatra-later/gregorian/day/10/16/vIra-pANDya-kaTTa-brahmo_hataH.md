@@ -29,3 +29,12 @@ In the trial that followed, Kattabomman, refused to give up on his self respect,
 
 ### Aftermath
 He would inspire a generation of freedom fighters and revolutionaries. There is a memorial at Kayathar, TN where he was hanged to death. Also Indian Navy's communication center at Vijayanarayanam is named after Kattabomman. The biopic of Veerapandya Kattabomman starring Shivaji Ganesan, is regarded as a classic in Tamil cinema.
+
+## References
+### Primary
+- Madras Presidency / Major Bannerman's official despatches and trial proceedings at Kayathar (16 October 1799)
+
+### Secondary
+- Anand A. Yang, "Bandits and Kings: Moral Authority and Resistance in Early Colonial India", *The Journal of Asian Studies*, Vol. 66, No. 4 (2007)
+- M. P. Sivagnanam, *Veerapandiya Kattabomman* (1940)
+- [Veerapandiya Kattabomman (Wikipedia)](https://en.wikipedia.org/wiki/Veerapandiya_Kattabomman)

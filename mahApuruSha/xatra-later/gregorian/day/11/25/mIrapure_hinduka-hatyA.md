@@ -26,3 +26,12 @@ In the morning, jihAdi-s entered mIrpur city. Rioting began. Of the minority pop
 
 ### Aftermath
 In March 1948, the ICRC rescued 1,600 of the survivors from Ali Baig. By 1951, only 790 non-Muslims remained in areas that came to comprise Azad Kashmir; down from a previous population of 114,000 which used to live there. Governments of sheikh abdullah and successors did not give them resident status.
+
+## References
+### Primary
+- Jammu & Kashmir State Forces records and survivor testimonies of the fall of Mirpur (25 November 1947)
+
+### Secondary
+- M. N. Gulati, *Military Plight of Pakistan: Indo-Pak War 1947–48* (2000), p. 167
+- D. K. Palit, *Jammu and Kashmir Arms: History of the J & K Rifles* (1972), p. 170
+- [Siege of Mirpur (Wikipedia)](https://en.wikipedia.org/wiki/Siege_of_Mirpur)

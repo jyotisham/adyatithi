@@ -54,3 +54,13 @@ At midnight (beginning of 19th), a blackout took place in the Kashmir Valley whe
 
 #### Later
 - In December 1992, Hriday Nath Wanchoo, a trade union leader and human rights activist, was murdered.
+
+## References
+### Primary
+- Contemporary press notices and survivor testimonies from January 1990 (including *Aftab* / *Al-Safa* notices and Jammu & Kashmir government migration records)
+
+### Secondary
+- Alexander Evans, "A departure from history: Kashmiri Pandits, 1990–2001", *Contemporary South Asia*, Vol. 11, No. 1 (2002), pp. 19–37
+- Ankur Datta, *On Uncertain Ground: Displaced Kashmiri Pandits in Jammu and Kashmir* (Oxford University Press, 2017)
+- Sumantra Bose, *Kashmir: Roots of Conflict, Paths to Peace* (Harvard University Press, 2003)
+- [Exodus of Kashmiri Hindus (Wikipedia)](https://en.wikipedia.org/wiki/Exodus_of_Kashmiri_Hindus)

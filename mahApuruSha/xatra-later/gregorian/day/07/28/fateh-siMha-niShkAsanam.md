@@ -36,3 +36,12 @@ He gladdened the hearts of his countrymen by keeping his honor. Mahakavi Kesari 
 “Rana, why does Pratap lives in India’s hearts? Because he protected dharma at the cost of his kingdom. That’s why. All the hopes are now resting on you.  Pray keep the honour.  May Ekalinga guide and help you.”
 
 Consequence: The rANa's steadfastness reinforced his house's unique honor. Theirs was the first signature sardar patel received when absorbing the princely states; theirs was the elephant on which the first Indian president rode.
+
+## References
+### Primary
+- Rajputana Agency / British Residency correspondence regarding Maharana Fateh Singh of Mewar (July 1921)
+
+### Secondary
+- Brian Masters, *Maharana: The Story of the Rulers of Udaipur* (Mapin Publishing, 1990)
+- R. V. Solomon et al., *Indian States: A Biographical, Historical, and Administrative Survey*
+- [Fateh Singh of Mewar (Wikipedia)](https://en.wikipedia.org/wiki/Fateh_Singh_of_Mewar)

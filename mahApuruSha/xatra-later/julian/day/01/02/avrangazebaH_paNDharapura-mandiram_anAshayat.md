@@ -27,3 +27,11 @@ Entry from court akhbAr 1116-09-17 Ramaḍān. Aurangzeb halted at Pandharpur. T
 
 ### Original news
 दर शब ख्वाजा मुहम्मद शाह मुहतसीब ब-अर्ज रसानीद दर मौजे पंदरपूर बुतखाने अस्त. मरदूमे हुनुदान लष्करे माली हुजुम व बुतपरस्ती मी नूमायद. चुनांचे मुहम्मद खलील व खिदतमतराय दारुगा इ बेलदारान मुहम्मद आमीन  रा ब-हुजूर तलबीदा फर्मुदंद के निज बुतखाना रा मिस्मार नूमायंद व कसायान इ लष्कर रा दर बुतखाने ब-रवद गावान हलाल बकुनानद . मुहम्मद इसहाक पिसर इ तरबियत खान बहादूर रफ्ते हुजुम दूर नुमायद चुनांचे ब-अमल आमद.
+
+## References
+### Primary
+- Mughal court *Akhbarat-i-Darbar-i-Mualla* (entry dated 17 Ramaḍān 1116 AH / January 1705, Akhbarat 49-7)
+
+### Secondary
+- Jadunath Sarkar, *History of Aurangzib*, Vol. 3 (appendix on temple destruction)
+- Sita Ram Goel, *Hindu Temples: What Happened to Them*, Vol. 2

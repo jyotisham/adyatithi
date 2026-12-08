@@ -24,3 +24,13 @@ Event occured on 1971-12-05 (gregorian).
 
 ## Description (en)
 On the evening of 3 December, at about 17:40, the Islamic repulic of Pakistan Air Force (PAF) (<50 planes) launched surprise strikes on 11 airfields in north-western India, including Agra, which was 480 kilometres (300 mi) from the border.
+
+## References
+### Primary
+- Indian Air Force and Ministry of Defence operational records on Operation Chengiz Khan (3 December 1971)
+
+### Secondary
+- Sumit Ganguly, *Conflict Unending: India-Pakistan Tensions Since 1947* (Columbia University Press, 2002)
+- Gary J. Bass, *The Blood Telegram: Nixon, Kissinger, and a Forgotten Genocide* (Vintage, 2013)
+- [Operation Chengiz Khan (Wikipedia)](https://en.wikipedia.org/wiki/Operation_Chengiz_Khan)
+- [India–Pakistan war of 1971 (Wikipedia)](https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1971)

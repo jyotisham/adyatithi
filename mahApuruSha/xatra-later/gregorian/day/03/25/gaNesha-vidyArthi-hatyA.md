@@ -33,3 +33,12 @@ In 1931, Hindu-Muslim riots took place in Kanpur. Ganesh, recently (9 March 1931
 Congress came out with a report on riots a month or so later- the document is a stellar template of secular whitewashing, and MK Gandhi declared: "His blood is the cement that will ultimately bind the two communities. No pact will bind our hearts. But heroism such as Ganesh Shankar Vidyarthi showed is bound in the end to melt the stoniest hearts, melt them into one."
 
 Ganesh Shankar Vidyarthi Puraskar has been given to renowned journalists by honourable President of India every year from 1989. Sevveral public places and institutions are named after him. On 18 July 2017, UP Government renamed Kanpur airport after him.
+
+## References
+### Primary
+- Contemporary press reports and Cawnpore Riot Inquiry Committee report (1931) on the killing of Ganesh Shankar Vidyarthi in Kanpur (25 March 1931)
+
+### Secondary
+- Nandini Gooptu, *The Politics of the Urban Poor in Early Twentieth-Century India* (Cambridge University Press, 2001), pp. 90–376
+- Paul R. Brass, *Factional Politics in an Indian State: The Congress Party in Uttar Pradesh* (University of California Press, 1965), pp. 169–196, [Archive.org](https://archive.org/details/factionalpolitic0000bras/page/169)
+- [Ganesh Shankar Vidyarthi (Wikipedia)](https://en.wikipedia.org/wiki/Ganesh_Shankar_Vidyarthi)

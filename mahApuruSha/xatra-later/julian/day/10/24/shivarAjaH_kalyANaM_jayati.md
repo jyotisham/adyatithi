@@ -21,3 +21,11 @@ Event occured on 1657-10-24 (julian).
 
 ## Description (en)
 dAdAjI bApUjI captures kalyAN and bhivaNDi for svarAjya.
+
+## References
+### Primary
+- *Jedhe Shakavali* (recording capture of Kalyan and Bhiwandi in October 1657)
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)

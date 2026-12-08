@@ -52,3 +52,12 @@ The scandal had come to police attention a year earlier - but they took scant ac
 - Suhail Ghani Chishty was caught in 2018.
 - Those who completed their 10 year term are still living a luxurious life in Ajmer. As of 2022, Nafis Chishty, Iqbal Bhat, Saleem Chishty, Sayed Jamir Hussain, Naseem aka Tarzan, and Suhail Ghani — were undergoing trial in POCSO court, but they were all out on bail. Santosh Gupta said: "Nafis and Farooq Chishty are leading a privileged life in Ajmer and are frequent visitors to Dargah Sharif, where some of the faithful still ritualistically kiss their hands".
 - The two witnesses, who have had to come to court for 30 years, suffered the most - one of them suffered a breakdown in court in late 2021. In 2005, witness "Krishnabala" disappeared. Another became pregnant, was raped again, became pregnant again (the child died), was threatened on the streets, before withdrawing.
+
+## References
+### Primary
+- *Dainik Navajyoti* investigative report (Ajmer, 22 April 1992); Ajmer Special Court / Rajasthan High Court and Supreme Court of India case records (1998–2024)
+
+### Secondary
+- Vijay Kranti, [*India Today* (15 October 1992)](https://www.indiatoday.in/magazine/crime-stories/story/19921015-murder-of-ajmer-daily-editor-exposes-sordid-sex-scandal-involving-criminals-politicians-767014-2012-12-26)
+- Jyoti Yadav, [*ThePrint* (29 January 2022)](https://theprint.in/features/gangraped-in-teens-visiting-courts-as-grandmothers-1992-ajmer-horror-is-an-open-wound/814073/)
+- [Ajmer rape case (Wikipedia)](https://en.wikipedia.org/wiki/Ajmer_rape_case)

@@ -72,3 +72,14 @@ Shujah-Ud-Daulah's army was destroyed by Britishers because of lack of Maratha s
 Abdali retreated back to Afghanistan. Had Abdali not fled India, he would have to contend against Maratha army of 100,000 Warriors under Raghunathrao & Peshwa Nanasaheb, 20,000 Gardés under General De Bussy himself, 10,000 Nagpur Bargirs under Senasahebsubah Janojiraje alongwith 15,000 promised Mughal Nizam troopers! 
 
 Abdali himself died a brutal death due to his gangrenous maggot-infested nasal infection.
+
+## References
+### Primary
+- Kashiraj Shivdeo Pandit, *Ahwal-i-Jang-i-Panipat* (eyewitness Persian account; tr. James Browne, 1799; ed. H. G. Rawlinson as *An Account of the Last Battle of Panipat*, 1926)
+- *Selections from the Peshwa Daftar*, Vols. 2, 21, 27 (ed. G. S. Sardesai)
+
+### Secondary
+- T. S. Shejwalkar, *Panipat: 1761* (Deccan College Postgraduate and Research Institute, Pune, 1946)
+- Jadunath Sarkar, *Fall of the Mughal Empire*, Vol. 2 (1934)
+- Uday S. Kulkarni, *Solstice at Panipat: 14 January 1761* (Mula-Mutha Publishers, 2011)
+- [Third Battle of Panipat (Wikipedia)](https://en.wikipedia.org/wiki/Third_Battle_of_Panipat)

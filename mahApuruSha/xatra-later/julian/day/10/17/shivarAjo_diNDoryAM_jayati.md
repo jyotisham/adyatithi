@@ -21,3 +21,11 @@ Event occured on 1670-10-17 (julian).
 
 ## Description (en)
 On this day was fought the fierce battle of Vani-Dindori where Shivaji led the Marathas to a great victory against the Mughals. shivAjI was returning from the sack of sUrat and daud khAn was sent to cut him off. Date here is as per Jedhe shAkhAvalI.
+
+## References
+### Primary
+- *Jedhe Shakavali* (17 October 1670 O.S.); Krishnaji Anant Sabhasad, *Sabhasad Bakhar*
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*, Ch. 7 ([Wikisource](https://en.wikisource.org/wiki/Shivaji_and_His_Times/Chapter_7))
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)

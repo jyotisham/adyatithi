@@ -25,3 +25,12 @@ It was ramzAn. Shayista Khan was occupying shivAjI's palace lAl mahal in puNyana
 Mogols suspected that this attack was done in connievance of the mogol rAjaputra general jasvant singh rAthoD, who was nearby with a 10k strong force. He did not order a chase as Marathas retreated. Shaista taunted Maharaja next morning- since you did not show up at night, I thought you had died fighting! 
 
 Shaiste (who was incidentally fluent in sanskrit) went back; was dismissed by awrangzeb from deccan and reappointed to bengal (not being allowed to show his face). This daredevil attack raised shivAjI's prestige all over India. Jats also would disgrace Shaista Khan a few years later again when during his tenure as Agra’s governor, they loot the mausoleum of emperor’s parents- Taj Mahal!
+
+## References
+### Primary
+- *Jedhe Shakavali* (5 April 1663 O.S.); *Sabhasad Bakhar*; Khafi Khan, *Muntakhab-ul-Lubab*; Niccolao Manucci, *Storia do Mogor*
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)
+- [Shaista Khan (Wikipedia)](https://en.wikipedia.org/wiki/Shaista_Khan)

@@ -21,3 +21,12 @@ Event occured on 1660-06-06 (julian).
 
 ## Description (en)
 shivAjI captured vasota/ wasota.
+
+## References
+### Primary
+- *Jedhe Shakavali* (recording Shivaji's capture of Vasota fort in June 1660)
+
+### Secondary
+- Government of Maharashtra, *Maharashtra State Gazetteers: Satara District* (Vasota)
+- Jadunath Sarkar, *Shivaji and His Times*
+- [Vasota Fort (Wikipedia)](https://en.wikipedia.org/wiki/Vasota_Fort)

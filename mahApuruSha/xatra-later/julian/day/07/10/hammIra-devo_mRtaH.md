@@ -38,3 +38,13 @@ Aftermath:
     प्राणान् दत्त्वोन्मत्तशूरान् प्रणाश्य।  
     क्षात्रे धर्म्मे वैद्यकीयेऽपि सिद्धं  
     हम्मीरन् तं चाहमानं नमामः॥
+
+## References
+### Primary
+- Amir Khusrau, *Khazain-ul-Futuh*; Ziauddin Barani, *Tarikh-i-Firuz Shahi*; Nayachandra Suri, *Hammira Mahakavya*
+
+### Secondary
+- Dasharatha Sharma, *Early Chauhān Dynasties* (Motilal Banarsidass, 1959)
+- Rima Hooja, *A History of Rajasthan* (Rupa & Co., 2006), pp. 306–308
+- [Alauddin Khalji's conquest of Ranthambore (Wikipedia)](https://en.wikipedia.org/wiki/Alauddin_Khalji%27s_conquest_of_Ranthambore)
+- [Hammiradeva (Wikipedia)](https://en.wikipedia.org/wiki/Hammiradeva)

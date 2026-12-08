@@ -29,3 +29,11 @@ After 1781, British took over navAb of Arkot's finances, and then his army. Then
 
 ### Aftermath
 They are credited with inventing the Valari, a variant of the boomerang; and are honored by local tamils.
+
+## References
+### Primary
+- Madras Presidency military despatches and Colonel James Welsh, *Military Reminiscences*, Vol. 1 ([Archive.org](https://archive.org/details/militaryreminisc01wels/page/n19/mode/2up)) on the Second Polygar War and execution of the Maruthu Pandiyar brothers at Tiruppattur (24 October 1801)
+
+### Secondary
+- Vinita Govindarajan, [*Scroll.in* — Remembering the Maruthu Pandiyar brothers (10 October 2017)](https://scroll.in/magazine/851114/remembering-the-maruthu-pandiyar-brothers-the-leaders-of-the-south-indian-rebellion-of-1801)
+- [Maruthu Pandiyar (Wikipedia)](https://en.wikipedia.org/wiki/Maruthu_Pandiyar)

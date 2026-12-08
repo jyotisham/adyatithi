@@ -32,3 +32,12 @@ Muslims fired from a roof of a nearby cycle shop and also reportedly from the up
 
 ### Aftermath
 The Diwan, Sir Mirza Ismail, advised the Maharaja of Mysore, who was residing at Mysuru, "not to come from Mysore to Bangalore till after (the) arrested leaders have been tried". The Maharaja of Mysore constituted a committee headed by Sir M. Visvesvaraya to enquire into the disturbances, and the committee observed that law and order was completely broken down during the disturbances and the government favoured one side (ie the muslims) in the incident. Noted journalist and scholar DV Gundappa, who had high regard for Mirza Ismail before the incident, stopped talking to him for a long time.
+
+## References
+### Primary
+- Sir M. Visvesvaraya Committee Report, *Bangalore Disturbances Enquiry Committee Report* (Government of Mysore, 1928–1929)
+
+### Secondary
+- Janaki Nair, *The Promise of the Metropolis: Bangalore's Twentieth Century* (Oxford University Press, 2005), pp. 70–73
+- [*Deccan Herald* — When did Bengaluru turn 'Communal'?](https://www.deccanherald.com/opinion/when-did-bengaluru-turn-communal-879848.html)
+- [Bangalore disturbances (Wikipedia)](https://en.wikipedia.org/wiki/Bangalore_disturbances)

@@ -28,3 +28,12 @@ On September 28, 1942, the residents of Esuru refused to pay tax to the British 
 - All freedom fighters took shelter in a nearby forest, leaving the children, women and elders in the village. Empty streets greeted the British forces. Frustrated British jawans were violent with the remainder.
 - Five youth were hanged and hundreds were imprisoned. 
 - After Independence, all of them were released and a grand reception was given to them by the people of Shivamogga.
+
+## References
+### Primary
+- Mysore State Quit India judicial and administrative records on the September 1942 Esuru (Isuru) uprising
+
+### Secondary
+- [*The Hindu* — Esuru's fight for independence](https://www.thehindu.com/news/national/karnataka/esurus-fight-for-independence/article24693778.ece)
+- [*The New Indian Express* — Karnataka's Isuru villagers (15 August 2022)](https://www.newindianexpress.com/specials/2022/Aug/15/karnatakas-isuru-villagers-for-whom-the-bell-tolled-2487648.html)
+- [ಈಸೂರು ದಂಗೆ (೧೯೪೨) (Kannada Wikipedia)](https://kn.wikipedia.org/wiki/%E0%B2%88%E0%B2%B8%E0%B3%82%E0%B2%B0%E0%B3%81_%E0%B2%A6%E0%B2%82%E0%B2%97%E0%B3%86_(1942))

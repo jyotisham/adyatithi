@@ -52,3 +52,13 @@ pratApasiMha's side:
 Thus, all sections of the Hindu society were represented in the struggle to defend against Islamist gAzi-s.
 
 Outcome: Fierce battle. mahArANA pratAp wounded, as was his horse chetak. He escaped to fight on from the forests. By 1579, pratApasiMha would recover much of the western part of his kingdom. Chittor and the rest of eastern Mewar continued to remain under Mughal control.
+
+## References
+### Primary
+- Abu'l-Fazl ibn Mubarak, *Akbarnama*; Abd al-Qadir Badauni, *Muntakhab-ut-Tawarikh* (eyewitness account of the Battle of Haldighati, 18 June 1576 O.S.)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Mughul Empire* (*The History and Culture of the Indian People*, Vol. 7, Bharatiya Vidya Bhavan, 1974), pp. 131–132
+- Gopinath Sharma, *Mewar & the Mughal Emperors (1526–1707 A.D.)* (1954)
+- Ram Vallabh Somani, *History of Mewar* (1976), pp. 227–230
+- [Battle of Haldighati (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Haldighati)

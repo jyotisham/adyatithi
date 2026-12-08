@@ -35,3 +35,11 @@ A 20-member delegation of Muslim scholars led by the Bangalore Jama Masjid imam 
 In the apology titled "Instigated Violence" the newspaper said the protests were organised by disgruntled elements "for reasons other than defence of faith". "We will continue to respect all religions and their divine personages including Islam and its Prophet. We only hope that the Muslim community will get a better and more enlightened leadership which will work for the community and not their own advancement." ...
 
 While the writer of that story, P.K.N. Namboodiri, had embarked on a pilgrimage to Sabarimala in the midst of the controversy, George, founder editor of the Hong Kong-based Asiaweek magazine, went underground.
+
+## References
+### Primary
+- T. J. S. George, "The Millennium is Dead . . . Long Live the Millennium", *The New Indian Express* (Bangalore edition, 1 January 2000)
+- "The New Indian Express bears brunt of mob fury for carrying quote from a 700-year-old book", [*India Today* (17 January 2000)](https://www.indiatoday.in/magazine/states/story/20000117-the-new-indian-express-bears-brunt-of-mob-fury-for-carrying-quote-from-a-700-year-old-book-776928-2000-01-16)
+
+### Secondary
+- [T. J. S. George (Wikipedia)](https://en.wikipedia.org/wiki/T._J._S._George)

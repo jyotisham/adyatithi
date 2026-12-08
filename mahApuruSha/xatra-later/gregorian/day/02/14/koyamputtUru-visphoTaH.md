@@ -34,3 +34,13 @@ Coimbatore was religiously polarized. In the period between 1989 and 1997, 42 Hi
 People belonging to Al Ummah, Jihad Committee and the Tamil Nadu Muslim Munnetra Kazhagam (TMMK) were arrested in a State-wide crackdown. In Coimbatore district, 326 Hindus and 202 Muslims – were detained as a precautionary measure. During September 2002, Imam Ali and four others, suspected to be involved in the blasts were killed in a police encounter in Bangalore. In 2007, out of the 14 accused, 13 were found guilty of blasts and were convicted - Madani was the only one acquitted. On 17 November 2009, nine members of Al Ummah, convicted in the blasts were released from jail for their good conduct, 16 months short of their full sentence on the occasion of 100th birth anniversary of Arignar Anna, the founder of Dravida Munnetra Kazhagam (DMK).
 
 For days after the explosions, the city of Coimbatore looked like a town deserted; business establishments, shops and roadside stalls remained closed and few people ventured out. Hotels refused admission to guests. The Bharatiya Janata Party candidate C.P. Radhakrishnan won by a record margin of over 1,00,000 votes in the 1998 Lok Sabha elections.
+
+## References
+### Primary
+- Justice P. K. Gopalakrishnan Commission of Inquiry Report (11 May 1999, Tamil Nadu Legislative Assembly); Special Court verdict on the 1998 Coimbatore serial blasts (October 2007)
+- John F. Burns, "Toll From Bombing in India Rises to 50 Dead and 200 Hurt", [*The New York Times* (16 February 1998)](https://www.nytimes.com/1998/02/16/world/toll-from-bombing-in-india-rises-to-50-dead-and-200-hurt.html)
+
+### Secondary
+- T. S. Subramanian, "A time of troubles", [*Frontline* (6 March 1998)](https://frontline.thehindu.com/cover-story/article30160955.ece)
+- Anthony H. Cordesman, *Terrorism, Asymmetric Warfare, and Weapons of Mass Destruction* (Greenwood, 2002), p. 72
+- [1998 Coimbatore bombings (Wikipedia)](https://en.wikipedia.org/wiki/1998_Coimbatore_bombings)

@@ -27,3 +27,13 @@ The marATha-s were trapped in pAnIpat, encircled by afghans and allies after the
 
 ### Aftermath
 This was followed by the loss of a contingent of 2,000 Maratha soldiers who had left Delhi to deliver money and rations to Panipat.
+
+## References
+### Primary
+- Krishnaji Shamrao, *Bhausahebanchi Bakhar* (ed. K. N. Sane, Pune, 1932), pp. 70–71; *Selections from the Peshwa Daftar*, Vols. 2 and 27
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977), p. 194
+- Vasant S. Kadam, *Maratha Confederacy* (Munshiram Manoharlal, 1993), p. 68
+- [Govind Pant Bundela (Wikipedia)](https://en.wikipedia.org/wiki/Govind_Pant_Bundela)
+- [Battle of Meerut (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Meerut)

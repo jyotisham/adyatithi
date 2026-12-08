@@ -45,3 +45,13 @@ Sambhaji was told that if he converted to Islam and spent his life as a servant 
 
 ### Background
 Sambhaji's positions were spied upon by his own relations, the Shirke family, who had defected to the Mughals. Sambhaji and 25 of his advisors (including kavi kalash) were captured by the Mughal forces of Muqarrab Khan in a skirmish at Sangameshwar in February 1689. Earlier in his life he had escaped the clutches of Awrangzeb at Agra with his father shivAjI.
+
+## References
+### Primary
+- Ishwardas Nagar, *Futuhat-i-Alamgiri*; Saqi Mustaid Khan, *Maasir-i-Alamgiri*; *Jedhe Shakavali* (recording Sambhaji's execution on 11 March 1689 O.S. at Koregaon/Tulapur)
+
+### Secondary
+- John F. Richards, *The Mughal Empire* (Cambridge University Press, 1993), pp. 217–223
+- G. S. Sardesai, *New History of the Marathas*, Vol. 1 (1946), pp. 294–316
+- Stewart Gordon, *The Marathas 1600–1818* (Cambridge University Press, 1993), pp. 91–95
+- [Execution of Sambhaji (Wikipedia)](https://en.wikipedia.org/wiki/Execution_of_Sambhaji)

@@ -30,3 +30,12 @@ Aftermath:
 - bAjI prabhu and most of his men died. Other casualities included his brother Fulaji Prabhu and Shambusing Jadhav. On the sultan's side - 1k to 5k died in both actions.
 - Shivaji then safely crossed the western ghats and reached his capital Rajgad via Konkan region.
 - Shivaji later personally visited the house of the slain Baji Prabhu and honored and helped his family. It is said that Shivaji’s mother, Jijabai, wept at the news of Baji Prabhu’s death.
+
+## References
+### Primary
+- *Jedhe Shakavali* (Āṣāḍha Kṛṣṇa Pratipadā, Śaka 1582 / 13 July 1660 O.S.); Krishnaji Anant Sabhasad, *Sabhasad Bakhar*
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times* (1920), pp. 84–85, [Archive.org](http://archive.org/details/shivajihistimes00sarkrich)
+- Dennis Kincaid, *The Grand Rebel* (1937), [Archive.org](https://archive.org/details/dli.csl.8382/page/n115)
+- [Battle of Pavan Khind (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Pavan_Khind)

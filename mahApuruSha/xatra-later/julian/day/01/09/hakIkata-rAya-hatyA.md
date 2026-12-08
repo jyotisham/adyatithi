@@ -27,3 +27,13 @@ Background: One day, some of his Muslim classmates ridiculed Hindu goddess Devi 
 Before execution, Hakikat Rai Puri was allowed to take a sacred bath, perform a Gau Daan and listen Gita from a Pandit. He is depicted with a shikhA and a tilak.
 
 The day of his execution used to be marked by a 'mela' (fair) on Vasant Panchami day in Lahore, around his 'samadhi' (Baway di marrhi), before India's partition.
+
+## References
+### Primary
+- Aggra Sethi, *Haqiqat Rai di Var* (18th-century Punjabi ballad)
+
+### Secondary
+- Anshu Malhotra and Farina Mir, *Punjab Reconsidered: History, Culture, and Practice* (Oxford University Press, 2012)
+- J. S. Grewal, *The Sikhs of the Punjab* (Cambridge University Press, 1998), pp. 88–89
+- Ishwar Dayal Gaur, *Martyr as Bridegroom* (Anthem Press, 2008), p. 45
+- [Haqiqat Rai (Wikipedia)](https://en.wikipedia.org/wiki/Haqiqat_Rai)

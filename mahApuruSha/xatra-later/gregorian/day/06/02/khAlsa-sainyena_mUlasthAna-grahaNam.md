@@ -27,3 +27,12 @@ The Sikh Empire had attacked Multan multiple times in the past, the largest atta
 
 ### Aftermath
 The siege of Multan ended significant Afghan influence in the Peshawar region and led to multiple Sikh attempts at capturing and the final capture of Peshawar.
+
+## References
+### Primary
+- Sohan Lal Suri, *Umdat-ut-Tawarikh* (Daftar II, Lahore court chronicle)
+
+### Secondary
+- Hari Ram Gupta, *History of the Sikhs*, Vol. 5: *The Sikh Lion of Lahore* (Munshiram Manoharlal)
+- G. S. Chhabra, *The Advanced Study in History of the Punjab*, Vol. 2 (1960)
+- [Siege of Multan (1818) (Wikipedia)](https://en.wikipedia.org/wiki/Siege_of_Multan_(1818))

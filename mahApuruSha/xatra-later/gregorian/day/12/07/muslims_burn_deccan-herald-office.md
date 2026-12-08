@@ -28,3 +28,10 @@ About 5,000 Moslems tried to burn office of the paper, The Deccan Herald, after 
 "Four people were killed and nearly 50 were injured in riots here today." - NYT on Dec 8th
 
 "The larger part of the blame for the violence must devolve on Muslim leaders, among whom former Congress(I) minister C.M. Ibrahim was allegedly in the forefront, who whipped up passions in the community by deliberately distorting what the story had said." - India Today.
+
+## References
+### Primary
+- Contemporary press reporting on the December 1986 Bangalore/Mysore riots over *Deccan Herald*'s publication of P. K. N. Namboodiri's translation of "Mohammad the Idiot": [*Los Angeles Times* (8 December 1986)](https://www.latimes.com/archives/la-xpm-1986-12-08-mn-1871-story.html) and [*India Today* (31 December 1986)](https://www.indiatoday.in/magazine/indiascope/story/19861231-violence-stalks-karnataka-as-mobs-of-muslims-battle-it-out-with-police-in-bangalore-mysore-801608-1986-12-30)
+
+### Secondary
+- [*Citizen Matters* — Bengaluru: History of communal riots](https://citizenmatters.in/bengaluru-history-of-communal-riots-patterns/)

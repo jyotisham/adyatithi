@@ -31,3 +31,12 @@ On 3rd july 1761, Haidar formally occupied the Fort at Srirangapatna and declare
 - Sadly, shortly thereafter marATha forces were recalled after the defeat at pANIpat. 
 - Haidar rushed to the feet of the dalvai Karachuri Nanjarajaiah - the latter was swayed and basically let Haidar act on his behalf - sowing utter confusion in the maisUru king's troops. 
 - On 20th June 1761, the royalist divAn Khande Rao was surrendered to the new userper Haidar by a cornered Krishnaraja Wodeyar II.
+
+## References
+### Primary
+- Mysore palace chronicles and contemporary 18th-century accounts (including Francis Robson, *The Life of Hyder Ally*, 1786, [Archive.org](https://archive.org/details/in.ernet.dli.2015.514522/page/n3/mode/2up))
+
+### Secondary
+- C. Hayavadana Rao, *History of Mysore (1399–1799 A.D.): 1704–1766*, Vol. 2 (Bangalore, 1946), [Archive.org](https://archive.org/details/in.ernet.dli.2015.460113/)
+- Mohibbul Hasan, *History of Tipu Sultan* (Aakar Books, 2005), pp. 21–24
+- [Hyder Ali (Wikipedia)](https://en.wikipedia.org/wiki/Hyder_Ali)

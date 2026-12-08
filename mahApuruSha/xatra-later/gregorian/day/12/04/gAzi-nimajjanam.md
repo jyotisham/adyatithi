@@ -26,3 +26,11 @@ Event occured on 1971-12-04 (gregorian).
 The terrorist state submarine INS gAzi sank on December 3 or 4, 1971, with all 93 crew members aboard, due to by depth charges dropped by the destroyer INS Rajput.
 
 The PNS Ghazi was a Tench-class submarine originally built for the United States Navy and later leased to Pakistan. It set sail from Karachi on November 14, 1971, with a mission to locate and attack India’s aircraft carrier, INS Vikrant, which was involved in naval operations against East Pakistan.
+
+## References
+### Primary
+- Indian Navy Eastern Naval Command / INS Rajput operational logs (3–4 December 1971) and Pakistani naval inquiry accounts
+
+### Secondary
+- [*The Hindu* — Ghazi wreck in Visakhapatnam (2025)](https://www.thehindu.com/society/history-and-culture/ghazi-wreck-in-visakhapatnam-echoes-amid-india-pakistan-tensions/article69576679.ece)
+- [PNS Ghazi (Wikipedia)](https://en.wikipedia.org/wiki/PNS_Ghazi)

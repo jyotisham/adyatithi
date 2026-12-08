@@ -28,3 +28,13 @@ The poet Hakim Chand recites: Then the mother of Mulraj spoke to him reminding h
 
 Aftermath: 
 The British chief Currie sent a big detachment of the khalsa under Sher Singh Attariwalla to help the Bengal army in beseiging Multan. However, Sher Singh rebelled as well on Sep 14! However, Sher Singh moved away to fight separately. Mulraj was however defeated by 22nd January. This freed up more artillery for the Birish to use during the decisive Battle of Gujarat.
+
+## References
+### Primary
+- British Parliamentary Papers relating to the Punjab (1847–1849), reporting the 18–20 April 1848 Multan outbreak and attacks on Vans Agnew and Anderson
+
+### Secondary
+- John Clark Marshman, *The History of India*, Vol. 3 (Longmans, Green, 1867), [Archive.org](https://archive.org/details/historyindiafro05marsgoog)
+- National Army Museum (UK), [Second Sikh War](https://www.nam.ac.uk/explore/second-sikh-war)
+- [Siege of Multan (1848–1849) (Wikipedia)](https://en.wikipedia.org/wiki/Siege_of_Multan_(1848%E2%80%931849))
+- [Second Anglo-Sikh War (Wikipedia)](https://en.wikipedia.org/wiki/Second_Anglo-Sikh_War)

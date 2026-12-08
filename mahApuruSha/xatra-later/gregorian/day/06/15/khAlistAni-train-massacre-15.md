@@ -40,3 +40,11 @@ He became the 21st political candidate killed in cold blood.
 **Context**  
 Punjab was already burning.
 By mid-June 1991, over 700 civilians had been killed in the run-up to elections. Army had been deployed. The State was under President’s Rule since 1987.
+
+## References
+### Primary
+- Human Rights Watch / Asia Watch, [*Punjab in Crisis: Human Rights in India* (August 1991 PDF)](https://www.hrw.org/reports/INDIA918.PDF)
+- Contemporary press reporting on the 15 June 1991 Ludhiana train massacres: [*The New York Times* (16 June 1991)](https://www.nytimes.com/1991/06/16/world/extremists-in-india-kill-80-on-2-trains-as-voting-nears-end.html) and [*Los Angeles Times* (16 June 1991)](https://www.latimes.com/archives/la-xpm-1991-06-16-mn-1523-story.html)
+
+### Secondary
+- [1991 Punjab killings (Wikipedia)](https://en.wikipedia.org/wiki/1991_Punjab_killings)

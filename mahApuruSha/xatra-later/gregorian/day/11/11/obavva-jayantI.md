@@ -31,3 +31,12 @@ Chitradurga anyway fell to Hyder Ali later. But Obavva was never forgotten.
 Her bravery is commemorated in Chitradurga by the name of Onake Obavva Stadium and by an extraordinary new sculpture near the DC Office. In 2021, Karnataka government started celebrating Obavva jayantI on Nov 11 (one day after the purported, but mistaken, Tipu birth day as per Julian calendar). 
 
 Famous picturizations - https://www.youtube.com/watch?v=tdNjRgW3hBk
+
+## References
+### Primary
+- Government of Karnataka official notification establishing Onake Obavva Jayanti (11 November 2021), [*The Hindu* (10 November 2021)](https://www.thehindu.com/news/national/karnataka/onake-obavva-jayanti-on-nov-11/article37408594.ece)
+
+### Secondary
+- C. Hayavadana Rao, *History of Mysore (1399–1799 A.D.): 1766–1799* (1943)
+- Sarojini Shintri and K. Raghavendra Rao, *Women Freedom Fighters in Karnataka*, p. 151
+- [Onake Obavva (Wikipedia)](https://en.wikipedia.org/wiki/Onake_Obavva)

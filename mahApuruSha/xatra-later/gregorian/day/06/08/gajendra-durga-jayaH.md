@@ -25,3 +25,13 @@ On 8 June 1786, as part of a campaign against Tipu Sultan, Tukoji Rao Holkar cap
 Aftermath
 
 Treaty of Gajendragad was signed in April 1787. Tribute was 48 lakh rupees indemnity plus 12 lakh annual, per sources.
+
+## References
+### Primary
+- Maratha–Mysore campaign correspondence (1786–1787) in *Selections from the Peshwa Daftar* and *Poona Residency Correspondence*
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977), pp. 427–432
+- Sailendra Nath Sen, *Anglo-Maratha Relations, 1785–96*
+- James Grant Duff, *A History of the Mahrattas*, Vol. 2
+- [Maratha–Mysore wars (Wikipedia)](https://en.wikipedia.org/wiki/Maratha%E2%80%93Mysore_wars)

@@ -21,3 +21,12 @@ Event occured on 1659-11-23 (julian).
 
 ## Description (en)
 Day 13 (after Afzal's death): Supe, Tambe, Pali, Nerle, Kameri, Visapur, Save Uran, Koley are all taken.
+
+## References
+### Primary
+- *Jedhe Shakavali* (November 1659); Krishnaji Anant Sabhasad, *Sabhasad Bakhar*
+
+### Secondary
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011), [Archive.org](http://archive.org/details/shivaji-his-life-and-times-1nbsped-9380875177_compress)
+- Jadunath Sarkar, *Shivaji and His Times* (1920)
+- [Battle of Pratapgarh (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Pratapgarh)

@@ -34,3 +34,13 @@ The inscription on the War Memorial at Chushul, Ladakh raised by the Indian Army
 Than facing fearful odds,  
 For the ashes of his fathers,  
 And temples of his gods.
+
+## References
+### Primary
+- Government of India Param Vir Chakra citation for Major Shaitan Singh (13 Kumaon, *The Gazette of India*, 1963); Ministry of Defence, [*Battle of Rezang La* (PDF)](https://www.gallantryawards.gov.in/assets/uploads/home_banner/BatleofrezangLa-2023-11-18.pdf)
+
+### Secondary
+- Ian Cardozo, *Param Vir: Our Heroes in Battle* (Roli Books, 2003)
+- Neville Maxwell, *India's China War* (Jonathan Cape, 1970)
+- [Battle of Rezang La (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Rezang_La)
+- [Shaitan Singh (Wikipedia)](https://en.wikipedia.org/wiki/Shaitan_Singh)

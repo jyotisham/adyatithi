@@ -49,3 +49,12 @@ Next morning, Khande Rao captured the family members of Haidar including the you
 - Hyder moved towards shrIrangapaTTana but were defeated by Khande Rao's forces (16th December 1760). 
 - Sadly, shortly thereafter marATha forces were recalled after the defeat at pANIpat. 
 - Haidar rushed to the feet of the dalvai Karachuri Nanjarajaiah - the latter was swayed and basically let Haidar act on his behalf - sowing utter confusion in the maisUru king's troops. This ultimately led to the capture of khANDe rAv on 20th June 1761. khANDe rAv was put in an iron cage in bengaLUru, where he died next year.
+
+## References
+### Primary
+- Maratha dispatches in *Selections from the Peshwa Daftar*, Vol. 28 (ed. G. S. Sardesai)
+
+### Secondary
+- N. K. Sinha, *Haidar Ali* (Calcutta, 1941/1959)
+- C. Hayavadana Rao, *History of Mysore (1399–1799 A.D.): 1704–1766*, Vol. 2 (Bangalore, 1946), [Archive.org](https://archive.org/details/in.ernet.dli.2015.460113/)
+- [Hyder Ali (Wikipedia)](https://en.wikipedia.org/wiki/Hyder_Ali)

@@ -8,7 +8,7 @@ month_type = "julian"
 anga_type = "day"
 month_number = 2
 anga_number = 18
-year_start = 1728
+year_start = 1714
 year_start_era = "gregorian"
 jsonClass = "HinduCalendarEventTiming"
 
@@ -17,7 +17,7 @@ sa = [ "कर्णावत्यां होलिकोत्सव-कल�
 +++
 
 ## Timing
-Event occured on 1728-02-18 (julian).
+Event occured on 1714-02-18 (julian).
 
 ## Description (en)
 One of the earliest well-recorded hindu-muslim riots started on this Holi-day in Ahmedabad.
@@ -36,3 +36,11 @@ The Governor of the subah, Daud Khan (a rather unorthodox person who's reputed t
 
 ### Aftermath
 Next year, according to Ali Muhammad Khan, Mirat-i Ahmadi - on the eve of Id al azha, a Bohra attempt to sacrifice a cow was thwarted by a Hindu havaldAr under the governorship of mahArAja Ajit singh. But, a Bohra Muslim mob formed and succeeded in retrieving the cow and slaughtering it after the Id prayer.
+
+## References
+### Primary
+- Ali Muhammad Khan, *Mirat-i-Ahmadi*; Khafi Khan, *Muntakhab-ul-Lubab* (recording the 1714 Ahmedabad Holi disturbances)
+
+### Secondary
+- Najaf Haider, "A 'Holi Riot' of 1714: Versions from Ahmadabad and Delhi", in Mushirul Hasan and Asim Roy (eds.), *Living Together Separately: Cultural India in History and Politics* (Oxford University Press, 2005), pp. 127–144
+- [Gujarat under Farrukhsiyar (Wikipedia)](https://en.wikipedia.org/wiki/Gujarat_under_Farrukhsiyar)

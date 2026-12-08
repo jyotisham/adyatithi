@@ -38,3 +38,13 @@ He said
 > “I carried out this act on my own without anyone’s help or guidance,” 
 
 Ganu Vaidya and Dattu Joshi turned into amnesty witnesses. Consequently, Krushnaji Gopal Karve, Vinayak Narayan Deshpande, Shankarrao Soman, Wamanrao Joshi, and Ganu Vaidya were all arrested and tortured by policeman Alikhan and co. Guider went to England to look for sAvarkar.
+
+## References
+### Primary
+- Bombay High Court Special Tribunal judgment in the Nasik Conspiracy Case (1910); Government of India, [*Unsung Heroes of Freedom Movement* (PIB PDF)](https://static.pib.gov.in/WriteReadData/userfiles/Unsung%20Heroes%20of%20Freedom%20Movement___.pdf)
+
+### Secondary
+- Bimanbehari Majumdar, *Militant Nationalism in India and Its Socio-Religious Background, 1897–1917* (1966), pp. 94–95
+- Government of Maharashtra, *Maharashtra State Gazetteers: Nasik District* (Nasik: British Period)
+- [Anant Laxman Kanhere (Wikipedia)](https://en.wikipedia.org/wiki/Anant_Laxman_Kanhere)
+- [A. M. T. Jackson (Wikipedia)](https://en.wikipedia.org/wiki/A._M._T._Jackson)

@@ -26,3 +26,10 @@ The attackers went from house to house, indiscriminately killing men, women, and
 
 ### Aftermath
 The Bakhrabad massacre was widely reported in the international media, which put pressure on the Pakistani government to end the violence. However, the Pakistani military continued its campaign of terror in Bangladesh, which led to the deaths of millions of people.
+
+## References
+### Primary
+- Bangladesh Liberation War genocide documentation and Comilla/Muradnagar survivor testimonies (24 May 1971)
+
+### Secondary
+- [Bakhrabad massacre (Wikipedia)](https://en.wikipedia.org/wiki/Bakhrabad_massacre)

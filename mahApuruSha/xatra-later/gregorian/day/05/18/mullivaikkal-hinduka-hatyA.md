@@ -40,3 +40,11 @@ Buddhist sinhalese harrassment of hindu tamils continued unabated over the next 
 
 **Context**  
 Sinhalese were jealous of colonial era Tamil success and dominance. So, they brought in the Sinhala Only Act 1956. By 1972, with the "policy of standardization", they restricted tamil entry to universities and jobs. There were Sinhala riots; leading to tamil rebel groups. Added to this was old religious hatred towards Hindus.
+
+## References
+### Primary
+- *Report of the Secretary-General's Panel of Experts on Accountability in Sri Lanka* (United Nations, March 2011); U.S. Department of State, [*Report to Congress on Incidents During the Recent Conflict in Sri Lanka* (22 October 2009)](https://2009-2017.state.gov/documents/organization/131025.pdf)
+
+### Secondary
+- Frances Harrison, *Still Counting the Dead: Survivors of Sri Lanka's Hidden War* (Portobello Books, 2012); [*BBC News* (11 October 2012)](https://www.bbc.com/news/world-south-asia-19843977)
+- [Mullivaikkal massacre (Wikipedia)](https://en.wikipedia.org/wiki/Mullivaikkal_massacre)

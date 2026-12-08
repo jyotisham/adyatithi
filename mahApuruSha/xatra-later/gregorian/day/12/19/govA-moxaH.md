@@ -24,3 +24,12 @@ Event occured on 1961-12-19 (gregorian).
 
 ## Description (en)
 Goa, much traumatized by missionaries (including the evil Jesuit Francis Xavier), inquisition and racist misrule, finally freed from Portuguese.
+
+## References
+### Primary
+- Indian Armed Forces Operation Vijay (18–19 December 1961) operational reports and Portuguese surrender instrument at Vasco da Gama
+
+### Secondary
+- K. C. Praval, *Indian Army After Independence* (Lancer Publishers, 2009)
+- Government of Goa, Department of Information and Publicity, [History of Goa](https://dip.goa.gov.in/history-of-goa/)
+- [Indian annexation of Goa (Wikipedia)](https://en.wikipedia.org/wiki/Indian_annexation_of_Goa)

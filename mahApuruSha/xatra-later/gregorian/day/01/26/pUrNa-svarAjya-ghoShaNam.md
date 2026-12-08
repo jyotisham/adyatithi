@@ -29,3 +29,10 @@ Besides economic complaints, the pledge states two points which remained true lo
 
 - Culturally, the system of education has torn us from our moorings, and our training has made us hug the very chains that bind us.
 - Spiritually, compulsory disarmament has made us unmanly ... has made us think that we cannot look after ourselves ... even defend our homes and families from attacks of thieves, robbers, and miscreants.
+
+## References
+### Primary
+- Indian National Congress, *Declaration of Purna Swaraj (Independence Day Pledge)* (26 January 1930), [Constitution of India Archive (CLPR)](https://www.constitutionofindia.net/historical-constitution/declaration-of-purna-swaraj-indian-national-congress-1930/) and [India of the Past](http://www.indiaofthepast.org/indian-national-congress/major-events-pre-1950/purna-swaraj-demand-full-independence-26-january-1930)
+
+### Secondary
+- [Purna Swaraj (Wikipedia)](https://en.wikipedia.org/wiki/Purna_Swaraj)

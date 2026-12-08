@@ -6,7 +6,7 @@ jsonClass = "HinduCalendarEvent"
 [timing]
 month_type = "julian"
 anga_type = "day"
-month_number = 10
+month_number = 12
 anga_number = 17
 year_start = 1398
 year_start_era = "gregorian"
@@ -17,7 +17,7 @@ sa = [ "तैमूरेण देहली-ग्रहणम्",]
 +++
 
 ## Timing
-Event occured on 1398-10-17 (julian).
+Event occured on 1398-12-17 (julian).
 
 ## Description (en)
 On this day, Taimur routed the tughlaq army. He then entered delhi and massacred hindus.
@@ -33,3 +33,13 @@ He then performed his Islamic prayers in the old Jami Masjid, placed a cleric fr
 
 ### Context
 Timur was on his way to India from the Tughlaqs, who had weakened.
+
+## References
+### Primary
+- *Malfuzat-i-Timuri*; Sharaf al-Din Ali Yazdi, *Zafarnama* (Timur defeated Mahmud Tughlaq and entered Delhi on 17–18 December 1398)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Delhi Sultanate* (*The History and Culture of the Indian People*, Vol. 6, Bharatiya Vidya Bhavan, 1960), Ch. VII, pp. 116–121
+- Peter Jackson, *The Delhi Sultanate: A Political and Military History* (Cambridge University Press, 2003), p. 152
+- [Sack of Delhi (1398) (Encyclopaedia Britannica)](https://www.britannica.com/event/Sack-of-Delhi-1398)
+- [Sack of Delhi (1398) (Wikipedia)](https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398))

@@ -21,3 +21,12 @@ Event occured on 1674-06-06 (julian).
 
 ## Description (en)
 jyeShTha shukla 13 shivAji's aindrAbhiSheka.
+
+## References
+### Primary
+- *Jedhe Shakavali* (Jyeṣṭha Śukla Trayodaśī, Śaka 1596 / 6 June 1674 O.S.); Krishnaji Anant Sabhasad, *Sabhasad Bakhar*; Henry Oxenden's eyewitness narrative in *English Records on Shivaji, 1659–1682* (Pune, 1931)
+
+### Secondary
+- Jadunath Sarkar, *Shivaji and His Times*
+- G. B. Mehendale, *Shivaji: His Life and Times* (2011)
+- [Shivaji (Wikipedia)](https://en.wikipedia.org/wiki/Shivaji)

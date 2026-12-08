@@ -39,3 +39,11 @@ Yoshadhalal kundu was slowly cut into pieces and then brought to the police stat
 The Hindu doctor Kumudbihari Banerjee, who healed many Muslims was killed in front many of the police station. 
 
 Several Hindus, Barodakanta Pal, Gopal Pal, Sukhasundar Pal, Dhiren Pal, D Kaviraj, D.N. Roy, Madan Pal, Gopal Kundu were killed.
+
+## References
+### Primary
+- Survivor testimonies from the February 1950 Barisal/Muladi violence compiled in A. J. Kamra, *The Prolonged Partition and its Pogroms: Testimonies on Violence Against Hindus in East Bengal 1946–64* (Voice of India, 2000), p. 63
+
+### Secondary
+- Dinesh Chandra Sinha (ed.), *1950: Raktarañjita Ḍhākā Bariśāla ebaṃ...* (Codex, Kolkata, 2012), pp. 43–45
+- [Muladi massacre (Wikipedia)](https://en.wikipedia.org/wiki/Muladi_massacre)

@@ -32,3 +32,12 @@ On this day, khANDe rAv, the royalist divAn of Krishnaraja Wodeyar II, thoroughl
 ### Aftermath
 - Sadly, shortly thereafter marATha forces were recalled after the defeat at pANIpat. 
 - Haidar rushed to the feet of the dalvai Karachuri Nanjarajaiah - the latter was swayed and basically let Haidar act on his behalf - sowing utter confusion in the maisUru king's troops. This ultimately led to the capture of khANDe rAv on 20th June 1761. khANDe rAv was put in an iron cage in bengaLUru, where he died next year.
+
+## References
+### Primary
+- Mysore Palace and contemporary Deccan chronicles of the 1760–1761 conflict between Khande Rao and Hyder Ali
+
+### Secondary
+- C. Hayavadana Rao, *History of Mysore (1399–1799 A.D.): 1704–1766*, Vol. 2 (Bangalore, 1946), [Archive.org](https://archive.org/details/in.ernet.dli.2015.460113/)
+- Mohibbul Hasan, *History of Tipu Sultan* (Aakar Books, 2005)
+- [Hyder Ali (Wikipedia)](https://en.wikipedia.org/wiki/Hyder_Ali)

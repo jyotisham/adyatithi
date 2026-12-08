@@ -8,7 +8,7 @@ month_type = "julian"
 anga_type = "day"
 month_number = 6
 anga_number = 16
-year_start = 1759
+year_start = 1659
 year_start_era = "gregorian"
 jsonClass = "HinduCalendarEventTiming"
 
@@ -17,7 +17,7 @@ sa = [ "जेढे-कान्होजी-प्रलोभनम्",]
 +++
 
 ## Timing
-Event occured on 1759-06-16 (julian).
+Event occured on 1659-06-16 (julian).
 
 ## Description (en)
 On this day (AShADha shukla 6), Shia King "Imam" Ali Adil Shah unsuccessfully tried to threaten and pursuade kAnhojI jedhe to side with Afzal Khan against shivAjI, accusing him of "troubling Muslims". In response, Kanhoji Jedhe went to Chhatrapati Shivaji and relinquished his Watan, thus signifying that he was not joining Afzal Khan. afzal destroyed temples and was himself killed and routed by shivAjI.
@@ -36,3 +36,13 @@ He has captured many forts in the Padshahi (our) Province; therefore in order to
 You must carry out his commands and fulfil his requirements to his complete satisfaction. You must loyally obey all his commands and help him, so that Shivaji may be driven out and uprooted root and branch. You must not give his men and volunteers, wherever they may be or from wheresoever they may come, any quarter or opportunity - but must kill them. You must give a good account of yourself to this Court and then whatever Afzulkhan may write to us and recommend about rewarding your services and honouring you, will be done by us. Whatever Afzulkhan may say or write regarding our services and whatever he may direct you to do, you will obey implicitly. You should carry out his wishes and this will bring you a good result. You must act according to the orders contained in this Royal 
 
 Firman written on the 5th day of Shavval in the year 1069. (16-6-1659 Julian).
+
+## References
+### Primary
+- *Jedhe Karina* and *Jedhe Shakavali* (Āṣāḍha Śukla Ṣaṣṭhī, Śaka 1581 / 16 June 1659 O.S.)
+
+### Secondary
+- A. R. Kulkarni (ed.), *Jedhe Shakawali – Karina* (1999)
+- G. S. Sardesai, *Shivaji Souvenir* (Bombay, 1926)
+- [Jedhe Shakawali (Wikipedia)](https://en.wikipedia.org/wiki/Jedhe_Shakawali)
+- [Kanhoji Jedhe (Wikipedia)](https://en.wikipedia.org/wiki/Kanhoji_Jedhe)

@@ -44,3 +44,11 @@ This wanton and certainly premeditated violence by a Muslim on a centre of Brahm
 In a few days the Swami arrived on the spot, vented his wrath against the Siddi and left the place for good, having been granted another spot by Shahu up the Ghats at Dhavadsi near Satara, where he then erected new edifices and where an annual celebration for his deity is still held. 
 
 The Swami appealed pathetically to Shahu and the icading Maratha commanders, calling upon then to wage a relentless holy war against the Siddi of Janjira. Time passed as no one was free to undertake the venture. When Bajirao returned victorious from his campaign of Dabhoi, both Shahu and the Swami became insistent on his punishing the Siddi for the unwarrantable crime he had committed.
+
+## References
+### Primary
+- Brahmendra Swami's contemporary correspondence and Maratha–Siddi records in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (*The History and Culture of the Indian People*, Vol. 8, Bharatiya Vidya Bhavan, 1977), pp. 76, 666
+- C. A. Kincaid and D. B. Parasnis, *A History of the Maratha People*, Vol. 2, [Archive.org PDF](https://ia601400.us.archive.org/13/items/in.ernet.dli.2015.172320/2015.172320.A-History-Of-The-Maratha-People-vol-Ii_text.pdf)

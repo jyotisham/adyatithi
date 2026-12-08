@@ -26,3 +26,12 @@ Strategically, Arnala fort was very important for Marathas. Therefore, a Maratha
 
 ### Impact
 After that Marathas conquered small, but strategically important islands such as Parsik, Marol, Takmak fort, Santa Cruz, Tandulwadi, Saivan, Kaldurg fort, Kambe, Firangipada and Ghodbandar. This essentially further cut off the Portuguese support.
+
+## References
+### Primary
+- Marathi stone inscription at Arnala Fort (1737); *Selections from the Peshwa Daftar* (ed. G. S. Sardesai)
+
+### Secondary
+- M. S. Naravane, *Battles of the Honourable East India Company* (APH Publishing, 2014), p. 61
+- A. V. H. Naravane, *The Maritime and Coastal Forts of India* (1998), pp. 43–44
+- [Arnala fort (Wikipedia)](https://en.wikipedia.org/wiki/Arnala_fort)

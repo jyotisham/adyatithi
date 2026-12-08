@@ -42,3 +42,13 @@ By the time he got back to the bridge, he found it destroyed and the guard gone.
 
 ### Aftermath
 Bakhtiyar fell into depression. Like his Delhi sultAn, he was soon murdered with a knife. kAmarUpa king pRthu continued to rule till 1228, when he died fighting Iltutmish’s son Nasiruddin.
+
+## References
+### Primary
+- Kānāi Baraśī Bowā Rock Inscription, North Guwahati (Śaka 1127 / 1206 CE, Caitra Śukla Trayodaśī)
+- Minhaj-i-Siraj Juzjani, *Tabaqat-i-Nasiri* (account of Bakhtiyar Khalji's Tibet/Kamarupa expedition)
+
+### Secondary
+- R. C. Majumdar (ed.), *The Struggle for Empire* (*The History and Culture of the Indian People*, Vol. 5, Bharatiya Vidya Bhavan), Ch. V
+- Edward Gait, *A History of Assam*
+- [*The Times of India* — Preservation of Kanai Boroshi rock inscriptions](https://timesofindia.indiatimes.com/city/guwahati/preservation-of-kanai-boroshi-rock-inscriptions-a-milestone-for-assamese-script-history/articleshow/115315343.cms)

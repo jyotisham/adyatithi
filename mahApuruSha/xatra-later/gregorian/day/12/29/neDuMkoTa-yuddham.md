@@ -32,3 +32,13 @@ Humiliated Tipu vowed to take down "the contemptible wall". The fine wall held u
 The Dutch captive-turned general of padmanAbhapura's mArtANDa varma, De Lannoy, had built an excellent fortification from coast to mountain - neDuMkoTa. It had a 16 feet wide and 20 deep ditch. dharmarAja rAma varma had tried to get British help when Tipu's attack was imminent, but only got words. The Dutch, who'd sold forts to rAma varma helped a bit - by sending an engineer von Krause, who was dispatched to the wall. He wrote an account of the battle.
 
 When Tipu attacked, he tried filling a small portion of the ditch with cotton sacks and moving in a small column via a narrow passage. At first the Mysoreans overpowered three batteries of the Lines but subsequently their flanks were subjected to fire from the woods. They were so surprised by the first round of fire that they fell into disorder. Then the well drilled nair army advanced and the confusion increased. Those Mysoreans who had not yet been trampled down by their horses while retreating found that the sacks with cotton, used for filling up the ditch when they set out, as well as some powder-barrels, had caught fire. This forced them to jump from the ramparts.
+
+## References
+### Primary
+- Travancore *Mathilakom Records* and East India Company Madras dispatches on Tipu Sultan's attack on the Travancore Lines (Nedumkotta, 29 December 1789)
+
+### Secondary
+- V. Nagam Aiya, *Travancore State Manual*, Vol. 1 (1906), p. 395, [Archive.org](https://archive.org/details/travancorestate00aiyagoog)
+- Mohibbul Hasan, *History of Tipu Sultan* (Aakar Books, 2005)
+- R. C. Majumdar (ed.), *The Maratha Supremacy* (Bharatiya Vidya Bhavan, 1977), pp. 433, 463
+- [Battle of Nedumkotta (Wikipedia)](https://en.wikipedia.org/wiki/Battle_of_Nedumkotta)

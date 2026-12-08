@@ -40,3 +40,14 @@ Contemporary report by Ted Kennedy:
 
 ### Sources
 - OpIndia article.
+
+## References
+### Primary
+- Hamoodur Rahman Commission Report (Government of Pakistan, 1974), Chapter IV; Major General Rao Farman Ali / Siddiq Salik, *Witness to Surrender* (Oxford University Press, 1977), pp. 48–51
+- Niall MacDermot, [*ICJ Review* No. 8 (June 1972)](https://www.icj.org/wp-content/uploads/2013/07/ICJ-Review-8-1972-eng.pdf)
+
+### Secondary
+- Sumit Ganguly, *Conflict Unending: India-Pakistan Tensions Since 1947* (Columbia University Press, 2002), p. 60, [Archive.org](https://archive.org/details/conflictunending0000gang/page/60)
+- Bina D'Costa, *Nationbuilding, Gender and War Crimes in South Asia* (Routledge, 2011), p. 103
+- [Operation Searchlight (Wikipedia)](https://en.wikipedia.org/wiki/Operation_Searchlight)
+- [1971 Dhaka University massacre (Wikipedia)](https://en.wikipedia.org/wiki/1971_Dhaka_University_massacre)

@@ -26,3 +26,12 @@ The masked men took around 100 people hostage and forced them to march through t
 
 ### Context
 They objected to the official identity cards provided by the Myanmar authorities to the Hindus.
+
+## References
+### Primary
+- Amnesty International investigation report (22 May 2018), [*Myanmar: New evidence reveals Rohingya armed group massacred scores in Rakhine State*](https://www.amnesty.org/en/latest/news/2018/05/myanmar-new-evidence-reveals-rohingya-armed-group-massacred-scores-in-rakhine-state/)
+
+### Secondary
+- [*BBC News* (22 May 2018)](https://www.bbc.co.uk/news/world-asia-44206372)
+- [*The Guardian* (22 May 2018)](https://www.theguardian.com/world/2018/may/22/rohingya-militants-massacred-hindus-in-myanmar-says-amnesty)
+- [Kha Maung Seik massacre (Wikipedia)](https://en.wikipedia.org/wiki/Kha_Maung_Seik_massacre)

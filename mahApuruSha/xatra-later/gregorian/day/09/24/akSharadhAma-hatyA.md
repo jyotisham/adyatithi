@@ -26,3 +26,12 @@ At 4:48 pm, three minutes after the attack began, Vishwavihari Swami, at the Aks
 
 ### Aftermath
 The head of BAPS Swaminarayan Sanstha which manages the temple, Pramukh Swami Maharaj, successfully appealed to maintain peace. Gujarat police later arrested several people, who were sentenced in 2006, but were acquitted in the Supreme Court in 2014.
+
+## References
+### Primary
+- Gujarat Police / POTA Court and Supreme Court of India judgment (May 2014) on the 24 September 2002 Akshardham Temple attack
+- BAPS Swaminarayan Sanstha contemporary report, [*Temple Carnage: Terrorist Attack on Akshardham*](http://www.swaminarayan.org/news/2002/09/akshardham/report.htm)
+
+### Secondary
+- [*India Today* — Terrorism's New Strategy (7 October 2002)](https://www.indiatoday.in/magazine/cover-story/story/20021007-swaminarain-temple-attack-terrorists-shift-focus-to-soft-targets-creating-communal-strife-794197-2002-10-06)
+- [Akshardham Temple attack (Wikipedia)](https://en.wikipedia.org/wiki/Akshardham_Temple_attack)

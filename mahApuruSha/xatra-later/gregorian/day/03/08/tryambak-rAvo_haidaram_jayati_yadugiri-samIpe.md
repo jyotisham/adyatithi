@@ -33,3 +33,13 @@ Hyder route - shrIrangapaTTana, mAgaDi, bhairavadurga, uttaradurga, nAgamangala,
 - Hyder eventually paid a 50 lakh indemnity & signed a treaty.
   - This reprieve in 1771 was a blunder. It allowed Raghoba to ally with Hyder after Madhava Rao's death. Mysore regained territories lost by supporting Raghoba. Marathas had to fight a resurgent Mysore again for 2 decades. 
   - Hindus of kerala and kodagu paid a steel price as well.
+
+## References
+### Primary
+- Maratha campaign dispatches of Trimbakrao Pethe's 1771 Mysore expedition in *Selections from the Peshwa Daftar* (ed. G. S. Sardesai)
+
+### Secondary
+- C. Hayavadana Rao, *History of Mysore*, Vol. 2
+- James Grant Duff, *A History of the Mahrattas*, Vol. 2
+- Kaushik Roy, *War, Culture and Society in Early Modern South Asia, 1740–1849* (Routledge, 2011), pp. 70–74
+- [Maratha–Mysore wars (Wikipedia)](https://en.wikipedia.org/wiki/Maratha%E2%80%93Mysore_wars)

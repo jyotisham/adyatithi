@@ -36,3 +36,13 @@ kaal sabhahun ko khai hai taantey ab tum vichaar karo chaar din Jeevan kay het h
 1705-01-07 gregorian = 1704-12-27 julian = pUrNimAnta pauSha 13 is mentioned. Their grandmother, Gurjar Kaur, also died on the same day or next, it seems.
 
 A fair is held 11-13 Poh in commemoration. Indian government, under Narendra Modi, declared as vIra-bAla-divasa Dec 25 Gregorian in their memory - based on being bricked on Dec 25 Julian.
+
+## References
+### Primary
+- Ratan Singh Bhangu, *Prachin Panth Prakash*; Guru Gobind Singh, *Zafarnama* (letter to Aurangzeb)
+
+### Secondary
+- Max Arthur Macauliffe, *The Sikh Religion*, Vol. 5 (1909), p. 181
+- J. S. Grewal, *Guru Gobind Singh (1666–1708): Master of the White Hawk* (Oxford University Press, 2020)
+- [Saka Sirhind (Wikipedia)](https://en.wikipedia.org/wiki/Saka_Sirhind)
+- [Zorawar Singh (Sikhism) (Wikipedia)](https://en.wikipedia.org/wiki/Zorawar_Singh_(Sikhism))

@@ -24,3 +24,12 @@ Event occured on 1659-12-28 (julian).
 
 ## Description (en)
 Shivaji defeated Rustam-i Zaman in an epic battle fought near Kolhapur.
+
+## References
+### Primary
+- *Jedhe Shakavali* (28 December 1659 O.S.); English East India Company Rajapur Factory records (*English Records on Shivaji, 1659–1682*, Pune, 1931)
+
+### Secondary
+- Stewart Gordon, *The Marathas 1600–1818* (Cambridge University Press, 2007)
+- B. Muddachari, *The Mysore-Maratha Relations in the 17th Century* (1969)
+- [Rustam Zaman (Wikipedia)](https://en.wikipedia.org/wiki/Rustam_Zaman)

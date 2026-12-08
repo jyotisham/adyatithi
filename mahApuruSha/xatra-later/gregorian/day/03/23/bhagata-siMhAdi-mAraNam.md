@@ -24,3 +24,11 @@ Bhagat Singh, Shivaram Rajguru, and Sukhdev Thapar were executed by the British 
 
 ### Context
 The trio was found guilty of killing deputy police superintendent JP Saunders in 1928, to avenge the death of Lala Lajpat Rai.
+
+## References
+### Primary
+- Lahore Conspiracy Case Special Tribunal judgment (7 October 1930) and Punjab colonial jail execution records (23 March 1931)
+
+### Secondary
+- A. G. Noorani, *The Trial of Bhagat Singh: Politics of Justice* (Oxford University Press, 2001)
+- [Bhagat Singh, Sukhdev, Rajguru (Wikipedia)](https://en.wikipedia.org/wiki/Bhagat_Singh%2C_Sukhdev%2C_Rajguru)

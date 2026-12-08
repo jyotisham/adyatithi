@@ -1,6 +1,6 @@
 +++
 title = "खालिस्तानी-रेल-हत्या-१२"
-id = "khAlistAni-train-massacre-15"
+id = "khAlistAni-train-massacre-12"
 jsonClass = "HinduCalendarEvent"
 
 [timing]
@@ -29,3 +29,10 @@ Six more gunmen joined in at Sohian crossing.
 Then they disappeared into the night. No arrests.
 
 The attackers were from the Khalistan Commando Force (KCF), a group funded and trained by Pakistan’s ISI.
+
+## References
+### Primary
+- Human Rights Watch, *World Report 1992 — India* ([HRW](https://www.hrw.org/reports/1992/WR92/ASW-07.htm)); contemporary police and press reports on the 26 December 1991 Ludhiana–Firozpur train massacre near Sohian
+
+### Secondary
+- [1991 Punjab killings (Wikipedia)](https://en.wikipedia.org/wiki/1991_Punjab_killings)

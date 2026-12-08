@@ -37,3 +37,12 @@ At the time of the expulsion, there were approximately 80,000 individuals of Sou
 - There was international condmenation. United Kingdom froze a £10.4 million loan.
 - While the expulsion was initially popular in Uganda, mismanagement of the resources resulted in economic difficulties.
 - Thousands of Indians returned to Uganda starting in 1986 when Yoweri Museveni assumed power and invited them back.
+
+## References
+### Primary
+- President Idi Amin's expulsion decree of 4 August 1972; U.S. State Department *Foreign Relations of the United States, 1969–1976*, Vol. E-5, Document 255 ([Office of the Historian](https://history.state.gov/historicaldocuments/frus1969-76ve05p1/d255))
+
+### Secondary
+- Niranjan Desai, "Revisiting the 1972 Expulsion of Asians from Uganda", *Indian Foreign Affairs Journal* (2012)
+- [*The Washington Post* (4 August 2022)](https://www.washingtonpost.com/politics/2022/08/04/uganda-idi-amin-asians-1992/)
+- [Expulsion of Asians from Uganda (Wikipedia)](https://en.wikipedia.org/wiki/Expulsion_of_Asians_from_Uganda)

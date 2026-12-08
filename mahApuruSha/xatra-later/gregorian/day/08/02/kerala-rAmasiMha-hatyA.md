@@ -48,3 +48,10 @@ The young children Fateh Singh and Swaravar Singh escaped death as they were stu
 The demolished Narasimhan Temple was re-built in late 1990s due to valiant efforts of the trust, aided by late RSS Pracharaks CP Janardhanan and late RSS Pracharak and former BMS President, R Venugopalan. The temple and the 60 cents around it have been handed over to the hindus, after a prolonged legal battle.
 
 In 2021, film director Ali Akbar drew inspiration (and name) from rAmasiMhan when he renounced Islam in protest to Islamist celebrations on social media following the news of the death of General Bipin Rawat.
+
+## References
+### Primary
+- Madras High Court judgment in the Ramasimhan (Aboobacker) murder case, Malappuram (1947), [Indian Kanoon](https://indiankanoon.org/doc/1477079/)
+
+### Secondary
+- [*The Indian Express* — The 1947 murder of Ramasimhan in Kerala](https://indianexpress.com/article/political-pulse/ali-akbar-1947-murder-bjp-muslim-face-kerala-ramasimhan-aboobakker-8668409/)
