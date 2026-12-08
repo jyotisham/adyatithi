@@ -22,9 +22,19 @@ A repository to host details of many festivals/observances of Indian hindus
 One can run the migrator script (jyotisha/panchaanga/temporal/festival/rules/migrator.py) to fix the path automatically.
 
 ## Field values
+### Content vs computation data
+- **Principle**: Everything meant for humans and subject to human editing/annotation (not mechanical computation) is treated as **Markdown content** in the body rather than structured data in frontmatter, so humans and LLMs can edit/annotate it with standard Markdown tooling.
+- **Computation data (`+++ ... +++` TOML frontmatter)**: Structured fields used by the calendar engine and Hugo indexing — `id` (unchanged across migrations), `jsonClass`, `tags`, `[timing]`, `[names]`, plus Devanāgarī `title` for site rendering.
+- **Human content (Markdown body sections)**:
+  - `## Timing` — human-readable summary of when the event occurs (derived mechanically from `[timing]` where possible, or prose explaining complex Python `nirnaya`/applier logic).
+  - `## Description (<lang>)` — keep all language descriptions together in the same `.md` page (never split into `<id>.sa.md`), always using an explicit language tag such as `## Description (en)` even when only English is present. Any headings inside a description are folded down one level (`###`, `####`, …) to avoid colliding with top-level `##` sections.
+  - `## Shlokas` — verses formatted as Markdown with two trailing spaces (`  `) for hard line breaks, supporting inline `+++(comment)+++` annotations.
+  - `## References` (`### Primary` / `### Secondary` bullet lists) and optional `## Comments`.
+- **Site layout**: Every directory has an `_index.md` for Hugo section rendering; the `content` branch holds this Markdown corpus and is mounted as a submodule in the Hugo host repository on `master`.
+
+### IDs and filenames
 - Please don't use "/" or space in id field value. Causes problems with deciding canonical file path; and makes command line operation ugly.
 - Where possible, please try to ensure that filename matches id field. (This will be periodically enforced anyway with scripts.)
-- Human-readable fields (`## Timing`, `## Description (<lang>)`, `## Shlokas`, `## References`) live in the Markdown body (supporting comments marked as `+++(some comment)+++`), while structured metadata (`title`, `id`, `tags`, `timing`, `names`) lives in TOML frontmatter. It is up to consumers to convert this appropriately for presentation to users.
 
 ### Hugo page and section titles
 - Festival `.md` frontmatter `title` must be in **Devanāgarī** (taken from `names.sa[0]`, or transliterated to Devanāgarī from `names.ta[0]` or `id` when `names.sa` is absent — never left in extended HK).
