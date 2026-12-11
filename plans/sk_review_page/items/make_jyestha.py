@@ -1,5 +1,6 @@
 import json, tomllib, glob, os
-ROOT = '/home/user/adyatithi'
+import sys
+ROOT = sys.argv[1] if len(sys.argv) > 1 else '/home/user/adyatithi'
 def find(i):
     for f in glob.glob(ROOT + '/**/*.toml', recursive=True):
         try: d = tomllib.load(open(f, 'rb'))
@@ -118,6 +119,13 @@ add('j-dazaharA', 'dazaharA_or_gaGgAvataraNam_or_dazapApaharA~dazamI', '''
 ''', 'Smriti Kaustubham p.119-122',
 "The entry already has the कुजे दिने / हस्तर्क्षे verse (reading तु, मासे) and यां काञ्चित्सरितं प्राप्य…, so those are not repeated; SK adds the daśa-yoga verse, Hemādri, the Kāśī-khaṇḍa verses and Gaṅgā mantra, and the stotra's phala verses. The 36-verse Daśaharā-stotra itself (pp.120–122) is left out as too long; say if you want it. [?] on हरेद्वै. Timing: SK takes the pūrvāhṇa-vyāpinī daśamī (and rejects counting yogas); the entry sets no kaala. Unchanged.")
 
+add('j-pANDava-nirjalA-EkAdazI', 'pANDava-nirjalA-EkAdazI', '''
+नृसिंहपरिचर्यायां जलकुम्भदान-मन्त्रः---
+देवदेव हृषीकेश संसारार्णवतारक।
+उदकुम्भप्रदानेन यास्यामि परमां गतिम्॥
+''', 'Smriti Kaustubham p.122',
+"Added at your request (ekādaśī entries are otherwise skipped). The entry already has this mantra from the Padma-purāṇa reading नय मां परमां गतिम्; SK quotes it from the Nṛsiṃha-paricaryā as यास्यामि परमां गतिम्. SK's Skānda verse (ज्येष्ठे मासि नृपश्रेष्ठ… जलकुम्भान्सशर्करान्) is left out; say if you want it.")
+
 add('j-vaTa-pUrNimA', 'vaTa-pUrNimA_or_vaTa-sAvitrI-vratam', '''
 स्कान्दे---
 ज्येष्ठे मासि सिते पक्षे पौर्णमास्यां तथा व्रतम्।
@@ -168,5 +176,5 @@ add('j-manvAdiH-14', 'manvAdiH~(bhautyaH~[14])', '''
 ''', 'Smriti Kaustubham p.137',
 "Prose, not a verse: SK says the Jyeṣṭha pūrṇimā, being a manvādi, takes a piṇḍa-less śrāddha. Approve as is, or clear the text to add only the reference.")
 
-json.dump(items, open('items-jyestha.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(items, open(sys.argv[2] if len(sys.argv) > 2 else 'items-jyestha.json', 'w'), ensure_ascii=False, indent=1)
 print(len(items), [i['file'] for i in items])

@@ -22,7 +22,7 @@ for f in sorted(glob.glob(os.path.join(dec_dir, '**', '*.json'), recursive=True)
     p = os.path.join(root, it['file']); s = open(p).read(); ins = ''
     if sh:
         if re.search(r'^shlokas = """', s, re.M):
-            s = re.sub(r'(^shlokas = """\n.*?)(\n?""")', lambda m: m.group(1).rstrip('\n') + '\n\n' + sh + '\n"""', s, count=1, flags=re.M | re.S)
+            s = re.sub(r'(^shlokas = """\n?.*?)(\n?""")', lambda m: m.group(1).rstrip('\n') + '\n\n' + sh + '\n"""', s, count=1, flags=re.M | re.S)
         else:
             ins += 'shlokas = """\n' + sh + '\n"""\n'
     if ref:

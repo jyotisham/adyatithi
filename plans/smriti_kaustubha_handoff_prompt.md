@@ -59,7 +59,7 @@ Large months (Śrāvaṇa, Bhādrapada, Āśvina, Kārtika, Māgha) may be split
 - Don't duplicate: before adding, check the entry's existing `shlokas`. Compare normalised text (drop spaces,
   daṇḍas, digits, avagraha; treat a class nasal before a consonant as anusvāra). Add only verses not already
   present. If an entry already has exactly SK's verse, add only the page reference.
-- Skip ekādaśī entries, long prayoga/pūjā procedures, homa/kuṇḍa material, and udyāpana details.
+- Skip ekādaśī entries unless the owner asks (Jyeṣṭha: the nirjalā jala-kumbha mantra was added on request), long prayoga/pūjā procedures, homa/kuṇḍa material, and udyāpana details.
 
 ## Formatting conventions (match PRs #40 and #41)
 
