@@ -22,3 +22,7 @@ Observed on Śukla-Dvādaśī tithi of Śrāvaṇaḥ (lunar) month (Sūryōdaya
 
 ## Description (en)
 Perform Vishnu Pratima Danam, Sridhara Puja
+
+## Shlokas
+श्रीधरः प्रीयतां मेऽद्य श्रियं पुष्णात्वनुत्तमाम्।  
++++(Source not traced; current in various sources. Compare नारदपुराण पूर्व १२१.२३ «श्रीधरः प्रीयतामिति».)+++  
