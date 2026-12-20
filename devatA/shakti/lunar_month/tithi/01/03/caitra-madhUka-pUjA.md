@@ -1,8 +1,8 @@
 +++
-title = "मधूक-तृतीया-व्रत-आरम्भः"
+title = "चैत्र-मधूक-पूजा"
 default_to_none = true
-id = "madhUka-tRtIyA-vrata-ArambhaH"
-tags = [ "VratamStart", "DeviPuja", "LessCommonFestivals",]
+id = "caitra-madhUka-pUjA"
+tags = [ "MonthlyFestivals", "DeviPuja", "LessCommonFestivals",]
 jsonClass = "HinduCalendarEvent"
 
 [timing]
@@ -14,14 +14,14 @@ anga_number = 3
 jsonClass = "HinduCalendarEventTiming"
 
 [names]
-sa = [ "मधूक-तृतीया-व्रत-आरम्भः",]
+sa = [ "चैत्र-मधूक-पूजा",]
 +++
 
 ## Timing
 Observed on Śukla-Tr̥tīyā tithi of Caitraḥ (lunar) month (Sūryōdayaḥ/puurvaviddha).
 
 ## Description (en)
-A year-long vrata: on every śukla tṛtīyā from Caitra to Phālguna, the Devī is worshipped in a madhūka (mahua) tree with that month's naivedya. Caitra: pañca-khādya; Vaiśākha: with jaggery; Jyeṣṭha: honey; Āṣāḍha: butter; Śrāvaṇa: curd; Bhādrapada: sugar; Āśvina: pāyasa; Kārttika: milk; Mārgaśīrṣa: pheṇī; Pauṣa: dadhi-kūrcikā; Māgha: cow's ghee; Phālguna: coconut. She is worshipped with the twelve names of verses 43–44 and then praised with the stotra that follows (8.24.46–55, «नमः पुष्करनेत्रायै…»).
+Worship of the Devī in a madhūka (mahua) tree on śukla tṛtīyā. This is the first of twelve monthly madhūka-pūjās that run from Caitra to Phālguna (Devībhāgavata 8.24.35–67), each with its own naivedya. The Devī is worshipped with the twelve names of verses 43–44 and praised with the stotra of verses 46–55. Naivedya this month: «पञ्च खाद्यं».
 
 ## Shlokas
 करणानामिदं प्रोक्तं देवीनैवेद्यमादरात्।  
@@ -46,7 +46,29 @@ A year-long vrata: on every śukla tṛtīyā from Caitra to Phālguna, the Dev�
 एभिर्नामपदैर्देवीं मधूके परिपूजयेत्॥  
 ततः स्तुवीत देवेशीं मधूकस्थां महेश्वरीम्।  
 सर्वकामसमृद्ध्यर्थं व्रतपूर्णत्वसिद्धये॥  
----देवीभागवतम् ८.२४.३५–४५  
+नमः पुष्करनेत्रायै जगद्धात्र्यै नमोऽस्तु ते।  
+माहेश्वर्यै महादेव्यै महामङ्गलमूर्तये॥  
+परमा पापहन्त्री च परमार्गप्रदायिनी।  
+परमेश्वरी प्रजोत्पत्तिः परब्रह्मस्वरूपिणी॥  
+मददात्री मदोन्मत्ता मानगम्या महोन्नता।  
+मनस्विनी मुनिध्येया मार्तण्डसहचारिणी॥  
+जय लोकेश्वरि प्राज्ञे प्रलयाम्बुदसन्निभे।  
+महामोहविनाशार्थं पूजितासि सुरासुरैः॥  
+यमलोकाभावकर्त्री यमपूज्या यमाग्रजा।  
+यमनिग्रहरूपा च यजनीये नमो नमः॥  
+समस्वभावा सर्वेशी सर्वसङ्गविवर्जिता।  
+सङ्गनाशकरी काम्यरूपा कारुण्यविग्रहा॥  
+कङ्कालक्रूरा कामाक्षी मीनाक्षी मर्मभेदिनी।  
+माधुर्यरूपशीला च मधुरस्वरपूजिता॥  
+महामन्त्रवती मन्त्रगम्या मन्त्रप्रियङ्करी।  
+मनुष्यमानसगमा मन्मथारिप्रियङ्करी॥  
+अश्वत्थवटनिम्बाम्रकपित्थबदरीगते।  
+पनसार्ककरीरादिक्षीरवृक्षस्वरूपिणी॥  
+दुग्धवल्लीनिवासार्हे दयनीये दयाधिके।  
+दाक्षिण्यकरुणारूपे जय सर्वज्ञवल्लभे॥  
+एवं स्तवेन देवेशीं पूजनान्ते स्तुवीत ताम्।  
+व्रतस्य सकलं पुण्यं लभते सर्वदा नरः॥  
+---देवीभागवतम् ८.२४.३५–५६  
 
 पूजनं हि महादेव्याः सर्वमङ्गलकारकम्।  
 मधूकपूजनं तद्वन्मासानां क्रमतो मुने॥  
@@ -57,10 +79,10 @@ A year-long vrata: on every śukla tṛtīyā from Caitra to Phālguna, the Dev�
 ## References
 
 ### Primary
-- Devībhāgavata 8.24.35–45, 66–67 (printed edition, pp. 449–450)
+- Devībhāgavata 8.24.35–56, 66–67 (printed edition, pp. 449–450)
 
 ### Secondary
-- sa.wikisource.org, देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_२४ (reads «मृतं» for «घृतं» in 8.24.41; the print is followed)
+- sa.wikisource.org, देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_२४. It reads «मृतं» for «घृतं» in 8.24.41 and «माहेश्वर्यं» for «माहेश्वर्यै» in 8.24.46; the print is followed.
 
 ## Comments
 - «मधुक-» and «मधूक-» both occur in the text as printed; «मतङ्गी» and «नैवेद्यमभिदध्महे» are as printed.
