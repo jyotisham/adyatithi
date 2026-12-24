@@ -24,7 +24,7 @@ The massacre of the Hindu population in Noakhali started on 10 October, on the d
 
 ## References
 ### Primary
-- Francis Tuker, *While Memory Serves* (Cassell, London, 1950), p. 174 (the Noakhali riots began on 10 October 1946; see also `10/10/naokhalyAM_hinduka-nighAtasyArambhaH`)
+- Francis Tuker, *While Memory Serves* (Cassell, London, 1950), p. 174 (the Noakhali riots began on 10 October 1946)
 
 ### Secondary
 - Rakesh Batabyal, *Communalism in Bengal: From Famine to Noakhali, 1943–47* (Sage Publications, 2005), p. 267
