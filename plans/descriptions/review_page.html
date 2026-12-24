@@ -1,0 +1,538 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Adyatithi Description Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Tiro+Devanagari+Sanskrit&display=swap">
+<style>
+/* Layout: sticky triage rail (progress, buckets, filters) beside a single column of review cards. */
+:root{
+  --bg:#f6f6f9; --surface:#ffffff; --sunk:#eeeef4; --line:#dcdce6; --fg:#1d1e2c; --muted:#5d6078;
+  --accent:#3d43a8; --accent-soft:#e6e7f7;
+  --ok:#1f7a4a; --ok-soft:#dcf2e5; --warn:#9a6200; --warn-soft:#fbefd6; --bad:#b4232c; --bad-soft:#fbe1e2; --info:#2a5f9e; --info-soft:#e1ecf8; --idle:#6b6e85; --idle-soft:#e9e9f0;
+  --bA:#1f7a4a; --bB:#9a6200; --bC:#b4232c; --bD:#a8501a; --bE:#6b6e85; --bF:#4b4d60;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; --deva:"Tiro Devanagari Sanskrit","Noto Serif Devanagari",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#13141c; --surface:#1b1c27; --sunk:#232433; --line:#323447; --fg:#e6e6f0; --muted:#9ea1b8;
+  --accent:#9ea3ff; --accent-soft:#2a2c52;
+  --ok:#6fd29b; --ok-soft:#173826; --warn:#f0bd5a; --warn-soft:#3a2c10; --bad:#ff8a90; --bad-soft:#421b1e; --info:#8ab8f0; --info-soft:#1a2b42; --idle:#a3a6bd; --idle-soft:#2a2b3a;
+  --bA:#6fd29b; --bB:#f0bd5a; --bC:#ff8a90; --bD:#f2a070; --bE:#a3a6bd; --bF:#8c8fa6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13141c; --surface:#1b1c27; --sunk:#232433; --line:#323447; --fg:#e6e6f0; --muted:#9ea1b8;
+  --accent:#9ea3ff; --accent-soft:#2a2c52;
+  --ok:#6fd29b; --ok-soft:#173826; --warn:#f0bd5a; --warn-soft:#3a2c10; --bad:#ff8a90; --bad-soft:#421b1e; --info:#8ab8f0; --info-soft:#1a2b42; --idle:#a3a6bd; --idle-soft:#2a2b3a;
+  --bA:#6fd29b; --bB:#f0bd5a; --bC:#ff8a90; --bD:#f2a070; --bE:#a3a6bd; --bF:#8c8fa6; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:20px;font-weight:600;margin:0;text-wrap:balance;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px;margin:4px 0 0}
+code,.mono{font-family:var(--mono);font-size:.92em}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible,.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* rail */
+.rail{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);display:flex;flex-direction:column;gap:16px;max-height:calc(100vh - 24px);overflow:auto;padding-bottom:8px}
+@media (max-width:860px){.rail{position:static;max-height:none}.keys{display:none}.buckets{display:grid;grid-template-columns:1fr 1fr}.bk-prog{display:none}.bk-btn .n{display:none}#bulkpanel .small{display:none}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.lbl{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--sunk)}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;background:var(--c)}
+.buckets{display:flex;flex-direction:column;gap:4px}
+.bk-btn{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;text-align:left;background:none;border:1px solid transparent;border-radius:7px;padding:6px 8px}
+.bk-btn:hover{background:var(--sunk)}
+.bk-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.bk-btn .n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px}
+.bk-letter{width:22px;height:22px;border-radius:5px;display:grid;place-items:center;font-weight:600;font-size:12px;color:var(--surface);background:var(--bc)}
+.bk-name{font-size:13px;line-height:1.25}
+.bk-prog{grid-column:2/4;height:3px;background:var(--sunk);border-radius:2px;overflow:hidden}
+.bk-prog i{display:block;height:100%;background:var(--bc)}
+.field{display:flex;flex-direction:column;gap:4px}
+input[type=search],select,textarea{width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:7px;padding:7px 9px;font:inherit}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.seg button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 10px;font-size:12px}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--surface);border-color:var(--fg)}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:7px 12px;font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.small{font-size:12px;color:var(--muted)}
+.keys{font-size:12px;color:var(--muted);line-height:1.8}
+kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:var(--surface)}
+.banner{border-radius:8px;padding:10px 12px;font-size:13px;background:var(--warn-soft);color:var(--fg);border:1px solid var(--warn)}
+.confirm{display:flex;flex-direction:column;gap:8px;background:var(--accent-soft);border-radius:8px;padding:10px}
+
+/* list */
+.main{display:flex;flex-direction:column;gap:14px;min-width:0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px}
+.count{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--bc);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0;scroll-margin-top:16px}
+.card.focused{box-shadow:0 0 0 2px var(--accent-soft),0 0 0 3px var(--accent)}
+.card[data-status="accept"]{background:linear-gradient(var(--ok-soft),var(--ok-soft)) top/100% 3px no-repeat,var(--surface)}
+.chead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.cid{font-family:var(--mono);font-weight:500;font-size:14px;overflow-wrap:anywhere}
+.pill{font-size:11px;font-weight:600;letter-spacing:.03em;padding:1px 7px;border-radius:999px;background:var(--idle-soft);color:var(--idle);white-space:nowrap}
+.pill.HIGH{background:var(--ok-soft);color:var(--ok)} .pill.MEDIUM-HIGH,.pill.MEDIUM{background:var(--warn-soft);color:var(--warn)}
+.pill.LOW,.pill.LOW-MEDIUM{background:var(--bad-soft);color:var(--bad)}
+.pill.ERROR{background:var(--bad);color:var(--surface)} .pill.CHECK{background:var(--warn-soft);color:var(--warn)} .pill.INFO{background:var(--info-soft);color:var(--info)}
+.timing{font-size:12px;color:var(--muted)}
+.path{font-family:var(--mono);font-size:11.5px;color:var(--muted);overflow-wrap:anywhere}
+.names{font-family:var(--deva);font-size:16px;line-height:1.4}
+.blk{display:flex;flex-direction:column;gap:3px}
+.blk p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.blk.draft p{font-size:15px;line-height:1.55}
+.blk.cur p{color:var(--muted)}
+.blk.cur.replaced p{text-decoration:line-through;text-decoration-color:var(--muted)}
+.blk.final{background:var(--warn-soft);border-radius:8px;padding:8px 10px}
+.blk.dim p{color:var(--muted)}
+.rich code{background:var(--sunk);border-radius:4px;padding:0 3px}
+.rich .cm{color:var(--muted);font-style:italic}
+.note{margin:0;font-size:13px;padding:8px 10px;border-radius:8px;background:var(--sunk);overflow-wrap:anywhere}
+.note b{font-weight:600}
+.note.ERROR{background:var(--bad-soft)} .note.CHECK{background:var(--warn-soft)} .note.INFO{background:var(--info-soft)}
+.note .btn{margin-top:6px;padding:3px 10px;font-size:12px}
+details{font-size:13px}
+details summary{cursor:pointer;color:var(--muted)}
+details .deva{font-family:var(--deva);font-size:15px;white-space:pre-wrap;margin:6px 0}
+details ul{margin:4px 0 0;padding-left:18px;color:var(--muted)}
+.editor{display:flex;flex-direction:column;gap:6px}
+.editor textarea{min-height:110px;resize:vertical;line-height:1.5}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.acts{display:flex;flex-wrap:wrap;gap:4px}
+.act{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:5px 11px;font-size:13px;font-weight:500}
+.act:hover{background:var(--sunk)}
+.act[data-s="accept"][aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.act[data-s="edit"][aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:var(--surface)}
+.act[data-s="reject"][aria-pressed="true"]{background:var(--idle);border-color:var(--idle);color:var(--surface)}
+.act[data-s="needs-source"][aria-pressed="true"]{background:var(--bad);border-color:var(--bad);color:var(--surface)}
+.act:disabled{opacity:.45;cursor:not-allowed}
+.meta{font-size:12px;color:var(--muted)}
+.comment{font-size:13px;border-left:3px solid var(--accent);padding:2px 0 2px 10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+.toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--fg);color:var(--surface);padding:8px 14px;border-radius:8px;font-size:13px;z-index:20}
+.more{align-self:center}
+@media (prefers-reduced-motion:no-preference){.card{transition:box-shadow .12s}}
+</style>
+
+<div class="wrap">
+  <aside class="rail" aria-label="Triage controls">
+    <div>
+      <h1>Description review</h1>
+      <p class="sub">jyotisham/adyatithi · 417 files missing or thin <code>[description] en</code></p>
+    </div>
+    <div id="banner" class="banner" hidden></div>
+    <div class="panel">
+      <div class="lbl">Progress</div>
+      <div class="bar" id="pbar"></div>
+      <div class="legend" id="plegend"></div>
+    </div>
+    <div class="panel">
+      <div class="lbl">Review round</div>
+      <div class="buckets" id="rounds"></div>
+    </div>
+    <div class="panel">
+      <div class="lbl">Bucket <span class="small" id="bkscope"></span></div>
+      <div class="buckets" id="buckets"></div>
+    </div>
+    <div class="panel">
+      <div class="field"><label class="lbl" for="q">Search</label><input id="q" type="search" placeholder="id, path, text…"></div>
+      <div class="field"><span class="lbl">Status</span><div class="seg" id="sfilter"></div></div>
+      <div class="field"><label class="lbl" for="grp">Folder</label><select id="grp"></select></div>
+      <div class="field"><span class="lbl">Reviewer flag</span><div class="seg" id="ffilter"></div></div>
+    </div>
+    <div class="panel" id="bulkpanel">
+      <div class="lbl">Bulk</div>
+      <button class="btn" id="bulkbtn" type="button">Accept unreviewed in view</button>
+      <div class="confirm" id="bulkconfirm" hidden>
+        <span id="bulktext"></span>
+        <div class="row"><button class="btn primary" id="bulkyes" type="button">Accept them</button><button class="btn" id="bulkno" type="button">Cancel</button></div>
+      </div>
+      <button class="btn" id="copyjson" type="button">Copy approved as JSON</button>
+      <span class="small">Claude reads decisions straight from this page's store; the JSON copy is a fallback.</span>
+    </div>
+    <div class="panel keys">
+      <div class="lbl">Keys</div>
+      <div><kbd>j</kbd>/<kbd>k</kbd> next/prev · <kbd>a</kbd> accept · <kbd>e</kbd> edit · <kbd>r</kbd> reject · <kbd>n</kbd> needs source · <kbd>c</kbd> comment · <kbd>u</kbd> clear · <kbd>Esc</kbd> close editor</div>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="head"><span class="count" id="count">Loading files…</span><span class="small" id="sync"></span></div>
+    <div id="list"></div>
+    <button class="btn more" id="more" type="button" hidden>Show more</button>
+  </main>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+(() => {
+const BUCKETS = {
+  A:"Bulk-approve candidate", B:"Quick check", C:"Likely wrong — fix first",
+  D:"Weak / placeholder", E:"Keep existing (no-op)", F:"No draft (blocked)"};
+const STAT = [["accept","Accept","--ok"],["edit","Edit","--warn"],["reject","Reject","--idle"],["needs-source","Needs source","--bad"]];
+const PAGE = 60;
+let rows = [], byK = new Map(), reviews = new Map();
+let db = null, me = null, userApi = null, canWrite = true, dbReady = false;
+const names = new Map();
+const ui = {round:null, bucket:"all", status:"all", q:"", group:"all", flag:"all", shown:PAGE, focus:null, editing:new Set(), commenting:new Set()};
+try { const s = JSON.parse(localStorage.getItem("adyrev-ui")||"{}"); Object.assign(ui, {round:(s.round ?? null), bucket:s.bucket||"all", status:s.status||"all", group:s.group||"all", flag:s.flag||"all"}); } catch(e) {}
+const saveUi = () => { try { localStorage.setItem("adyrev-ui", JSON.stringify({round:ui.round,bucket:ui.bucket,status:ui.status,group:ui.group,flag:ui.flag})); } catch(e) {} };
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+function rich(target, text) {
+  target.classList.add("rich");
+  const parts = String(text||"").split(/(`[^`\n]+`|\+\+\+\([\s\S]*?\)\+\+\+)/);
+  for (const p of parts) {
+    if (!p) continue;
+    if (p.startsWith("`") && p.endsWith("`") && p.length > 1) target.appendChild(el("code", null, p.slice(1,-1)));
+    else if (p.startsWith("+++(")) target.appendChild(el("span", "cm", p.slice(4,-4)));
+    else target.appendChild(document.createTextNode(p));
+  }
+  return target;
+}
+function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); }
+function statusOf(r) { return (reviews.get(r.k)||{}).status || ""; }
+
+// ---------- filtering ----------
+const inRound = r => ui.round === "all" || r.rd === ui.round;
+function matches(r) {
+  if (!inRound(r)) return false;
+  if (ui.bucket !== "all" && r.b !== ui.bucket) return false;
+  const s = statusOf(r);
+  if (ui.status === "unreviewed" && s) return false;
+  if (ui.status === "commented" && !(reviews.get(r.k)||{}).comment) return false;
+  if (!["all","unreviewed","commented"].includes(ui.status) && s !== ui.status) return false;
+  if (ui.group !== "all" && r.group !== ui.group) return false;
+  if (ui.flag !== "all" && (ui.flag === "none" ? r.sev : r.sev !== ui.flag)) return false;
+  if (ui.q) {
+    const q = ui.q.toLowerCase(), rv = reviews.get(r.k)||{};
+    const hay = [r.id, r.path, r.draft, r.cur, r.flag, r.cav, r.names, rv.final_en, rv.comment].join("\n").toLowerCase();
+    if (!hay.includes(q)) return false;
+  }
+  return true;
+}
+const visible = () => rows.filter(matches);
+
+// ---------- rail ----------
+function renderRail() {
+  const tot = rows.length, cnt = {accept:0, edit:0, reject:0, "needs-source":0};
+  rows.forEach(r => { const s = statusOf(r); if (s in cnt) cnt[s]++; });
+  const bar = $("pbar"); bar.textContent = "";
+  STAT.forEach(([s,,c]) => { const i = el("i"); i.style.width = (100*cnt[s]/Math.max(tot,1))+"%"; i.style.background = `var(${c})`; bar.appendChild(i); });
+  const lg = $("plegend"); lg.textContent = "";
+  STAT.forEach(([s,label,c]) => { const sp = el("span", null, `${label} ${cnt[s]}`); sp.style.setProperty("--c", `var(${c})`); lg.appendChild(sp); });
+  const done = Object.values(cnt).reduce((a,b)=>a+b,0);
+  const left = el("span", null, `Unreviewed ${tot-done}`); left.style.setProperty("--c","var(--sunk)"); lg.appendChild(left);
+
+  const rx = $("rounds"); rx.textContent = "";
+  const roundIds = [...new Set(rows.map(r => r.rd))].sort((a,b)=>a-b);
+  const mkR = (key, label, list) => {
+    const b = el("button", "bk-btn"); b.type = "button"; b.setAttribute("aria-pressed", String(ui.round === key));
+    const rev = list.filter(r => statusOf(r)).length, done = rev === list.length && list.length;
+    b.style.setProperty("--bc", done ? "var(--ok)" : "var(--accent)");
+    const L = el("span", "bk-letter", key === "all" ? "∗" : (done ? "✓" : String(key+1)));
+    const C = el("span", "n", `${rev}/${list.length}`);
+    const P = el("span", "bk-prog"); const pi = el("i"); pi.style.width = (100*rev/Math.max(list.length,1))+"%"; P.appendChild(pi);
+    b.append(L, el("span", "bk-name", label), C, P);
+    b.onclick = () => { ui.round = key; ui.bucket = "all"; ui.shown = PAGE; saveUi(); renderAll(); window.scrollTo({top:0}); };
+    rx.appendChild(b);
+  };
+  roundIds.forEach(id => { const list = rows.filter(r => r.rd === id); mkR(id, list[0].rn, list); });
+  mkR("all", "All rounds", rows);
+  $("bkscope").textContent = ui.round === "all" ? "" : "· this round";
+  const scoped = rows.filter(inRound);
+  const bx = $("buckets"); bx.textContent = "";
+  const mk = (key, letter, label, list) => {
+    const b = el("button", "bk-btn"); b.type = "button"; b.setAttribute("aria-pressed", String(ui.bucket === key));
+    b.style.setProperty("--bc", letter ? `var(--b${letter})` : "var(--accent)");
+    const L = el("span", "bk-letter", letter || "∗"); const N = el("span", "bk-name", label);
+    const rev = list.filter(r => statusOf(r)).length;
+    const C = el("span", "n", `${rev}/${list.length}`);
+    const P = el("span", "bk-prog"); const pi = el("i"); pi.style.width = (100*rev/Math.max(list.length,1))+"%"; P.appendChild(pi);
+    b.append(L, N, C, P);
+    b.onclick = () => { ui.bucket = key; ui.shown = PAGE; saveUi(); renderAll(); };
+    bx.appendChild(b);
+  };
+  mk("all", null, "All buckets", scoped);
+  Object.entries(BUCKETS).forEach(([k,v]) => { const l = scoped.filter(r => r.b === k); if (l.length) mk(k, k, v, l); });
+
+  const sf = $("sfilter"); sf.textContent = "";
+  [["all","All"],["unreviewed","Unreviewed"],...STAT.map(s=>[s[0],s[1]]),["commented","Commented"]].forEach(([k,label]) => {
+    const b = el("button", null, label); b.type = "button"; b.setAttribute("aria-pressed", String(ui.status === k));
+    b.onclick = () => { ui.status = k; ui.shown = PAGE; saveUi(); renderAll(); }; sf.appendChild(b);
+  });
+  const ff = $("ffilter"); ff.textContent = "";
+  [["all","Any"],["ERROR","Error"],["CHECK","Check"],["INFO","Info"],["none","None"]].forEach(([k,label]) => {
+    const b = el("button", null, label); b.type = "button"; b.setAttribute("aria-pressed", String(ui.flag === k));
+    b.onclick = () => { ui.flag = k; ui.shown = PAGE; saveUi(); renderAll(); }; ff.appendChild(b);
+  });
+  const bulkN = visible().filter(r => !statusOf(r) && r.draft).length;
+  $("bulkbtn").textContent = `Accept ${bulkN} unreviewed in view`;
+  $("bulkbtn").disabled = !bulkN || !canWrite || !dbReady;
+}
+
+// ---------- cards ----------
+function card(r) {
+  const rv = reviews.get(r.k) || {}, s = rv.status || "";
+  const c = el("article", "card"); c.tabIndex = 0; c.dataset.k = r.k; c.dataset.status = s;
+  c.style.setProperty("--bc", `var(--b${r.b})`);
+  if (ui.focus === r.k) c.classList.add("focused");
+  c.addEventListener("focus", () => setFocus(r.k, false));
+
+  const h = el("div", "chead");
+  h.append(el("span", "cid", r.id), el("span", "pill", "T"+r.tier));
+  if (r.conf && r.conf !== "—") h.appendChild(el("span", "pill "+r.conf, r.conf));
+  if (r.sev) h.appendChild(el("span", "pill "+r.sev, r.sev));
+  h.appendChild(el("span", "timing", r.timing));
+  c.appendChild(h);
+  c.appendChild(el("div", "path", r.path));
+  if (r.names) { const n = el("div", "names", r.names); n.lang = "sa"; c.appendChild(n); }
+
+  const willReplace = s === "accept" || s === "edit";
+  if (r.cur) {
+    const b = el("div", "blk cur" + (willReplace && (rv.final_en || r.draft) !== r.cur ? " replaced" : ""));
+    b.append(el("span","lbl","Current en"), rich(el("p"), r.cur)); c.appendChild(b);
+  }
+  if (r.draft) {
+    const same = r.cur && r.draft === r.cur;
+    const b = el("div", "blk draft" + (s === "edit" ? " dim" : ""));
+    b.append(el("span","lbl", same ? "Draft (same as current)" : "Draft"), rich(el("p"), r.draft)); c.appendChild(b);
+  } else {
+    c.appendChild(el("p", "note ERROR", "No draft. Blocked on bug #3 (duplicate id mahAlakSmI-vratam); write your own text with Edit if you know the observance."));
+  }
+  if (s === "accept" && rv.accepted_text && rv.accepted_text !== r.draft) {
+    const n = el("div", "note CHECK");
+    n.append(el("b", null, "The draft changed after you accepted it. "), document.createTextNode("What you accepted:"));
+    const old = rich(el("p"), rv.accepted_text); old.style.margin = "6px 0"; n.appendChild(old);
+    const row = el("div", "row");
+    const b1 = el("button", "btn", "Accept the new draft"); b1.type = "button"; b1.onclick = () => write(r, {status:"accept", final_en:"", accepted_text:r.draft}).then(() => refreshCard(r.k));
+    const b2 = el("button", "btn", "Keep what I accepted"); b2.type = "button"; b2.onclick = () => write(r, {status:"edit", final_en:rv.accepted_text}).then(() => refreshCard(r.k));
+    row.append(b1, b2); n.appendChild(row); c.appendChild(n);
+  }
+  if (rv.final_en && !ui.editing.has(r.k)) {
+    const b = el("div", "blk final"); b.append(el("span","lbl","Your text"), rich(el("p"), rv.final_en)); c.appendChild(b);
+  }
+  if (r.cav) { const n = el("p", "note"); n.append(el("b", null, "Drafter: "), document.createTextNode(r.cav)); c.appendChild(n); }
+  if (r.flag) {
+    const n = el("p", "note " + (r.sev || "")); n.append(el("b", null, "Review flag: "), document.createTextNode(r.flag));
+    if (r.sug) { n.appendChild(document.createElement("br")); const b = el("button", "btn", "Edit from suggestion"); b.type = "button"; b.onclick = () => openEditor(r, r.sug); n.appendChild(b); }
+    c.appendChild(n);
+  }
+  if (r.shlokas || (r.refs && r.refs.length)) {
+    const d = el("details"); d.appendChild(el("summary", null, "Source material in file" + (r.shlokas ? " · shlokas" : "") + (r.refs.length ? ` · ${r.refs.length} ref${r.refs.length>1?"s":""}` : "")));
+    if (r.shlokas) { const p = el("div", "deva", r.shlokas); p.lang = "sa"; d.appendChild(p); }
+    if (r.refs.length) { const u = el("ul"); r.refs.forEach(x => u.appendChild(el("li", null, x))); d.appendChild(u); }
+    c.appendChild(d);
+  }
+
+  if (ui.editing.has(r.k)) {
+    const ed = el("div", "editor");
+    const ta = el("textarea"); ta.id = "ed-"+r.k; ta.value = editorSeed.get(r.k) ?? (rv.final_en || r.draft || "");
+    ta.setAttribute("aria-label", "Final English description for " + r.id);
+    const row = el("div", "row");
+    const save = el("button", "btn primary", "Save edit"); save.type = "button";
+    const cancel = el("button", "btn", "Cancel"); cancel.type = "button";
+    save.onclick = async () => { const v = ta.value.trim(); if (!v) { toast("Text can't be empty. Use Reject instead."); return; }
+      await write(r, {status:"edit", final_en:v}); ui.editing.delete(r.k); editorSeed.delete(r.k); refreshCard(r.k); };
+    cancel.onclick = () => { ui.editing.delete(r.k); editorSeed.delete(r.k); refreshCard(r.k); };
+    ta.addEventListener("keydown", e => { if (e.key === "Escape") cancel.onclick(); if (e.key === "Enter" && (e.metaKey||e.ctrlKey)) save.onclick(); });
+    row.append(save, cancel, el("span", "small", "⌘/Ctrl+Enter saves · Markdown and `code` allowed"));
+    ed.append(el("span","lbl","Your text"), ta, row); c.appendChild(ed);
+  }
+  if (rv.comment && !ui.commenting.has(r.k)) {
+    const cm = el("div", "comment"); cm.textContent = rv.comment; c.appendChild(cm);
+  }
+  if (ui.commenting.has(r.k)) {
+    const ed = el("div", "editor");
+    const ta = el("textarea"); ta.id = "cm-"+r.k; ta.value = rv.comment || ""; ta.style.minHeight = "64px";
+    ta.placeholder = "Comment for this file (source to chase, why rejected, question for Claude…)";
+    ta.setAttribute("aria-label", "Comment for " + r.id);
+    const row = el("div", "row");
+    const save = el("button", "btn primary", "Save comment"); save.type = "button";
+    const cancel = el("button", "btn", "Cancel"); cancel.type = "button";
+    save.onclick = async () => { await write(r, {comment: ta.value.trim()}); ui.commenting.delete(r.k); refreshCard(r.k); };
+    cancel.onclick = () => { ui.commenting.delete(r.k); refreshCard(r.k); };
+    ta.addEventListener("keydown", e => { if (e.key === "Escape") cancel.onclick(); if (e.key === "Enter" && (e.metaKey||e.ctrlKey)) save.onclick(); });
+    row.append(save, cancel); ed.append(ta, row); c.appendChild(ed);
+  }
+
+  const f = el("div", "cfoot"), acts = el("div", "acts");
+  STAT.forEach(([st,label]) => {
+    const b = el("button", "act", label); b.type = "button"; b.dataset.s = st; b.setAttribute("aria-pressed", String(s === st));
+    b.disabled = !canWrite || !dbReady || (st === "accept" && !r.draft);
+    b.onclick = () => act(r, st); acts.appendChild(b);
+  });
+  const cb = el("button", "act", rv.comment ? "Edit comment" : "Comment"); cb.type = "button"; cb.disabled = !canWrite || !dbReady;
+  cb.onclick = () => { ui.commenting.add(r.k); refreshCard(r.k); setTimeout(() => { const t = $("cm-"+r.k); t && t.focus(); }); };
+  acts.appendChild(cb);
+  const meta = el("span", "meta");
+  if (rv.at) { const who = rv.by ? (names.get(rv.by) || "") : ""; meta.textContent = `${who ? who + " · " : ""}${new Date(rv.at).toLocaleString(undefined,{month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})}`; }
+  f.append(acts, meta); c.appendChild(f);
+  return c;
+}
+const editorSeed = new Map();
+function openEditor(r, seed) { if (!canWrite || !dbReady) return; if (seed != null) editorSeed.set(r.k, seed); ui.editing.add(r.k); refreshCard(r.k); setTimeout(() => { const t = $("ed-"+r.k); if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length); } }); }
+async function act(r, st) {
+  const cur = statusOf(r);
+  if (st === "edit") return openEditor(r);
+  if (cur === st) return write(r, {status:""}).then(() => refreshCard(r.k));
+  const patch = {status: st};
+  if (st === "accept") { patch.final_en = ""; patch.accepted_text = r.draft; }
+  await write(r, patch); refreshCard(r.k);
+}
+
+function renderList() {
+  const list = $("list"); list.textContent = "";
+  const v = visible();
+  const rname = ui.round === "all" ? "All rounds" : (rows.find(r => r.rd === ui.round) || {}).rn;
+  $("count").textContent = `${rname} · ${v.length} file${v.length===1?"":"s"}` + (ui.bucket !== "all" ? ` · bucket ${ui.bucket}` : "");
+  if (!v.length) { list.appendChild(el("p","empty","Nothing matches these filters.")); $("more").hidden = true; return; }
+  const frag = document.createDocumentFragment();
+  v.slice(0, ui.shown).forEach(r => frag.appendChild(card(r)));
+  list.appendChild(frag);
+  $("more").hidden = v.length <= ui.shown;
+  if (v.length <= ui.shown && ui.round !== "all") {
+    const rest = rows.filter(r => r.rd > ui.round && !statusOf(r));
+    if (rest.length) { const nb = el("button", "btn primary more", `Next round: ${rest[0].rn}`); nb.type = "button";
+      nb.onclick = () => { ui.round = rest[0].rd; ui.bucket = "all"; ui.shown = PAGE; saveUi(); renderAll(); window.scrollTo({top:0}); };
+      list.appendChild(nb); }
+  }
+  $("more").textContent = `Show ${Math.min(PAGE, v.length-ui.shown)} more (${v.length-ui.shown} left)`;
+}
+function refreshCard(k) {
+  const old = document.querySelector(`.card[data-k="${k}"]`); const r = byK.get(k);
+  if (old && r) { const n = card(r); old.replaceWith(n); }
+  renderRail();
+}
+function renderAll() { renderRail(); renderList(); }
+
+// ---------- groups ----------
+function fillGroups() {
+  const g = $("grp"); g.textContent = "";
+  const counts = {}; rows.forEach(r => counts[r.group] = (counts[r.group]||0)+1);
+  const opt = (v, t) => { const o = el("option", null, t); o.value = v; g.appendChild(o); };
+  opt("all", `All folders (${rows.length})`);
+  Object.keys(counts).sort().forEach(k => opt(k, `${k} (${counts[k]})`));
+  g.value = counts[ui.group] ? ui.group : "all"; ui.group = g.value;
+  g.onchange = () => { ui.group = g.value; ui.shown = PAGE; saveUi(); renderAll(); };
+}
+
+// ---------- store ----------
+const chains = new Map();
+function write(r, patch) {
+  if (!db) { toast("Saving isn't available in this view."); return Promise.resolve(); }
+  const prev = reviews.get(r.k) || {};
+  const next = {path:r.path, id:r.id, status:prev.status||"", final_en:prev.final_en||"", comment:prev.comment||"", accepted_text:prev.accepted_text||"", ...patch, by:me||prev.by||"", at:new Date().toISOString()};
+  reviews.set(r.k, next);
+  const run = () => db.collection("reviews").doc(r.k).set(next).catch(async e => {
+    if (e && (e.code === "unavailable" || e.code === "resource_exhausted")) { await new Promise(res => setTimeout(res, 600 + Math.random()*900)); return db.collection("reviews").doc(r.k).set(next); }
+    throw e;
+  }).catch(e => {
+    if (e && e.code === "invalid_argument") { canWrite = false; showBanner("You can view this review but not change it. Ask the owner for Contributor access."); renderAll(); }
+    else toast("Couldn't save " + r.id + ". Try again.");
+  });
+  const p = (chains.get(r.k) || Promise.resolve()).then(run);
+  chains.set(r.k, p); return p;
+}
+function showBanner(t) { const b = $("banner"); b.textContent = t; b.hidden = false; }
+
+async function initStore() {
+  db = await claude.use("db");
+  if (!db) { showBanner("Decisions can't be saved in this view (sign in, or open the artifact on claude.ai). You can still read every draft."); canWrite = false; renderAll(); return; }
+  userApi = await claude.use("user");
+  if (userApi) {
+    try { me = await userApi.id(); } catch(e) {}
+    try { const w = await userApi.can("data.write"); if (w === false) { canWrite = false; showBanner("You have view access only. Ask the owner for Contributor access to record decisions."); } } catch(e) {}
+  }
+  const timer = setTimeout(() => { $("sync").textContent = "Saved decisions can't be reached yet…"; }, 10000);
+  db.collection("reviews").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); $("sync").textContent = "Synced"; }
+    const changed = [];
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") reviews.delete(ch.doc.id); else reviews.set(ch.doc.id, ch.doc.data());
+      changed.push(ch.doc.id);
+    });
+    const first = !dbReady; dbReady = true;
+    if (first && rows.length && ui.round !== "all" && !rows.some(r => r.rd === ui.round && !statusOf(r))) { const nx = rows.find(r => !statusOf(r)); if (nx) ui.round = nx.rd; }
+    resolveNames();
+    if (first) renderAll();
+    else changed.forEach(k => { if (!ui.editing.has(k) && !ui.commenting.has(k)) refreshCard(k); });
+    renderRail();
+  }, e => { clearTimeout(timer); $("sync").textContent = "Live sync stopped. Reload to reconnect."; });
+}
+async function resolveNames() {
+  if (!userApi) return;
+  const ids = [...new Set([...reviews.values()].map(v => v.by).filter(Boolean))].filter(i => !names.has(i));
+  if (!ids.length) return;
+  try { const ps = await userApi.profiles(ids); ids.forEach(i => names.set(i, (ps[i] && ps[i].name) || "Someone")); renderList(); } catch(e) {}
+}
+
+// ---------- bulk ----------
+$("bulkbtn").onclick = () => {
+  const todo = visible().filter(r => !statusOf(r) && r.draft);
+  const cs = [...new Set(todo.map(r => r.b))];
+  const risky = todo.filter(r => r.b === "C" || r.b === "D").length;
+  $("bulktext").textContent = `Accept ${todo.length} draft${todo.length===1?"":"s"} as written (buckets ${cs.join(", ")}).` + (risky ? ` ${risky} of them are in bucket C or D, which usually need reading first.` : "");
+  $("bulkconfirm").hidden = false;
+};
+$("bulkno").onclick = () => $("bulkconfirm").hidden = true;
+$("bulkyes").onclick = async () => {
+  $("bulkconfirm").hidden = true;
+  const todo = visible().filter(r => !statusOf(r) && r.draft);
+  let i = 0, done = 0;
+  const worker = async () => { while (i < todo.length) { const r = todo[i++]; await write(r, {status:"accept", final_en:"", accepted_text:r.draft}); done++; if (done % 10 === 0) $("count").textContent = `Accepting… ${done}/${todo.length}`; } };
+  await Promise.all([worker(), worker(), worker()]);
+  toast(`Accepted ${done}`); renderAll();
+};
+$("copyjson").onclick = async () => {
+  const out = {};
+  rows.forEach(r => { const v = reviews.get(r.k); if (!v) return;
+    if (v.status === "accept") out[r.path] = v.final_en || v.accepted_text || r.draft; else if (v.status === "edit" && v.final_en) out[r.path] = v.final_en; });
+  const txt = JSON.stringify(out, null, 2);
+  try { await navigator.clipboard.writeText(txt); toast(`Copied ${Object.keys(out).length} approved descriptions`); }
+  catch(e) { const ta = el("textarea"); ta.value = txt; ta.style.minHeight = "120px"; $("bulkpanel").appendChild(ta); ta.select(); toast("Clipboard blocked. Text selected below; copy it manually."); }
+};
+$("q").addEventListener("input", () => { clearTimeout(window.__qt); window.__qt = setTimeout(() => { ui.q = $("q").value.trim(); ui.shown = PAGE; renderAll(); }, 160); });
+$("more").onclick = () => { ui.shown += PAGE; renderList(); };
+
+// ---------- keyboard ----------
+function setFocus(k, scroll=true) {
+  if (ui.focus === k) return;
+  document.querySelectorAll(".card.focused").forEach(c => c.classList.remove("focused"));
+  ui.focus = k; const c = document.querySelector(`.card[data-k="${k}"]`);
+  if (c) { c.classList.add("focused"); if (scroll) { c.scrollIntoView({block:"nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); } }
+}
+document.addEventListener("keydown", e => {
+  const t = e.target; if (t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.tagName === "SELECT")) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const v = visible().slice(0, ui.shown); if (!v.length) return;
+  let idx = v.findIndex(r => r.k === ui.focus);
+  const r = idx >= 0 ? v[idx] : null;
+  const key = e.key.toLowerCase();
+  if (key === "j" || key === "k") {
+    e.preventDefault(); idx = key === "j" ? Math.min(v.length-1, idx+1) : Math.max(0, idx-1);
+    if (idx === v.length-1 && key === "j" && ui.shown < visible().length) { ui.shown += PAGE; renderList(); }
+    setFocus(v[idx].k); return;
+  }
+  if (!r) return;
+  const map = {a:"accept", r:"reject", n:"needs-source"};
+  if (map[key]) { e.preventDefault(); if (key === "a" && !r.draft) return; act(r, map[key]).then(() => { const nx = v[idx+1]; if (nx && ui.status !== "unreviewed") setFocus(nx.k); else if (ui.status === "unreviewed") { const nv = visible(); const n2 = nv[Math.min(idx, nv.length-1)]; if (n2) { renderList(); setFocus(n2.k); } } }); }
+  else if (key === "e") { e.preventDefault(); openEditor(r); }
+  else if (key === "c") { e.preventDefault(); if (canWrite && dbReady) { ui.commenting.add(r.k); refreshCard(r.k); setTimeout(() => { const t2 = $("cm-"+r.k); t2 && t2.focus(); }); } }
+  else if (key === "u") { e.preventDefault(); if (statusOf(r)) write(r, {status:"", final_en:""}).then(() => refreshCard(r.k)); }
+});
+
+// ---------- boot ----------
+fetch("rows.json").then(x => { if (!x.ok) throw new Error(x.status); return x.json(); }).then(data => {
+  rows = data; rows.forEach(r => byK.set(r.k, r));
+  if (ui.round !== "all" && !rows.some(r => r.rd === ui.round)) ui.round = rows[0].rd;
+  $("q").value = ""; fillGroups(); renderAll();
+}).catch(() => { $("count").textContent = "Couldn't load the file list. Reload the page."; });
+initStore();
+})();
+</script>
+
+</body></html>
