@@ -20,6 +20,9 @@ sa = [ "युगादिः/चान्द्रमान-संवत्स�
 ## Timing
 Observed on Śukla-Prathamā tithi of Caitraḥ (lunar) month (Sūryōdayaḥ/puurvaviddha).
 
+## Description (en)
+`yugAdi` (also `ugAdi`/`gu.Di-pADvA`), the lunar-calendar new year's day (`cAndramAna-saMvatsara-Arambha`), observed on `zukla-pratipad`. Traditionally held to be the day `brahmA` began creation. Distinct from the four cosmological `yugAdi`s (`kRta`/`trEtA`/`dvApara`/`kaliyugAdi`) tracked separately elsewhere in this repository as `anadhyAya`-anchor days.
+
 ## Shlokas
 मदनरत्ने ब्रह्मपुराणे---  
 चैत्रे मासि जगद्ब्रह्मा ससर्ज प्रथमेऽहनि।  

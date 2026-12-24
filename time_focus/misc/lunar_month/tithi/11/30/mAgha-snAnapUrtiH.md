@@ -20,6 +20,9 @@ sa = [ "माघ-स्नानपूर्तिः",]
 ## Timing
 Observed on Amāvāsyā tithi of Māghaḥ (lunar) month (Sūryōdayaḥ/puurvaviddha).
 
+## Description (en)
+Completion (`pUrti`) of the `mAgha-snAna-vratam` — the vow of a daily pre-dawn holy bath kept through `mAgha` month, most famously observed at river confluences (`prayAga`'s `triveNI-saGgama` and the `kalpavAsa` tradition being the best-known example).
+
 ## Shlokas
 देवैस्तेजः परिक्षिप्तं माघमासे स्वकं जले।  
 तस्माज्जलं माघमासे पावनं हि विशेषतः॥  
