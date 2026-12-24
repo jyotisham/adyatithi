@@ -21,4 +21,4 @@ sa = [ "दक्षिण-विषुव-दिनम्",]
 Observed on day 1 of Ūrjaḥ (tropical) month (Sūryōdayaḥ/puurvaviddha).
 
 ## Description (en)
-Vernal equinox
+Autumnal equinox — the Sun crosses the celestial equator moving southward.
