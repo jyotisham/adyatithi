@@ -16,6 +16,9 @@ sa = [ "महालय-पक्षः",]
 ## Timing
 Observed over the dark fortnight of Bhādrapada from Kr̥ṣṇa-Prathamā (`mahAlaya-pakSa-ArambhaH`) through Amāvāsyā (`mahAlaya-pakSa-samApanam`, extended to Prathamā if < 16 days).
 
+## Description (en)
+The fortnight of `bhAdrapada-kRSNa-pakSa` (from `pratipad` through `amAvAsyA`), also called `pitR-pakSa`, set aside for `zrAddha` (ancestral rites) and `tarpaNa`. Each ancestor is traditionally honored on the tithi corresponding to their date of death, with the closing day — `mahAlaya-amAvAsyA` (`sarva-pitR-amAvAsyA`) — serving as a catch-all day for any ancestor whose exact tithi is unknown or forgotten. The cited verses list this period among the canonical occasions (alongside eclipses, `saGkrAnti`, `vaidhRti`, the `aSTakA`s, `manvAdi`/`yugAdi` days) especially fit for `zrAddha`.
+
 ## Shlokas
 स्मृत्यन्तरे---  
 अमा पातश्च सङ्क्रान्तिस्तथा वैधृतिरेव च।  
