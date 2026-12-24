@@ -1,18 +1,16 @@
-import json, tomllib, glob, os
-import sys
-ROOT = sys.argv[1] if len(sys.argv) > 1 else '/home/user/adyatithi'
-def find(i):
-    for f in glob.glob(ROOT + '/**/*.toml', recursive=True):
-        try: d = tomllib.load(open(f, 'rb'))
-        except Exception: continue
-        if d.get('id') == i: return os.path.relpath(f, ROOT), d
-    raise SystemExit('no ' + i)
+"""Draft the Jyeṣṭha review items.
+
+    python3 items/make_jyestha.py /path/to/adyatithi-content-checkout items/jyestha.json
+"""
+import json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from entries import find_entry
+ROOT = sys.argv[1]
 END = '---स्मृतिकौस्तुभे'
 items = []
 def add(doc, i, after, ref, note, replace_ref=None):
-    f, d = find(i)
-    refkey = 'references_primary' if 'references_primary' in d else 'references_secondary'
-    it = dict(doc=doc, key='sh:' + i, id=i, file=f, existing=d.get('shlokas', '').strip('\n'),
+    f, existing, refkey = find_entry(ROOT, i)
+    it = dict(doc=doc, key='sh:' + i, id=i, file=f, existing=existing,
               after=(after.strip('\n') + '\n' + END) if after.strip() else '', ref=ref, refkey=refkey, note=note)
     if replace_ref: it['replace_ref'] = replace_ref
     items.append(it)
@@ -176,5 +174,5 @@ add('j-manvAdiH-14', 'manvAdiH~(bhautyaH~[14])', '''
 ''', 'Smriti Kaustubham p.137',
 "Prose, not a verse: SK says the Jyeṣṭha pūrṇimā, being a manvādi, takes a piṇḍa-less śrāddha. Approve as is, or clear the text to add only the reference.")
 
-json.dump(items, open(sys.argv[2] if len(sys.argv) > 2 else 'items-jyestha.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(items, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1)
 print(len(items), [i['file'] for i in items])
