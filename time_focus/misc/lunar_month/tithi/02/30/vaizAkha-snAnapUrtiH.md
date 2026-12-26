@@ -20,6 +20,9 @@ sa = [ "वैशाख-स्नानपूर्तिः",]
 ## Timing
 Observed on Amāvāsyā tithi of Vaiśākhaḥ (lunar) month (Sūryōdayaḥ/puurvaviddha).
 
+## Description (en)
+Completion (`pUrti`) of the `vaizAkha-snAna-vratam` — the vow of a daily pre-dawn holy bath (`snAna`) kept through the month of `vaizAkha`, considered especially meritorious.
+
 ## Shlokas
 माधवे मेषगे भानौ मुरारे मधुसूदन।  
 प्रातः स्नानेन मे नाथ फलदो भव पापहन्॥  

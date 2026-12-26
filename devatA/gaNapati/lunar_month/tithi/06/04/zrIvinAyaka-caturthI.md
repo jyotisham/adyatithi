@@ -22,6 +22,9 @@ sa = [ "श्रीविनायक-चतुर्थी",]
 ## Timing
 Observed on Śukla-Caturthī tithi of Bhādrapadaḥ (lunar) month (Madhyāhnaḥ/puurvaviddha).
 
+## Description (en)
+`vinAyaka-caturthI`/`gaNeza-caturthI`, the principal annual `gaNapati` festival (`bhAdrapada-zukla-caturthI`), opening the ten-day `gaNezOtsava` that closes at `ananta-caturdazI`.
+
 ## Shlokas
 सुमन्तुरुवाच---  
 शिवा शान्ता सुखा राजंश्चतुर्थी त्रिविधा स्मृता।  

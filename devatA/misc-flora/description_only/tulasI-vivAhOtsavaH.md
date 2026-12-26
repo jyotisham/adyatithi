@@ -16,6 +16,9 @@ sa = [ "तुलसी-विवाहोत्सवः",]
 ## Timing
 Observed in Kārttika from Śukla-Navamī (`tulasI-vivAhOtsava-ArambhaH`) through Śukla-Dvādaśī (`tulasI-vivAhOtsava-samApanam`).
 
+## Description (en)
+The ceremonial marriage (`vivAha`) of `tulasI` — worshipped as a form of Vṛndā/Lakṣmī — to Bhagavān Viṣṇu (as `zAligrAma` or in his `Kṛṣṇa` form, or as a `dhAtrI-kSupa` — gooseberry bush), performed with full wedding rites (invocation, `kanyAdAnam`, circumambulation, night-long vigil). It marks the close of the four-month `cAturmAsya` period and the traditional start of the auspicious wedding season. The Skanda Purāṇa episode cited above narrates a girl who performed this rite and was thereby freed from the affliction of widowhood.
+
 ## Shlokas
 कनकस्य सुता पूर्वमेकादश्यां किशोरिका।  
 चकार भक्तितः सायं तुलस्युद्वाहजं विधिम्॥९॥  

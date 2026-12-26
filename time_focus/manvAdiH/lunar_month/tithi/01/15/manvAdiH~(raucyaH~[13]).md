@@ -23,6 +23,16 @@ sa = [ "मन्वादिः-(रौच्यः-[१३])",]
 ## Timing
 Observed on Paurṇamāsī tithi of Caitraḥ (lunar) month (Aparāhṇaḥ/vyaapti). Adhika māsa handling: `adhika_and_nija`.
 
+## Description (en)
+`manvAdi`: the day on which the `raucya` `manvantara` begins, the 13th of the fourteen reigns of Manu in the present `kalpa`. The `matsya-purANa` list quoted in this entry names the day as the `pUrNimA` of `caitra` ("चैत्री … पञ्चदशी सिता"); that list gives the fourteen days in the same order as the Manus.
+
+A `zrAddha-kAla`. The smṛti verse quoted here counts `manvAdi` among the fixed times for ancestral rites, with `amAvAsyA`, `vyatIpAta`, `saGkrAnti`, `vaidhRti`, the `aSTakA`s, `yugAdi`, `mahAlaya`, solar and lunar eclipses and `gajacchAyA`. According to the cited verses:
+- what is given on these days (`dAna`) becomes inexhaustible (`akSaya`, `matsya-purANa`), and a thousandfold (Manu, as quoted in the `puruSArtha-cintAmaNi`);
+- a `zrAddha` done by rule satisfies the `pitR`s for two thousand years (`matsya-purANa`, `kAlAdarza`), and even a handful of water (`salilAJjali`) for a thousand (`kAlAdarza`);
+- bathing (`snAna`), `dAna`, `japa` and `homa` bring unending merit (`puNyAnantya`; `matsya-purANa`, `kAlAdarza`, `mahAbhArata`).
+
+The rite belongs to the afternoon (`aparAhNa`): it is kept on the day whose afternoon the tithi covers, and in an `adhika` month as well as the regular one, following the `smRti-candrikA` ("मन्वादिकं तैर्थिकं च कुर्यान्मासद्वयेऽपि च"). Vedic recitation is suspended on this day (`anadhyAya`); see `anadhyAyaH~manvAdi~13`.
+
 ## Shlokas
 स्मृत्यन्तरे---  
 अमा पातश्च सङ्क्रान्तिस्तथा वैधृतिरेव च।  
