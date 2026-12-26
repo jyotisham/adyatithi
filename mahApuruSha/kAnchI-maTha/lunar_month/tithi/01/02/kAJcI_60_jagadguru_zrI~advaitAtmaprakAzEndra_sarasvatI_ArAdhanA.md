@@ -42,3 +42,6 @@ Then, son of Paraśurāma on the banks of river Vaśiṣṭha, well-versed in sc
 
 ### Secondary
 - www.kamakoti.org
+
+## Comments
+note corrected Krishna -> Shukla based on traditional observances despite shloka not having a useful reference!

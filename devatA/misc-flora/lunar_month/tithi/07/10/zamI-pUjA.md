@@ -11,7 +11,7 @@ month_type = "lunar_month"
 month_number = 7
 anga_type = "tithi"
 anga_number = 10
-kaala = "प्रदोषः"
+kaala = "प्रदोषः" # translating तारकोदये।
 jsonClass = "HinduCalendarEventTiming"
 
 [names]

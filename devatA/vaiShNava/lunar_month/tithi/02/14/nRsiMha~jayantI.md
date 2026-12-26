@@ -8,7 +8,7 @@ jsonClass = "HinduCalendarEvent"
 [timing]
 default_to_none = true
 month_type = "lunar_month"
-priority = "paraviddha"
+priority = "paraviddha" # Fixed in 5126 krodhi sadas
 month_number = 2
 anga_type = "tithi"
 anga_number = 14

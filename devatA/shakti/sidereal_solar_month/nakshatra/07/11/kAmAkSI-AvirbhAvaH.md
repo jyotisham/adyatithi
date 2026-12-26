@@ -12,7 +12,7 @@ priority = "paraviddha"
 month_number = 7
 anga_type = "nakshatra"
 anga_number = 11
-kaala = "साङ्गवः"
+kaala = "साङ्गवः" # need sparsha i.e. tri-muhurta-vyApti
 jsonClass = "HinduCalendarEventTiming"
 
 [names]
