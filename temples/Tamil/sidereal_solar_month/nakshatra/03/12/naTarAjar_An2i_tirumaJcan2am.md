@@ -12,7 +12,7 @@ priority = "paraviddha"
 month_number = 3
 anga_type = "nakshatra"
 anga_number = 12
-kaala = "प्राक्तनारुणोदयः"
+kaala = "प्राक्तनारुणोदयः" # அர்த ராத்ராத் பரம். இது தற்போது உதயாத்பூர்வம் என்று சிதம்பரத்தில் தெரிவிக்கப்படுகிறது.
 jsonClass = "HinduCalendarEventTiming"
 
 [names]

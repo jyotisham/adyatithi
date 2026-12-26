@@ -50,3 +50,6 @@ Observed on the first Friday following the transit of Sun into `tulArAzI`. Three
 
 ### Primary
 - Skanda Puranam
+
+## Comments
+Skanda Puranam: https://archive.org/details/SriSkandaPuranam-SankaraSamhitaPart1/page/n363/mode/1up

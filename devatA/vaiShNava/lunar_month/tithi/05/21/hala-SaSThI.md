@@ -11,7 +11,7 @@ month_type = "lunar_month"
 month_number = 5
 anga_type = "tithi"
 anga_number = 21
-kaala = "मध्याह्नः"
+kaala = "मध्याह्नः" # पूजाव्रतेषु सर्वत्रमध्याह्नव्यापिनीतिथिः (default)
 priority = "paraviddha"
 jsonClass = "HinduCalendarEventTiming"
 

@@ -11,7 +11,7 @@ month_type = "lunar_month"
 month_number = 8
 anga_type = "tithi"
 anga_number = 11
-kaala = "मध्याह्नः"
+kaala = "मध्याह्नः" # पूजाव्रतेषु सर्वत्र मध्याह्नव्यापिनीतिथिः (default)
 jsonClass = "HinduCalendarEventTiming"
 
 [names]

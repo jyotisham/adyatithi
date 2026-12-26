@@ -12,7 +12,7 @@ priority = "puurvaviddha"
 month_number = 6
 anga_type = "tithi"
 anga_number = 4
-kaala = "मध्याह्नः"
+kaala = "मध्याह्नः" # jyotisha's TithiFestivalAssigner.check_vinayaka_chaturthi() overrules to day 2 when day 2 has full (puurna) vyaapti of madhyaahna, evidenced by touching day 2's aparaahna.
 jsonClass = "HinduCalendarEventTiming"
 
 [names]

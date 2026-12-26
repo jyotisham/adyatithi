@@ -11,7 +11,7 @@ month_type = "sidereal_solar_month"
 month_number = 7
 anga_type = "nakshatra"
 anga_number = 24
-year_start = 986
+year_start = 986 # 2025 is the 1040th Sathaya Vizha
 year_start_era = "gregorian"
 jsonClass = "HinduCalendarEventTiming"
 
