@@ -76,7 +76,13 @@ Observed on Śukla-Ekādaśī of Jyaiṣṭhaḥ (lunar) month (Smārta and Vai�
 उदकुंभप्रदानेन नय मां परमां गतिम्॥६०॥  
 ---पद्मपुराणे उत्तरखण्डे ५१  
 
+नृसिंहपरिचर्यायां जलकुम्भदान-मन्त्रः---  
+देवदेव हृषीकेश संसारार्णवतारक।  
+उदकुम्भप्रदानेन यास्यामि परमां गतिम्॥  
+---स्मृतिकौस्तुभे  
+
 ## References
 
 ### Primary
 - Padma Puranam, Uttara Khanda, Adhyaya 51.57-60
+- Smriti Kaustubham p.122
