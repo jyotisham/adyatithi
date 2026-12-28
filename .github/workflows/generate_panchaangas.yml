@@ -53,6 +53,12 @@ jobs:
           curl -fsSL -o ~/.cache/jyotisha/de441_helio_packed.npz \
             https://github.com/jyotisham/grahachAra/releases/download/v0.1.0/de441_helio_packed.npz
 
+      - name: Validate adyatithi rules structure & xatra-later invariants
+        run: |
+          ./jyotishar/target/release/jyotishar validate-rules \
+            --rules-dir festival-data \
+            --require-xatra-later
+
       - name: Validate calendar generation against adyatithi rules
         env:
           INPUT_YEAR: ${{ github.event.inputs.year }}
