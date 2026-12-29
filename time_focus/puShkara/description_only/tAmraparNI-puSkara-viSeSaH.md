@@ -9,7 +9,7 @@ jsonClass = "HinduCalendarEvent"
 default_to_none = true
 jsonClass = "HinduCalendarEventTiming"
 
-# TODO: add a [description] section here (en = "...") with anything specific to the
+# TODO: add a "## Description (en)" section below the front matter with anything specific to the
 # ताम्रपर्णी river's puSkaram -- notable temples, ghats, or locations where its celebration is
 # especially observed. Picked up automatically by PushkaraFestivalInstance
 # (EclipticFestivalAssigner.set_jupiter_transits._get_river_legend in ecliptic.py) and shown
