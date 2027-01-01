@@ -80,7 +80,19 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_VISH }}
           INPUT_YEAR: ${{ github.event.inputs.year }}
         run: |
-          YEAR="${INPUT_YEAR:-$(date +'%Y')}"
-          gh workflow run generate_panchaangas.yml \
-            -R jyotisham/jyotishar \
-            -f year="$YEAR"
+          if [ -n "$INPUT_YEAR" ]; then
+            gh workflow run generate_panchaangas.yml \
+              -R jyotisham/jyotishar \
+              -f year="$INPUT_YEAR"
+          else
+            CUR_YEAR=$(date -u +'%Y')
+            ADV_YEAR=$(date -u +'%Y' --date='+7 days')
+            gh workflow run generate_panchaangas.yml \
+              -R jyotisham/jyotishar \
+              -f year="$CUR_YEAR"
+            if [ "$ADV_YEAR" != "$CUR_YEAR" ]; then
+              gh workflow run generate_panchaangas.yml \
+                -R jyotisham/jyotishar \
+                -f year="$ADV_YEAR"
+            fi
+          fi
